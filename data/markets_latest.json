@@ -1,140 +1,137 @@
 {
-  "as_of": "2026-11-25",
+  "as_of": "2026-11-27",
   "series": {
     "ust_10y": {
       "id": "DGS10",
-      "date": "2026-11-25",
-      "level": 4.85,
+      "date": "2026-11-27",
+      "level": 4.94,
       "unit": "bp",
-      "chg_1d": -6.0,
-      "chg_5d": -22.0,
-      "level_5d_ago": 5.07,
-      "base_date": "2026-11-18"
+      "chg_1d": 9.0,
+      "chg_5d": 2.0,
+      "level_5d_ago": 4.92,
+      "base_date": "2026-11-20"
     },
     "ust_2y": {
       "id": "DGS2",
-      "date": "2026-11-25",
-      "level": 4.61,
+      "date": "2026-11-27",
+      "level": 4.69,
       "unit": "bp",
-      "chg_1d": -2.0,
-      "chg_5d": -19.0,
-      "level_5d_ago": 4.8,
-      "base_date": "2026-11-18"
+      "chg_1d": 8.0,
+      "chg_5d": 6.0,
+      "level_5d_ago": 4.63,
+      "base_date": "2026-11-20"
     },
     "ust_3m": {
       "id": "DGS3MO",
-      "date": "2026-11-25",
-      "level": 4.34,
+      "date": "2026-11-27",
+      "level": 4.35,
       "unit": "bp",
-      "chg_1d": -2.0,
-      "chg_5d": 0.0,
-      "level_5d_ago": 4.34,
-      "base_date": "2026-11-18"
+      "chg_1d": 1.0,
+      "chg_5d": 3.0,
+      "level_5d_ago": 4.32,
+      "base_date": "2026-11-20"
     },
     "curve_10y2y": {
       "id": "T10Y2Y",
-      "date": "2026-11-25",
-      "level": 0.24,
+      "date": "2026-11-27",
+      "level": 0.25,
       "unit": "bp",
-      "chg_1d": -4.0,
-      "chg_5d": -3.0,
-      "level_5d_ago": 0.27,
-      "base_date": "2026-11-18"
+      "chg_1d": 1.0,
+      "chg_5d": -4.0,
+      "level_5d_ago": 0.29,
+      "base_date": "2026-11-20"
     },
     "curve_10y3m": {
       "id": "T10Y3M",
-      "date": "2026-11-25",
-      "level": 0.51,
+      "date": "2026-11-27",
+      "level": 0.59,
       "unit": "bp",
-      "chg_1d": -4.0,
-      "chg_5d": -22.0,
-      "level_5d_ago": 0.73,
-      "base_date": "2026-11-18"
+      "chg_1d": 8.0,
+      "chg_5d": -1.0,
+      "level_5d_ago": 0.6,
+      "base_date": "2026-11-20"
     },
     "hy_oas": {
       "id": "BAMLH0A0HYM2",
-      "date": "2026-11-25",
-      "level": 3.77,
+      "date": "2026-11-27",
+      "level": 3.68,
       "unit": "bp",
-      "chg_1d": 5.0,
-      "chg_5d": 30.0,
-      "level_5d_ago": 3.47,
-      "base_date": "2026-11-18"
+      "chg_1d": -9.0,
+      "chg_5d": -8.0,
+      "level_5d_ago": 3.76,
+      "base_date": "2026-11-20"
     },
     "ig_oas": {
       "id": "BAMLC0A0CM",
-      "date": "2026-11-25",
-      "level": 0.99,
+      "date": "2026-11-27",
+      "level": 0.97,
       "unit": "bp",
-      "chg_1d": 1.0,
-      "chg_5d": 6.0,
-      "level_5d_ago": 0.93,
-      "base_date": "2026-11-18"
+      "chg_1d": -2.0,
+      "chg_5d": -1.0,
+      "level_5d_ago": 0.98,
+      "base_date": "2026-11-20"
     },
     "be_5y5y": {
       "id": "T5YIFR",
-      "date": "2026-11-25",
-      "level": 2.11,
+      "date": "2026-11-27",
+      "level": 2.14,
       "unit": "bp",
-      "chg_1d": -2.0,
-      "chg_5d": -4.0,
-      "level_5d_ago": 2.15,
-      "base_date": "2026-11-18"
+      "chg_1d": 3.0,
+      "chg_5d": 2.0,
+      "level_5d_ago": 2.12,
+      "base_date": "2026-11-20"
     },
     "be_10y": {
       "id": "T10YIE",
-      "date": "2026-11-25",
-      "level": 2.12,
+      "date": "2026-11-27",
+      "level": 2.15,
       "unit": "bp",
-      "chg_1d": 0.0,
-      "chg_5d": -7.0,
-      "level_5d_ago": 2.19,
-      "base_date": "2026-11-18"
+      "chg_1d": 3.0,
+      "chg_5d": 0.0,
+      "level_5d_ago": 2.15,
+      "base_date": "2026-11-20"
     },
     "real_10y": {
       "id": "DFII10",
-      "date": "2026-11-25",
-      "level": 2.73,
+      "date": "2026-11-27",
+      "level": 2.79,
       "unit": "bp",
-      "chg_1d": -6.0,
-      "chg_5d": -15.0,
-      "level_5d_ago": 2.88,
-      "base_date": "2026-11-18"
+      "chg_1d": 6.0,
+      "chg_5d": 2.0,
+      "level_5d_ago": 2.77,
+      "base_date": "2026-11-20"
     },
     "sofr": {
       "id": "SOFR",
-      "date": "2026-11-25",
-      "level": 3.95,
+      "date": "2026-11-27",
+      "level": 3.98,
       "unit": "bp",
-      "chg_1d": 1.0,
-      "chg_5d": 5.0,
-      "level_5d_ago": 3.9,
-      "base_date": "2026-11-18"
+      "chg_1d": 3.0,
+      "chg_5d": 6.0,
+      "level_5d_ago": 3.92,
+      "base_date": "2026-11-20"
     },
     "vix": {
       "id": "VIXCLS",
-      "date": "2026-11-25",
-      "level": 28.29,
+      "date": "2026-11-27",
+      "level": 23.81,
       "unit": "pts",
-      "chg_1d": 1.9,
-      "chg_5d": 3.7,
-      "level_5d_ago": 24.56,
-      "base_date": "2026-11-18"
+      "chg_1d": -3.0,
+      "chg_5d": -12.1,
+      "level_5d_ago": 35.89,
+      "base_date": "2026-11-20"
     },
     "usd_broad": {
       "id": "DTWEXBGS",
-      "date": "2026-11-20",
-      "level": 123.5978,
+      "date": "2026-11-27",
+      "level": 123.9881,
       "unit": "pts",
-      "chg_1d": 0.1,
-      "chg_5d": 0.9,
-      "level_5d_ago": 122.6503,
-      "base_date": "2026-11-13",
-      "lagging": true
+      "chg_1d": -0.1,
+      "chg_5d": 0.4,
+      "level_5d_ago": 123.5978,
+      "base_date": "2026-11-20"
     }
   },
-  "issues": [
-    "usd_broad lags: last value 2026-11-20, snapshot as of 2026-11-25"
-  ],
-  "updated_at": "2026-11-27 21:44 ET"
+  "issues": [],
+  "updated_at": "2026-11-30 22:37 ET"
 }

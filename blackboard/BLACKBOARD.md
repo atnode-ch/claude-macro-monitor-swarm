@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-11-27 21:44 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-11-30 22:38 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -107,23 +107,23 @@ _Rendered 2026-11-27 21:44 ET from data/. Do not edit by hand; edit data/ or rer
 
 **Current stance:** Financial conditions remain loose but are tightening slightly. NFCI -0.444 (up 0.006, no zero cross) now leans toward the W47 signals: HY OAS widened 32bp to 3.52, VIX 28.44, 2y 4.76, 10y 5.04, 10y2y 0.28, 10y3m 0.70. SLOOS C&I net tightening 1.7%. Prior week NFCI was revised from -0.478 to -0.450. CME FedWatch path unconfirmed. Would firm on NFCI toward zero or HY above 4.00; would fade if HY retraces. _(updated 2026-11-26 11:09 ET)_
 
-**Latest market levels** (as of 2026-11-25):
+**Latest market levels** (as of 2026-11-27):
 
 | Series | Level | 1d | 5d | Unit |
 |---|---|---|---|---|
-| ust_10y | 4.85 | -6 | -22 | bp |
-| ust_2y | 4.61 | -2 | -19 | bp |
-| ust_3m | 4.34 | -2 | +0 | bp |
-| curve_10y2y | 0.24 | -4 | -3 | bp |
-| curve_10y3m | 0.51 | -4 | -22 | bp |
-| hy_oas | 3.77 | +5 | +30 | bp |
-| ig_oas | 0.99 | +1 | +6 | bp |
-| be_5y5y | 2.11 | -2 | -4 | bp |
-| be_10y | 2.12 | +0 | -7 | bp |
-| real_10y | 2.73 | -6 | -15 | bp |
-| sofr | 3.95 | +1 | +5 | bp |
-| vix | 28.29 | +2 | +4 | pts |
-| usd_broad | 123.60 | +0 | +1 | pts |
+| ust_10y | 4.94 | +9 | +2 | bp |
+| ust_2y | 4.69 | +8 | +6 | bp |
+| ust_3m | 4.35 | +1 | +3 | bp |
+| curve_10y2y | 0.25 | +1 | -4 | bp |
+| curve_10y3m | 0.59 | +8 | -1 | bp |
+| hy_oas | 3.68 | -9 | -8 | bp |
+| ig_oas | 0.97 | -2 | -1 | bp |
+| be_5y5y | 2.14 | +3 | +2 | bp |
+| be_10y | 2.15 | +3 | +0 | bp |
+| real_10y | 2.79 | +6 | +2 | bp |
+| sofr | 3.98 | +3 | +6 | bp |
+| vix | 23.81 | -3 | -12 | pts |
+| usd_broad | 123.99 | -0 | +0 | pts |
 
 ## Macro Synthesis
 
@@ -139,10 +139,10 @@ Last week's cracks did not spread to the hard data. October core PCE rose 0.3% m
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-11-27 21:44 ET | 0.0 | ok |
-| Labor | 2026-11-27 21:44 ET | 0.0 | ok |
-| Growth & Activity | 2026-11-27 21:44 ET | 0.0 | ok |
-| Housing | 2026-11-27 21:44 ET | 0.0 | ok |
-| Sentiment & Surveys | 2026-11-27 21:44 ET | 0.0 | ok |
-| Central Banks & Policy | 2026-11-27 21:44 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2026-11-27 21:44 ET | 0.0 | ok |
+| Inflation | 2026-11-30 22:37 ET | 0.0 | ok |
+| Labor | 2026-11-30 22:37 ET | 0.0 | ok |
+| Growth & Activity | 2026-11-30 22:37 ET | 0.0 | ok |
+| Housing | 2026-11-30 22:37 ET | 0.0 | ok |
+| Sentiment & Surveys | 2026-11-30 22:37 ET | 0.0 | ok |
+| Central Banks & Policy | 2026-11-30 22:37 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2026-11-30 22:37 ET | 0.0 | ok |
