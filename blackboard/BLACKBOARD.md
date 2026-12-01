@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-11-30 22:38 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-01 00:10 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -38,12 +38,12 @@ _Rendered 2026-11-30 22:38 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **ISM Manufacturing PMI** | 2026-11 | _awaiting fetch_ |  |  |  | _pending analysis_ [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) _(single-source, unconfirmed)_ |
 | **Durable Goods** | 2026-10 | orders +0.2% m/m; core capex orders +1.2% m/m | orders +2.0% m/m; core capex orders +0.8% m/m | unconfirmed |  | Durable orders +0.22% m/m after +1.99%, in line with a Continuum preview of +0.2% (not a poll). Core capex orders +1.18% after +0.83%, a second month of acceleration, so business investment is firming into Q4. [source](https://www.census.gov/manufacturing/m3/index.html) |
 | **Retail Sales** | 2026-10 | headline +0.2% m/m; headline 6.8% y/y; ex auto +0.2% m/m | headline +0.8% m/m; headline 6.6% y/y; ex auto +0.8% m/m | unconfirmed |  | Headline +0.21% m/m (prior +0.83%), ex-auto +0.21% (prior +0.82%): sharp slowdown, no consensus found. YoY 6.82% (prior 6.57%) still firm. Slower consumption input to Q4 GDP; CARTS +1.0% ex-auto pointed higher, so it diverged. [source](https://www.census.gov/retail/index.html) |
 | **Industrial Production** | 2026-10 | ip -0.4% m/m; ip 2.1% y/y; capacity util 76.4 | ip +0.7% m/m; ip 2.1% y/y; capacity util 76.8 | unconfirmed |  | IP -0.43% m/m (prior +0.73%), +2.15% y/y (prior 2.14%), capacity utilization 76.36% (prior 76.77%). Consensus not found. Output gave back part of the September gain; a soft hard-data input to Q4 GDP against firm spending. [source](https://www.federalreserve.gov/releases/g17/current/) |
 | **ISM Services PMI** | 2026-10 | pmi 54.5; new orders 55.9; prices paid 73.0; employment 51.4 |  | unconfirmed |  | ISM Services PMI 54.5 (54.9 in Sep), new orders 55.9 (59.8), employment 51.4 (50.1), prices 73.0 (74.0). Still expansion; orders cooled 3.9 pts, hiring improved, prices stay hot. No confirmed consensus. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
 | **Trade Balance** | 2026-09 | balance -105.0 $bn; balance +0.69 $bn chg | balance -105.7 $bn; balance -12.9 $bn chg | unconfirmed |  | September trade deficit -105.0bn vs -105.7bn in August, a 0.69bn narrowing after August's 12.9bn widening. Little net change, so no new swing for Q3 GDP net exports. No consensus found. [source](https://www.census.gov/foreign-trade/Press-Release/current_press_release/index.html) |
-| **ISM Manufacturing PMI** | 2026-10 | pmi 55.5; new orders 55.5; prices paid 75.2; employment 52.4 |  | unconfirmed |  | Unconfirmed, single publisher (Trading Economics): ISM PMI 55.5 vs 54.5 in Sep, new orders 55.5 (55.3), prices paid 75.2 (77.9), employment 52.4 (52.7). All above 50; orders support growth, prices paid still point to firm PPI. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
 
 **Current stance:** Growth: Q3 advance GDP printed 3.4% SAAR, up from 2.2% in Q2. Spending is strong (September retail sales +0.77% m/m). October core capex orders +1.18% after +0.83% points to firm business investment, while headline durables slowed to +0.22% after +1.99%. October IP fell 0.43% m/m after +0.73%, capacity utilization 76.36%: output softer, one month only. CARTS October ex-auto +1.0% m/m is unconfirmed (one source). ISM services 54.5 verified; ISM manufacturing 55.5 unconfirmed. Watch IP revisions, CARTS, retail control group, core capex. _(updated 2026-11-26 11:09 ET)_
 
@@ -139,10 +139,10 @@ Last week's cracks did not spread to the hard data. October core PCE rose 0.3% m
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-11-30 22:37 ET | 0.0 | ok |
-| Labor | 2026-11-30 22:37 ET | 0.0 | ok |
-| Growth & Activity | 2026-11-30 22:37 ET | 0.0 | ok |
-| Housing | 2026-11-30 22:37 ET | 0.0 | ok |
-| Sentiment & Surveys | 2026-11-30 22:37 ET | 0.0 | ok |
-| Central Banks & Policy | 2026-11-30 22:37 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2026-11-30 22:37 ET | 0.0 | ok |
+| Inflation | 2026-12-01 00:09 ET | 0.0 | ok |
+| Labor | 2026-12-01 00:09 ET | 0.0 | ok |
+| Growth & Activity | 2026-12-01 00:09 ET | 0.0 | ok |
+| Housing | 2026-12-01 00:09 ET | 0.0 | ok |
+| Sentiment & Surveys | 2026-12-01 00:09 ET | 0.0 | ok |
+| Central Banks & Policy | 2026-12-01 00:09 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2026-12-01 00:09 ET | 0.0 | ok |
