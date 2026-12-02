@@ -21,6 +21,16 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis"
+  "read": "Openings rose 214k to 7,739k from 7,525k; quits rate eased to 2.1% from 2.2%. No consensus found. Rising openings argue against a labour-market turn; softer quits give no wage-pressure signal. Neutral to mildly hawkish for rates.",
+  "status": "analysed",
+  "fields": null,
+  "sources": [],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-02 11:09 ET"
 }

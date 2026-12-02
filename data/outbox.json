@@ -5,6 +5,12 @@
       "ref": "2026-11",
       "path": "data/releases/sentiment/umich/2026-11.json",
       "alert": false
+    },
+    {
+      "report": "jolts",
+      "ref": "2026-10",
+      "path": "data/releases/labor/jolts/2026-10.json",
+      "alert": false
     }
   ]
 }
