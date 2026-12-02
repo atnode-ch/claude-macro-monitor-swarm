@@ -1,6 +1,6 @@
 {
   "domain": "markets",
-  "stance": "Financial conditions remain loose but are tightening slightly. NFCI -0.444 (up 0.006, no zero cross) now leans toward the W47 signals: HY OAS widened 32bp to 3.52, VIX 28.44, 2y 4.76, 10y 5.04, 10y2y 0.28, 10y3m 0.70. SLOOS C&I net tightening 1.7%. Prior week NFCI was revised from -0.478 to -0.450. CME FedWatch path unconfirmed. Would firm on NFCI toward zero or HY above 4.00; would fade if HY retraces.",
-  "updated_at": "2026-11-26 11:09 ET",
-  "from": "nfci 2026-11-20"
+  "stance": "Financial conditions remain loose but are tightening gradually. NFCI -0.407 (up 0.013, no zero cross) is the largest weekly rise in the logged run and keeps pace with the W47 signals: HY OAS widened 32bp to 3.52, VIX 28.44, 10y2y 0.28, SLOOS C&I net tightening 1.7%. Prior NFCI was revised from -0.444 to -0.420. CME FedWatch path unconfirmed. Would firm on NFCI toward zero or HY above 4.00; would fade if HY retraces.",
+  "updated_at": "2026-12-02 17:08 ET",
+  "from": "nfci 2026-11-27"
 }

@@ -11,6 +11,12 @@
       "ref": "2026-10",
       "path": "data/releases/labor/jolts/2026-10.json",
       "alert": false
+    },
+    {
+      "report": "nfci",
+      "ref": "2026-11-27",
+      "path": "data/releases/markets/nfci/2026-11-27.json",
+      "alert": false
     }
   ]
 }

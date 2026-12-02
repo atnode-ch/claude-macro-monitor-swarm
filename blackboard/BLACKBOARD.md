@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-02 11:14 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-02 17:08 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -98,14 +98,14 @@ _Rendered 2026-12-02 11:14 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Chicago Fed NFCI** | 2026-11-27 | nfci -0.41; nfci +0.01 chg; anfci -0.43; anfci +0.01 chg | nfci -0.42; nfci +0.01 chg; anfci -0.44; anfci +0.01 chg |  |  | _pending analysis_ [source](https://www.chicagofed.org/research/data/nfci/current-data) |
+| **Chicago Fed NFCI** | 2026-11-27 | nfci -0.41; nfci +0.01 chg; anfci -0.43; anfci +0.01 chg | nfci -0.42; nfci +0.01 chg; anfci -0.44; anfci +0.01 chg | unconfirmed |  | NFCI -0.407 (prior -0.420, revised from -0.444 logged), up 0.013. ANFCI -0.428. Still loose, no zero cross, no consensus exists. Third weekly rise in four; tightening continues but is immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W48 | hy_oas +29bp over 5d (level 3.72) |  | unconfirmed |  | HY OAS 3.72 (+29bp over 5d, W47 3.52), above the 25bp threshold; VIX 26.36 (28.44). 2y 4.63 (-13bp), 10y 4.91 (-13bp), 10y2y flat at 0.28, 10y3m 0.55 (0.70). Credit stress persists as yields fall. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-11-20 | nfci -0.44; nfci +0.01 chg; anfci -0.44; anfci +0.01 chg | nfci -0.45; nfci +0.01 chg; anfci -0.45; anfci +0.00 chg | unconfirmed |  | NFCI -0.444 (prior -0.450, revised from -0.478 logged), up 0.006. ANFCI -0.443. Still loose, no zero cross, no consensus exists. Mild tightening begins to echo the W47 HY and VIX move; immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W47 | hy_oas +32bp over 5d (level 3.52) |  | unconfirmed |  | HY OAS +32bp to 3.52 (W46 3.20), above the 25bp threshold, and VIX 18.7 to 28.44. 2y -10bp to 4.76, 10y -6bp to 5.04, 10y2y 0.28 (0.24). Credit stress now joins the rates move; NFCI still needed. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-11-13 | nfci -0.48; nfci -0.01 chg; anfci -0.50; anfci -0.01 chg | nfci -0.47; nfci -0.00 chg; anfci -0.49; anfci -0.01 chg | unconfirmed |  | NFCI -0.478 (prior -0.473), down 0.005, a small easing after the earlier run of weekly rises. ANFCI -0.502. Well below zero, no zero cross, no consensus exists. Immaterial alone; no HY or curve data in this print. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W46 | hy_oas -28bp over 5d (level 3.20); ust_2y +40bp over 5d (level 4.86); ust_10y +26bp over 5d (level 5.10) |  | unconfirmed |  | 2y +40bp in 5d to 4.86 and 10y +26bp to 5.10 while HY OAS tightened 28bp to 3.20: a rates repricing, not credit stress. 10y2y 0.24. VIX 18.7. FedWatch path unconfirmed (no current reading found). [source](https://fred.stlouisfed.org/) |
 
-**Current stance:** Financial conditions remain loose but are tightening slightly. NFCI -0.444 (up 0.006, no zero cross) now leans toward the W47 signals: HY OAS widened 32bp to 3.52, VIX 28.44, 2y 4.76, 10y 5.04, 10y2y 0.28, 10y3m 0.70. SLOOS C&I net tightening 1.7%. Prior week NFCI was revised from -0.478 to -0.450. CME FedWatch path unconfirmed. Would firm on NFCI toward zero or HY above 4.00; would fade if HY retraces. _(updated 2026-11-26 11:09 ET)_
+**Current stance:** Financial conditions remain loose but are tightening gradually. NFCI -0.407 (up 0.013, no zero cross) is the largest weekly rise in the logged run and keeps pace with the W47 signals: HY OAS widened 32bp to 3.52, VIX 28.44, 10y2y 0.28, SLOOS C&I net tightening 1.7%. Prior NFCI was revised from -0.444 to -0.420. CME FedWatch path unconfirmed. Would firm on NFCI toward zero or HY above 4.00; would fade if HY retraces. _(updated 2026-12-02 17:08 ET)_
 
 **Latest market levels** (as of 2026-11-27):
 
@@ -139,10 +139,10 @@ Last week's cracks did not spread to the hard data. October core PCE rose 0.3% m
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-02 11:13 ET | 0.0 | ok |
-| Labor | 2026-12-02 11:13 ET | 0.0 | ok |
-| Growth & Activity | 2026-12-02 11:13 ET | 0.0 | ok |
-| Housing | 2026-12-02 11:13 ET | 0.0 | ok |
-| Sentiment & Surveys | 2026-12-02 11:13 ET | 0.0 | ok |
-| Central Banks & Policy | 2026-12-02 11:13 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2026-12-02 11:13 ET | 0.0 | ok |
+| Inflation | 2026-12-02 11:13 ET | 5.9 | ok |
+| Labor | 2026-12-02 11:13 ET | 5.9 | ok |
+| Growth & Activity | 2026-12-02 11:13 ET | 5.9 | ok |
+| Housing | 2026-12-02 11:13 ET | 5.9 | ok |
+| Sentiment & Surveys | 2026-12-02 11:13 ET | 5.9 | ok |
+| Central Banks & Policy | 2026-12-02 11:13 ET | 5.9 | ok |
+| Financial Conditions & Markets | 2026-12-02 11:13 ET | 5.9 | ok |

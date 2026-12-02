@@ -17,15 +17,6 @@
       "needs_fetch": false,
       "tier": 3,
       "detected_at": "2026-12-02 11:13 ET"
-    },
-    {
-      "domain": "markets",
-      "report": "nfci",
-      "ref": "2026-11-27",
-      "path": "data/releases/markets/nfci/2026-11-27.json",
-      "needs_fetch": false,
-      "tier": 3,
-      "detected_at": "2026-12-02 11:13 ET"
     }
   ]
 }
