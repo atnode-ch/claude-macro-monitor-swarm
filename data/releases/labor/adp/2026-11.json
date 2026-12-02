@@ -1,0 +1,22 @@
+{
+  "domain": "labor",
+  "report": "adp",
+  "name": "ADP employment",
+  "ref": "2026-11",
+  "tier": 3,
+  "detected_at": "2026-12-02 11:13 ET",
+  "source": "fred",
+  "source_url": "https://adpemploymentreport.com/",
+  "metrics": {
+    "private_payrolls_k.diff": 76.0
+  },
+  "prior": {
+    "private_payrolls_k.diff": 67.0
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis"
+}

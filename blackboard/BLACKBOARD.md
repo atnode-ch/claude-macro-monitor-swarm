@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-02 11:09 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-02 11:14 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -23,12 +23,12 @@ _Rendered 2026-12-02 11:09 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **ADP employment** | 2026-11 | private payrolls +76k chg | private payrolls +67k chg |  |  | _pending analysis_ [source](https://adpemploymentreport.com/) |
 | **JOLTS** | 2026-10 | openings 7,739k; openings +214k chg; quits rate 2.10% | openings 7,525k; openings +335k chg; quits rate 2.20% | unconfirmed |  | Openings rose 214k to 7,739k from 7,525k; quits rate eased to 2.1% from 2.2%. No consensus found. Rising openings argue against a labour-market turn; softer quits give no wage-pressure signal. Neutral to mildly hawkish for rates. [source](https://www.bls.gov/news.release/jolts.htm) |
 | **Initial Jobless Claims** | 2026-11-21 | initial 189,000; initial -13,000 chg; initial 4wk 196,000; continuing 1,697,000 | initial 202,000; initial +0.00 chg; initial 4wk 197,500; continuing 1,697,000 | unconfirmed |  | Initial claims 189k, -13k w/w from 202k (prior revised down from 203k); consensus not found. 4-week average 196k from 197.5k, continuing 1.697M, unchanged. Layoffs low, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **Initial Jobless Claims** | 2026-11-14 | initial 203,000; initial +1,000 chg; initial 4wk 197,750; continuing 1,763,000 | initial 202,000; initial +11,000 chg; initial 4wk 195,750; continuing 1,763,000 | unconfirmed |  | Initial claims 203k, +1k w/w from 202k (prior revised up from 200k); consensus not found. 4-week average 197.75k (prior 195.75k), continuing 1.763M. Still low, drifting up slowly, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **UK Labour Market (ONS)** | 2026-09 | unemployment rate 4.60%; awe regular yoy 3.50; payrolled employees chg -34.0k |  | awe regular yoy 3.60 | awe_regular_yoy -0.1 | Unemployment 4.6% (3M to Sep) vs 4.7% prior, regular pay 3.5% vs 3.6% expected and 3.7% prior. Oct payrolled change -34k is flash, one source, unconfirmed. Vacancies 690k. Pay cooling eases BoE hike risk. [source](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest) |
 | **Initial Jobless Claims** | 2026-11-07 | initial 200,000; initial +9,000 chg; initial 4wk 195,250; continuing 1,697,000 | initial 191,000; initial -4,000 chg; initial 4wk 195,250; continuing 1,697,000 | unconfirmed |  | Initial claims 200k, +9k w/w from 191k (prior revised up from 189k); consensus not found. 4-week average 195.25k, continuing 1.697M. Still low, no turn signal, low-hire, low-fire holds. [source](https://www.dol.gov/ui/data.pdf) |
-| **Non-Farm Payrolls** | 2026-10 | payrolls +165k chg; unemployment rate 4.10%; unemployment rate -0.10pp chg; ahe +0.4% m/m; ahe 3.1% y/y | payrolls +60k chg; unemployment rate 4.20%; unemployment rate +0.10pp chg; ahe +0.3% m/m; ahe 3.2% y/y | unconfirmed |  | October payrolls +165k (prior +60k), unemployment 4.1% (from 4.2%), AHE +0.37% m/m (prior 0.265%), 3.12% y/y (prior 3.16%). No consensus found. Firm jobs with a faster m/m wage print; y/y wages still near 3.1%. [source](https://www.bls.gov/news.release/empsit.htm) |
 
 **Current stance:** Labour market is low-hire, low-fire in the US, with a firm tone. October payrolls +165k (prior +60k), unemployment 4.1%, AHE +0.37% m/m. Claims 189k (-13k), 4-week average 196k, continuing 1.697M (below the 1.8M trigger). JOLTS openings rose to 7,739k from 7,525k, quits rate 2.1% from 2.2%. UK: cooling pay with falling jobless rate. Would change on 4-week claims above 215k, continuing claims above 1.8M, falling openings, AHE m/m above 0.3%, or UK pay re-accelerating. _(updated 2026-12-02 11:09 ET)_
 
@@ -98,12 +98,12 @@ _Rendered 2026-12-02 11:09 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **Chicago Fed NFCI** | 2026-11-27 | nfci -0.41; nfci +0.01 chg; anfci -0.43; anfci +0.01 chg | nfci -0.42; nfci +0.01 chg; anfci -0.44; anfci +0.01 chg |  |  | _pending analysis_ [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W48 | hy_oas +29bp over 5d (level 3.72) |  | unconfirmed |  | HY OAS 3.72 (+29bp over 5d, W47 3.52), above the 25bp threshold; VIX 26.36 (28.44). 2y 4.63 (-13bp), 10y 4.91 (-13bp), 10y2y flat at 0.28, 10y3m 0.55 (0.70). Credit stress persists as yields fall. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-11-20 | nfci -0.44; nfci +0.01 chg; anfci -0.44; anfci +0.01 chg | nfci -0.45; nfci +0.01 chg; anfci -0.45; anfci +0.00 chg | unconfirmed |  | NFCI -0.444 (prior -0.450, revised from -0.478 logged), up 0.006. ANFCI -0.443. Still loose, no zero cross, no consensus exists. Mild tightening begins to echo the W47 HY and VIX move; immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W47 | hy_oas +32bp over 5d (level 3.52) |  | unconfirmed |  | HY OAS +32bp to 3.52 (W46 3.20), above the 25bp threshold, and VIX 18.7 to 28.44. 2y -10bp to 4.76, 10y -6bp to 5.04, 10y2y 0.28 (0.24). Credit stress now joins the rates move; NFCI still needed. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-11-13 | nfci -0.48; nfci -0.01 chg; anfci -0.50; anfci -0.01 chg | nfci -0.47; nfci -0.00 chg; anfci -0.49; anfci -0.01 chg | unconfirmed |  | NFCI -0.478 (prior -0.473), down 0.005, a small easing after the earlier run of weekly rises. ANFCI -0.502. Well below zero, no zero cross, no consensus exists. Immaterial alone; no HY or curve data in this print. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W46 | hy_oas -28bp over 5d (level 3.20); ust_2y +40bp over 5d (level 4.86); ust_10y +26bp over 5d (level 5.10) |  | unconfirmed |  | 2y +40bp in 5d to 4.86 and 10y +26bp to 5.10 while HY OAS tightened 28bp to 3.20: a rates repricing, not credit stress. 10y2y 0.24. VIX 18.7. FedWatch path unconfirmed (no current reading found). [source](https://fred.stlouisfed.org/) |
-| **Chicago Fed NFCI** | 2026-11-06 | nfci -0.46; nfci +0.00 chg; anfci -0.48; anfci +0.00 chg | nfci -0.47; nfci +0.01 chg; anfci -0.48; anfci +0.00 chg | unconfirmed |  | NFCI -0.462 (prior -0.465), up 0.003, the smallest weekly rise in the logged run. ANFCI -0.477, unchanged. Well below zero, no zero cross, no consensus exists. Immaterial alone; no HY or curve data to confirm. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 
 **Current stance:** Financial conditions remain loose but are tightening slightly. NFCI -0.444 (up 0.006, no zero cross) now leans toward the W47 signals: HY OAS widened 32bp to 3.52, VIX 28.44, 2y 4.76, 10y 5.04, 10y2y 0.28, 10y3m 0.70. SLOOS C&I net tightening 1.7%. Prior week NFCI was revised from -0.478 to -0.450. CME FedWatch path unconfirmed. Would firm on NFCI toward zero or HY above 4.00; would fade if HY retraces. _(updated 2026-11-26 11:09 ET)_
 
@@ -139,10 +139,10 @@ Last week's cracks did not spread to the hard data. October core PCE rose 0.3% m
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-02 07:42 ET | 3.5 | ok |
-| Labor | 2026-12-02 07:42 ET | 3.5 | ok |
-| Growth & Activity | 2026-12-02 07:42 ET | 3.5 | ok |
-| Housing | 2026-12-02 07:42 ET | 3.5 | ok |
-| Sentiment & Surveys | 2026-12-02 07:42 ET | 3.5 | ok |
-| Central Banks & Policy | 2026-12-02 07:42 ET | 3.5 | ok |
-| Financial Conditions & Markets | 2026-12-02 07:42 ET | 3.5 | ok |
+| Inflation | 2026-12-02 11:13 ET | 0.0 | ok |
+| Labor | 2026-12-02 11:13 ET | 0.0 | ok |
+| Growth & Activity | 2026-12-02 11:13 ET | 0.0 | ok |
+| Housing | 2026-12-02 11:13 ET | 0.0 | ok |
+| Sentiment & Surveys | 2026-12-02 11:13 ET | 0.0 | ok |
+| Central Banks & Policy | 2026-12-02 11:13 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2026-12-02 11:13 ET | 0.0 | ok |
