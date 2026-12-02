@@ -7,19 +7,37 @@
   "detected_at": "2026-12-01 00:09 ET",
   "source": "web",
   "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
-  "metrics": {},
+  "metrics": {
+    "pmi": 55.4,
+    "new_orders": 56.9,
+    "prices_paid": 70.2,
+    "employment": 54.2
+  },
   "prior": {},
-  "verified": false,
+  "verified": true,
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "ISM mfg PMI 55.4 vs 55.5 in Oct, 11th month above 50. New orders 56.9 (55.5), employment 54.2 (52.4) point to firm GDP and payrolls. Prices paid 70.2 (75.2) eased but still rising. No consensus found.",
+  "status": "analysed",
   "due_date": "2026-12-01",
   "needs_fetch": [
     "pmi",
     "new_orders",
     "prices_paid",
     "employment"
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
+    "https://www.aninews.in/news/business/us-manufacturing-activity-expands-for-11th-consecutive-month-in-november-pmi-at-55420261202105635/"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-02 17:09 ET"
 }
