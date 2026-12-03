@@ -21,8 +21,18 @@
   },
   "verified": true,
   "consensus": null,
-  "consensus_source": null,
+  "consensus_source": "No survey consensus found for the week ended 2026-11-28",
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis"
+  "read": "Initial claims 181k, -10k w/w from 191k (prior revised up from 189k); consensus not found. 4-week average 194k from 196.5k, continuing 1.73M, unchanged. Layoffs low and falling, no turn signal.",
+  "status": "analysed",
+  "fields": null,
+  "sources": [],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-03 11:09 ET"
 }

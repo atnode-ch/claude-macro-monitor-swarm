@@ -1,34 +1,3 @@
 {
-  "items": [
-    {
-      "report": "umich",
-      "ref": "2026-11",
-      "path": "data/releases/sentiment/umich/2026-11.json",
-      "alert": false
-    },
-    {
-      "report": "jolts",
-      "ref": "2026-10",
-      "path": "data/releases/labor/jolts/2026-10.json",
-      "alert": false
-    },
-    {
-      "report": "nfci",
-      "ref": "2026-11-27",
-      "path": "data/releases/markets/nfci/2026-11-27.json",
-      "alert": false
-    },
-    {
-      "report": "adp",
-      "ref": "2026-11",
-      "path": "data/releases/labor/adp/2026-11.json",
-      "alert": false
-    },
-    {
-      "report": "ism_mfg",
-      "ref": "2026-11",
-      "path": "data/releases/growth/ism_mfg/2026-11.json",
-      "alert": false
-    }
-  ]
+  "items": []
 }

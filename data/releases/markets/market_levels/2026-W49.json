@@ -27,11 +27,21 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "2y +21bp to 4.84 (W48 4.63), above the 18bp trigger; 10y 5.06 (+15bp). HY OAS 3.51 (-21bp from 3.72), VIX 19.26 (26.36): credit stress unwinds as yields rise. 10y2y 0.22 (0.28). FedWatch path unconfirmed.",
+  "status": "analysed",
   "signals": [
     "ust_2y +21bp over 5d (level 4.84)"
   ],
   "fedwatch_check_needed": true,
-  "as_of": "2026-12-01"
+  "as_of": "2026-12-01",
+  "fields": null,
+  "sources": [],
+  "alert": {
+    "alert": true,
+    "material": true,
+    "reasons": [
+      "market move: ust_2y +21bp over 5d (level 4.84)"
+    ]
+  },
+  "analysed_at": "2026-12-03 11:09 ET"
 }

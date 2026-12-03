@@ -1,6 +1,6 @@
 {
   "domain": "growth",
-  "stance": "Growth: Q3 advance GDP 3.4% SAAR. Spending strong. ISM services 54.5 verified. ISM manufacturing Nov 55.4 (Oct 55.5): new orders 56.9 and employment 54.2 rose, prices paid 70.2 fell from 75.2. Leads stay supportive. Oct IP fell 0.43% m/m, a soft hard-data gap vs surveys. Watch IP revisions, CARTS, retail control group, core capex.",
-  "updated_at": "2026-12-02 17:09 ET",
-  "from": "ism_mfg 2026-11"
+  "stance": "Growth: Q3 advance GDP 3.4% SAAR. Spending strong. ISM services Nov 55.8 (Oct 54.5): new orders 61.9 and prices paid 68.5 (73.0) eased inflation pressure, but employment fell to 48.9, a payrolls risk. ISM manufacturing Nov 55.4 (Oct 55.5), orders 56.9, employment 54.2. Leads supportive on demand. Oct IP fell 0.43% m/m, a soft hard-data gap vs surveys. Watch IP revisions, CARTS, retail control group, core capex, payrolls.",
+  "updated_at": "2026-12-03 11:10 ET",
+  "from": "ism_services 2026-11"
 }
