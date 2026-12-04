@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 15:34 ET",
+  "generated_at": "2026-12-04 16:23 ET",
   "cb_meetings": {
     "fed": [
       "2021-01-27",
@@ -99,14 +99,6 @@
     ]
   },
   "events": [
-    {
-      "date": "2026-11-26",
-      "time_et": "08:30",
-      "report": "claims",
-      "name": "Initial Jobless Claims",
-      "source": "estimate",
-      "weekday": "Thu"
-    },
     {
       "date": "2026-12-01",
       "time_et": null,
@@ -481,6 +473,30 @@
       "name": "Initial Jobless Claims",
       "source": "estimate",
       "weekday": "Thu"
+    },
+    {
+      "date": "2027-01-18",
+      "time_et": "08:30",
+      "report": "retail",
+      "name": "Retail Sales",
+      "source": "estimate",
+      "weekday": "Mon"
+    },
+    {
+      "date": "2027-01-18",
+      "time_et": "08:30",
+      "report": "starts",
+      "name": "Housing Starts & Building Permits",
+      "source": "estimate",
+      "weekday": "Mon"
+    },
+    {
+      "date": "2027-01-18",
+      "time_et": "09:15",
+      "report": "indpro",
+      "name": "Industrial Production",
+      "source": "estimate",
+      "weekday": "Mon"
     }
   ],
   "errors": []

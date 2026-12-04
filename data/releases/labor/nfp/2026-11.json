@@ -1,0 +1,30 @@
+{
+  "domain": "labor",
+  "report": "nfp",
+  "name": "Non-Farm Payrolls",
+  "ref": "2026-11",
+  "tier": 1,
+  "detected_at": "2026-12-04 16:23 ET",
+  "source": "fred",
+  "source_url": "https://www.bls.gov/news.release/empsit.htm",
+  "metrics": {
+    "payrolls_k.diff": -6.0,
+    "unemployment_rate.level": 4.0,
+    "unemployment_rate.diff": -0.1,
+    "ahe.chg_pct": 0.21,
+    "ahe.yoy_pct": 2.973
+  },
+  "prior": {
+    "payrolls_k.diff": 144.0,
+    "unemployment_rate.level": 4.1,
+    "unemployment_rate.diff": -0.1,
+    "ahe.chg_pct": 0.37,
+    "ahe.yoy_pct": 3.175
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis"
+}
