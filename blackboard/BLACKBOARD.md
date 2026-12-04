@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-04 16:24 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-04 17:11 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -23,14 +23,14 @@ _Rendered 2026-12-04 16:24 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Non-Farm Payrolls** | 2026-11 | payrolls -6k chg; unemployment rate 4.00%; unemployment rate -0.10pp chg; ahe +0.2% m/m; ahe 3.0% y/y | payrolls +144k chg; unemployment rate 4.10%; unemployment rate -0.10pp chg; ahe +0.4% m/m; ahe 3.2% y/y |  |  | _pending analysis_ [source](https://www.bls.gov/news.release/empsit.htm) |
+| **Non-Farm Payrolls** | 2026-11 | payrolls -6k chg; unemployment rate 4.00%; unemployment rate -0.10pp chg; ahe +0.2% m/m; ahe 3.0% y/y | payrolls +144k chg; unemployment rate 4.10%; unemployment rate -0.10pp chg; ahe +0.4% m/m; ahe 3.2% y/y | unconfirmed |  | November payrolls -6k (prior +144k), unemployment 4.0% (from 4.1%), AHE +0.21% m/m (prior 0.37%), 2.97% y/y (prior 3.18%). No consensus found. Job loss with a falling jobless rate and cooler wages; soft for hiring, benign for inflation. [source](https://www.bls.gov/news.release/empsit.htm) |
 | **Initial Jobless Claims** | 2026-11-28 | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,730,000 | initial 191,000; initial -11,000 chg; initial 4wk 196,500; continuing 1,730,000 | unconfirmed |  | Initial claims 181k, -10k w/w from 191k (prior revised up from 189k); consensus not found. 4-week average 194k from 196.5k, continuing 1.73M, unchanged. Layoffs low and falling, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **ADP employment** | 2026-11 | private payrolls +76k chg | private payrolls +67k chg | unconfirmed |  | ADP November private payrolls +76k vs 67k prior in the packet (October first printed at 86k). No consensus found. ADP is an imperfect NFP proxy; modest gains fit low-hire, low-fire, and add no turn signal without claims or openings. [source](https://adpemploymentreport.com/) |
 | **JOLTS** | 2026-10 | openings 7,739k; openings +214k chg; quits rate 2.10% | openings 7,525k; openings +335k chg; quits rate 2.20% | unconfirmed |  | Openings rose 214k to 7,739k from 7,525k; quits rate eased to 2.1% from 2.2%. No consensus found. Rising openings argue against a labour-market turn; softer quits give no wage-pressure signal. Neutral to mildly hawkish for rates. [source](https://www.bls.gov/news.release/jolts.htm) |
 | **Initial Jobless Claims** | 2026-11-21 | initial 189,000; initial -13,000 chg; initial 4wk 196,000; continuing 1,697,000 | initial 202,000; initial +0.00 chg; initial 4wk 197,500; continuing 1,697,000 | unconfirmed |  | Initial claims 189k, -13k w/w from 202k (prior revised down from 203k); consensus not found. 4-week average 196k from 197.5k, continuing 1.697M, unchanged. Layoffs low, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **Initial Jobless Claims** | 2026-11-14 | initial 203,000; initial +1,000 chg; initial 4wk 197,750; continuing 1,763,000 | initial 202,000; initial +11,000 chg; initial 4wk 195,750; continuing 1,763,000 | unconfirmed |  | Initial claims 203k, +1k w/w from 202k (prior revised up from 200k); consensus not found. 4-week average 197.75k (prior 195.75k), continuing 1.763M. Still low, drifting up slowly, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 
-**Current stance:** Labour market is low-hire, low-fire in the US, with a firm tone. October payrolls +165k (prior +60k), unemployment 4.1%, AHE +0.37% m/m. ADP November +76k (prior 67k), a modest private hiring pace. Claims 181k (-10k), 4-week average 194k, continuing 1.73M (below the 1.8M trigger). JOLTS openings 7,739k from 7,525k, quits rate 2.1% from 2.2%. UK: cooling pay with falling jobless rate. Would change on 4-week claims above 215k, continuing claims above 1.8M, falling openings, AHE m/m above 0.3%, or UK pay re-accelerating. _(updated 2026-12-03 11:09 ET)_
+**Current stance:** Labour market is low-hire, low-fire in the US, with the tone softening. November payrolls -6k (prior +144k), unemployment 4.0% from 4.1%, AHE +0.21% m/m, 2.97% y/y, so wage pressure eased. ADP November +76k. Claims 181k, 4-week average 194k, continuing 1.73M (below the 1.8M trigger). JOLTS openings 7,739k, quits rate 2.1%. Only payrolls are soft, so no labour-market turn yet. Would change on 4-week claims above 215k, continuing claims above 1.8M, falling openings, a second negative payroll print, or AHE m/m above 0.3%. _(updated 2026-12-04 17:11 ET)_
 
 ## Growth & Activity
 
@@ -139,10 +139,10 @@ Last week's cracks did not spread to the hard data. October core PCE rose 0.3% m
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-04 16:23 ET | 0.0 | ok |
-| Labor | 2026-12-04 16:23 ET | 0.0 | ok |
-| Growth & Activity | 2026-12-04 16:23 ET | 0.0 | ok |
-| Housing | 2026-12-04 16:23 ET | 0.0 | ok |
-| Sentiment & Surveys | 2026-12-04 16:23 ET | 0.0 | ok |
-| Central Banks & Policy | 2026-12-04 16:23 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2026-12-04 16:23 ET | 0.0 | ok |
+| Inflation | 2026-12-04 16:23 ET | 0.8 | ok |
+| Labor | 2026-12-04 16:23 ET | 0.8 | ok |
+| Growth & Activity | 2026-12-04 16:23 ET | 0.8 | ok |
+| Housing | 2026-12-04 16:23 ET | 0.8 | ok |
+| Sentiment & Surveys | 2026-12-04 16:23 ET | 0.8 | ok |
+| Central Banks & Policy | 2026-12-04 16:23 ET | 0.8 | ok |
+| Financial Conditions & Markets | 2026-12-04 16:23 ET | 0.8 | ok |

@@ -23,8 +23,19 @@
   },
   "verified": true,
   "consensus": null,
-  "consensus_source": null,
+  "consensus_source": "No November 2026 poll found in one targeted search",
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis"
+  "read": "November payrolls -6k (prior +144k), unemployment 4.0% (from 4.1%), AHE +0.21% m/m (prior 0.37%), 2.97% y/y (prior 3.18%). No consensus found. Job loss with a falling jobless rate and cooler wages; soft for hiring, benign for inflation.",
+  "status": "analysed",
+  "fields": null,
+  "sources": [],
+  "alert": {
+    "alert": true,
+    "material": false,
+    "reasons": [
+      "tier-1 release",
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-04 17:11 ET"
 }
