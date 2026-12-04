@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-04 17:11 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-04 17:48 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -127,22 +127,22 @@ _Rendered 2026-12-04 17:11 ET from data/. Do not edit by hand; edit data/ or rer
 
 ## Macro Synthesis
 
-**2026-W48: Hot economy holds: core PCE 0.3% m/m, claims at 189k and capex orders firm, while HY spreads widen another 30bp**
+**2026-W49: Hot economy, softer jobs: November payrolls -6k against ISM above 55 and core PCE at 3.3% y/y, with the FOMC next**
 
-Last week's cracks did not spread to the hard data. October core PCE rose 0.3% m/m and 3.3% y/y, up from 3.1%, so inflation is still drifting away from target. Initial claims fell to 189,000 and continuing claims held at 1.697M, well below the 1.8M trigger. Core capex orders rose 1.2% in October, a second month of gains. New home sales rebounded to 701k, though off a revised-down September. Consumer surveys improved: UMich final sentiment 51.5 with 1y inflation expectations down to 3.7%. The one domain moving the other way is credit: HY OAS widened 30bp to 3.77% in the week to 25 Nov and VIX rose to 28.3, while Treasury yields fell. Markets are pricing slower growth that the data have not yet shown. The Fed held at 3.75-4.00% in October with two hike dissents; nothing this week argues for a cut.
+The week tested the hot-economy view from the labour side. November payrolls fell 6k after +144k, and ISM Services employment slipped to 48.9. The rest of the labour data did not confirm a turn: unemployment fell to 4.0%, initial claims dropped to 181,000, continuing claims held at 1.73M and October JOLTS openings rose 214k to 7,739,000. Demand stayed firm, with ISM Manufacturing at 55.4 and ISM Services at 55.8 on new orders of 61.9. Wage growth cooled to 0.2% m/m and 2.97% y/y, and ISM prices paid eased in both surveys, but core PCE is still 3.3% y/y. Markets read the week as hawkish: the 2y rose 25bp and the 10y 22bp in the week to 2 December, while HY spreads narrowed 29bp and the VIX fell to 18.4. The credit stress flagged last week has unwound. The FOMC decision and November CPI next week decide whether hike talk survives a negative payroll print.
 
-**Regime watch:** The hot-economy regime survived its first test: core PCE stayed at 0.3%, claims fell and capex orders firmed. The open risk is credit. A regime change is confirmed if HY OAS reaches 4.00% and NFCI moves toward zero while November payrolls slow sharply, claims rise toward 215,000 and ISM new orders fall toward 50. That would make the Fed choose between a stalling economy and 3.3% core PCE, the dual-mandate dilemma. It is denied if spreads retrace, November payrolls and ISM stay firm, and yields rebuild; then the credit move was positioning, and the Fed debate stays on a hike.
-**Week ahead:** Tue 2026-12-01 ISM Manufacturing PMI; Tue 2026-12-01 JOLTS; Thu 2026-12-03 ISM Services PMI; Thu 2026-12-03 Initial Jobless Claims; Fri 2026-12-04 Non-Farm Payrolls
+**Regime watch:** The hot-economy regime holds, but its labour leg is now the weak point. Last week's test was a credit move plus a payroll slowdown. Credit reversed, so that leg is denied; payrolls did slow, to -6k, but claims, unemployment and openings did not follow. A turn is confirmed if claims rise toward 215,000, continuing claims pass 1.8M and December payrolls are negative again while core CPI stays at 0.3% m/m: that is the dual-mandate dilemma. It is denied if November core CPI prints 0.3% or more with claims near 180,000, which keeps the hike debate open. Core CPI at 0.2% with a dovish FOMC statement would point to a pause regime instead.
+**Week ahead:** Mon 2026-12-07 Chicago Fed CARTS retail nowcast; Tue 2026-12-08 Trade Balance; Wed 2026-12-09 FOMC decision; Thu 2026-12-10 CPI; Thu 2026-12-10 Initial Jobless Claims
 **Swarm health:** all domains fresh
 
 ## Collector health
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-04 16:23 ET | 0.8 | ok |
-| Labor | 2026-12-04 16:23 ET | 0.8 | ok |
-| Growth & Activity | 2026-12-04 16:23 ET | 0.8 | ok |
-| Housing | 2026-12-04 16:23 ET | 0.8 | ok |
-| Sentiment & Surveys | 2026-12-04 16:23 ET | 0.8 | ok |
-| Central Banks & Policy | 2026-12-04 16:23 ET | 0.8 | ok |
-| Financial Conditions & Markets | 2026-12-04 16:23 ET | 0.8 | ok |
+| Inflation | 2026-12-04 16:23 ET | 1.4 | ok |
+| Labor | 2026-12-04 16:23 ET | 1.4 | ok |
+| Growth & Activity | 2026-12-04 16:23 ET | 1.4 | ok |
+| Housing | 2026-12-04 16:23 ET | 1.4 | ok |
+| Sentiment & Surveys | 2026-12-04 16:23 ET | 1.4 | ok |
+| Central Banks & Policy | 2026-12-04 16:23 ET | 1.4 | ok |
+| Financial Conditions & Markets | 2026-12-04 16:23 ET | 1.4 | ok |
