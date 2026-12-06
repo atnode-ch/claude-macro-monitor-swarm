@@ -154,6 +154,8 @@ def umich_map(rep, front=None):
             front = C.umich_front()
         except Exception:
             front = None
+    if front and front.get("_unparsed"):
+        print(f"UMICH front page: could not read {json.dumps(front['_unparsed'])}", file=sys.stderr)
     first = smap[next(iter(rep["parts"].values()))["id"]]
     if front and (not first or front["month"] > first[-1][0]):
         for name, part in rep["parts"].items():

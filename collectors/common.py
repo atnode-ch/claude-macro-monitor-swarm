@@ -153,18 +153,21 @@ def umich_csv(table, col=1, text=None):
 
 def _infl_from_sentence(text, keyword):
     """Expectation figure from the survey's prose, without guessing: 'fell from
-    3.7% last month to 3.5% this month' -> 3.5; 'unchanged at 3.2%' -> 3.2; a
-    sentence with one percentage -> that; anything else -> None."""
-    m = re.search(keyword + r"(?:[^.]|\.(?=\d))*(?:\.|$)", text, re.I)   # a decimal point doesn't end it
-    if not m:
-        return None
-    sent = m.group(0)
-    for pat in (r"\bto (\d+(?:\.\d+)?)%", r"\bat (\d+(?:\.\d+)?)%", r"(\d+(?:\.\d+)?)% this month"):
-        hit = re.search(pat, sent)
-        if hit:
-            return float(hit.group(1))
-    nums = re.findall(r"(\d+(?:\.\d+)?)%", sent)
-    return float(nums[0]) if len(nums) == 1 else None
+    3.7% last month to 3.5% this month' -> 3.5; 'unchanged at 3.2%' -> 3.2.
+    Every mention is tried (the page also names the series in chart titles and
+    links, with several figures and no anchor); an anchored sentence wins, a
+    sentence with a single figure is the fallback; otherwise None."""
+    single = None
+    for m in re.finditer(keyword + r"(?:[^.]|\.(?=\d))*(?:\.|$)", text, re.I):   # a decimal point doesn't end it
+        sent = m.group(0)
+        for pat in (r"\bto (\d+(?:\.\d+)?)%", r"\bat (\d+(?:\.\d+)?)%", r"(\d+(?:\.\d+)?)% this month"):
+            hit = re.search(pat, sent)
+            if hit:
+                return float(hit.group(1))
+        nums = re.findall(r"(\d+(?:\.\d+)?)%", sent)
+        if single is None and len(nums) == 1:
+            single = float(nums[0])
+    return single
 
 
 def umich_front(text=None):
@@ -174,20 +177,28 @@ def umich_front(text=None):
     if text is None:
         text = http_get("https://www.sca.isr.umich.edu/", timeout=30)
     import html as _html
+    # block ends close a sentence, so a title without a full stop can't run into the next paragraph
+    text = re.sub(r"(?i)</(?:p|h[1-6]|li|td|th|div|tr|caption|figcaption)>|<br\s*/?>", " . ", text)
     t = _html.unescape(re.sub(r"<[^>]+>", " ", text))
     t = re.sub(r"[\u2010-\u2015\u2212\u00ad]", "-", t)          # non-breaking / en / soft hyphens
     t = re.sub(r"\s+", " ", t.replace("\u00a0", " "))
     head = re.search(r"(Preliminary|Final) Results for ([A-Za-z]+) (\d{4})", t)
     if not head or head.group(2).lower() not in MONTH_NAMES:
         return None
-    sent = re.search(r"Index of Consumer Sentiment\s+(\d+(?:\.\d+)?)", t)
+    sent = re.search(r"Index of Consumer Sentiment[\s.]+(\d+(?:\.\d+)?)", t)
     if not sent:
         return None
-    return {"month": date(int(head.group(3)), MONTH_NAMES.index(head.group(2).lower()) + 1, 1),
-            "vintage": "preliminary" if head.group(1) == "Preliminary" else "final",
-            "sentiment": float(sent.group(1)),
-            "infl_exp_1y": _infl_from_sentence(t, r"(?:year[- ]ahead|one[- ]year|short[- ]run) inflation expectations"),
-            "infl_exp_5y": _infl_from_sentence(t, r"(?:long[- ]run|long[- ]term|five[- ]year) inflation expectations")}
+    keys = {"infl_exp_1y": r"(?:year[- ]ahead|one[- ]year|short[- ]run) inflation expectations",
+            "infl_exp_5y": r"(?:long[- ]?\s?run|long[- ]?\s?term|five[- ]year) inflation expectations"}
+    out = {"month": date(int(head.group(3)), MONTH_NAMES.index(head.group(2).lower()) + 1, 1),
+           "vintage": "preliminary" if head.group(1) == "Preliminary" else "final",
+           "sentiment": float(sent.group(1))}
+    for k, kw in keys.items():
+        out[k] = _infl_from_sentence(t, kw)
+        if out[k] is None:   # keep what was seen, so the collector log shows why
+            out.setdefault("_unparsed", {})[k] = [t[max(0, m.start() - 40):m.end() + 160]
+                                                   for m in re.finditer(kw, t, re.I)][:3]
+    return out
 
 
 def fred_csv(series_id, text=None, years=4):
