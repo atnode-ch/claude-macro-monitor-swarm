@@ -219,7 +219,8 @@
             "awe_regular_yoy",
             "payrolled_employees_chg_k"
           ],
-          "release_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest"
+          "release_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest",
+          "time_et": "02:00"
         }
       ]
     },
@@ -246,7 +247,7 @@
             }
           },
           "release_url": "https://www.bea.gov/data/gdp/gross-domestic-product",
-          "calendar_match": "GDP"
+          "calendar_match": "re:^(GDP \\((Advance|Second|Third) Estimate\\)|Gross Domestic Product$)"
         },
         {
           "id": "retail",
@@ -356,7 +357,8 @@
             "prices_paid",
             "employment"
           ],
-          "release_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+          "release_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+          "time_et": "10:00"
         },
         {
           "id": "ism_services",
@@ -375,7 +377,8 @@
             "prices_paid",
             "employment"
           ],
-          "release_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+          "release_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+          "time_et": "10:00"
         },
         {
           "id": "carts",
@@ -524,7 +527,8 @@
             "expectations",
             "jobs_plentiful_minus_hard"
           ],
-          "release_url": "https://www.conference-board.org/topics/consumer-confidence"
+          "release_url": "https://www.conference-board.org/topics/consumer-confidence",
+          "time_et": "10:00"
         },
         {
           "id": "ifo",
@@ -542,7 +546,8 @@
             "current_assessment",
             "expectations"
           ],
-          "release_url": "https://www.ifo.de/en/ifo-business-climate-index"
+          "release_url": "https://www.ifo.de/en/ifo-business-climate-index",
+          "time_et": "04:00"
         }
       ]
     },

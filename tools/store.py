@@ -71,14 +71,20 @@ def health(now, stale_hours=None):
         doms.append(rec)
         if is_stale or errs:
             stale.append(rec)
+    from collectors import freshness
+    fresh = freshness.status(now, state)
     alert = ""
-    if stale:
+    if stale or fresh["missing"]:
         parts = []
         for s in stale:
             why = "stale" if s["stale"] else "errors"
             parts.append(f"{s['name']} ({why}; last ok {s['last_success'] or 'never'}{'; ' + '; '.join(s['errors']) if s['errors'] else ''})")
+        for m in fresh["missing"]:
+            parts.append(f"{m['name']} expected {m['date']} {m.get('time_et') or ''} ({m['source']}) but not ingested"
+                         f"; last seen {m['last_seen'] or 'never'}")
         alert = "HEALTH ALERT: " + " | ".join(parts) + ". The macro picture is blind here until these collectors recover."
-    return {"all_ok": not stale, "domains": doms, "alert_text": alert, "checked_at": C.fmt_et(now)}
+    return {"all_ok": not stale and not fresh["missing"], "domains": doms, "freshness": fresh,
+            "alert_text": alert, "checked_at": C.fmt_et(now)}
 
 
 def _num(v, nd=1, sign=False):

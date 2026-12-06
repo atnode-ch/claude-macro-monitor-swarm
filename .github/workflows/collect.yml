@@ -1,12 +1,18 @@
 name: collect
 
 # Free, deterministic release detection. No LLM runs here.
-# UTC crons: 13:00, 14:45, 20:15 = 09:00 / 10:45 / 16:15 ET in summer (EDT), one hour earlier in winter (EST).
+# Every 15 minutes through the US release windows, off the hour (GitHub delays
+# or drops top-of-hour schedules under load). UTC, so both EDT and EST are covered:
+#   12:07-16:52 UTC  08:30 / 09:15 / 10:00 ET prints in summer and winter
+#   18:07-19:52 UTC  FOMC 14:00 ET
+#   21:17 UTC        evening sweep
+# collectors.gate stops a firing in seconds unless a calendar release is due or
+# the last run is over 4 hours old, so most firings make no commit.
 on:
   schedule:
-    - cron: "0 13 * * 1-5"
-    - cron: "45 14 * * 1-5"
-    - cron: "15 20 * * 1-5"
+    - cron: "7,22,37,52 12-16 * * 1-5"
+    - cron: "7,22,37,52 18-19 * * 1-5"
+    - cron: "17 21 * * 1-5"
   workflow_dispatch:
     inputs:
       seed:
@@ -34,16 +40,28 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Gate
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python -m collectors.gate --force
+          else
+            python -m collectors.gate
+          fi
+
       - name: Tests
+        if: steps.gate.outputs.run == 'true'
         run: python -m unittest discover -s tests -t .
 
       - name: Release calendar
+        if: steps.gate.outputs.run == 'true'
         continue-on-error: true
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python -m collectors.calendar
 
       - name: Collect
+        if: steps.gate.outputs.run == 'true'
         id: collect
         env:
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
@@ -55,9 +73,11 @@ jobs:
           fi
 
       - name: Render blackboard
+        if: steps.gate.outputs.run == 'true'
         run: python -m tools.render_blackboard
 
       - name: Commit
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "macro-collector[bot]"
           git config user.email "macro-collector@users.noreply.github.com"
@@ -73,7 +93,7 @@ jobs:
       # for its next scheduled run. Set ROUTINE_FIRE_URL (+ ROUTINE_FIRE_TOKEN)
       # as repository secrets if your account offers an HTTP trigger for routines.
       - name: Fire release routine
-        if: steps.collect.outputs.new_count != '0' && env.ROUTINE_FIRE_URL != ''
+        if: steps.gate.outputs.run == 'true' && steps.collect.outputs.new_count != '0' && env.ROUTINE_FIRE_URL != ''
         env:
           ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
         run: |
@@ -83,7 +103,7 @@ jobs:
             -d "{\"text\": \"${{ steps.collect.outputs.new_count }} new release(s) queued\"}" || echo "fire failed; scheduled run will pick it up"
 
       - name: Fail on collector errors
-        if: steps.collect.outputs.error_count != '0'
+        if: steps.gate.outputs.run == 'true' && steps.collect.outputs.error_count != '0'
         run: |
           echo "::warning::collector errors; see data/state.json reports[*].error"
           exit 1

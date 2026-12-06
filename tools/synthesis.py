@@ -84,8 +84,10 @@ def digest(now=None):
 
 
 def _compact_health(h):
+    fr = h.get("freshness") or {}
     return {"all_ok": h["all_ok"], "alert_text": h["alert_text"],
-            "problems": [d for d in h["domains"] if d["stale"] or d["errors"]]}
+            "problems": [d for d in h["domains"] if d["stale"] or d["errors"]],
+            "missing_releases": fr.get("missing", []), "awaiting_releases": fr.get("awaiting", [])}
 
 
 def resolve_ref(ref):
@@ -350,7 +352,10 @@ def finalize(draft, now=None):
     kpis = [{"label": k["label"], "ref": k["ref"], "value": resolve_ref(k["ref"]), "unit": k.get("unit", "")}
             for k in draft.get("kpis", [])]
     h = store.health(now)
-    health_line = ("collectors ran on schedule with no errors (this does not yet confirm every expected release arrived)"
+    fr = h.get("freshness") or {}
+    health_line = (f"freshness verified against expected releases: {len(fr.get('arrived', []))} of {fr.get('expected', 0)} "
+                   f"calendar releases since {fr.get('since')} arrived, none missing; collectors ran with no errors"
+                   + (f"; still awaiting {', '.join(a['name'] for a in fr['awaiting'])}" if fr.get("awaiting") else "")
                    if h["all_ok"] else h["alert_text"])
     out = dict(draft)
     _, fri = _week_bounds(now)

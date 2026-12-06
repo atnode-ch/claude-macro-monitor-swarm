@@ -24,7 +24,7 @@ If items are pending, run the `macro-release` skill first so the week is complet
 python -m tools.synthesis digest
 ```
 
-It holds: health, releases detected this week, each domain's stance and latest prints, market levels with 5-day changes, next week's calendar, last week's regime line. If a domain has no stance or is stale, say so in the text.
+It holds: health (including `missing_releases`: calendar releases that never arrived; name each one in the text and don't treat that domain as current), releases detected this week, each domain's stance and latest prints, market levels with 5-day changes, next week's calendar, last week's regime line. If a domain has no stance or is stale, say so in the text.
 
 ## 2. Draft
 

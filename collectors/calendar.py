@@ -22,6 +22,7 @@ from collectors import common as C
 from collectors.engine import due_date
 
 CALENDAR = C.DATA / "calendar.json"
+PAST_DAYS = 14   # past events kept for the freshness check (collectors.freshness)
 MONTHS = {m: i for i, m in enumerate(
     ["january", "february", "march", "april", "may", "june", "july", "august",
      "september", "october", "november", "december"], start=1)}
@@ -108,10 +109,18 @@ def fred_api_dates(start, end):
 
 
 def match_report(summary, reports):
-    s = summary.lower()
+    """calendar_match is a case-insensitive substring, or a regex after 're:'.
+    A bare 'GDP' matched GDPNow, county GDP and Eurostat GDP, which would
+    make the freshness check flag releases we don't track."""
+    s = summary.strip()
     for rid, rep in reports.items():
         key = rep.get("calendar_match")
-        if key and key.lower() in s:
+        if not key:
+            continue
+        if key.startswith("re:"):
+            if re.search(key[3:], s, re.I):
+                return rid
+        elif key.lower() in s.lower():
             return rid
     return None
 
@@ -129,8 +138,19 @@ CADENCE = {
     "new_home": ({"rule": "day_of_month", "day": 24}, "10:00"),
     "durables": ({"rule": "day_of_month", "day": 26}, "08:30"),
     "jolts": ({"rule": "nth_business_day", "n": 5}, "10:00"),
-    "umich": ({"rule": "nth_weekday", "weekday": 4, "n": 4}, "10:00"),  # final, not the preliminary
+    "umich": ({"rule": "nth_weekday", "weekday": 4, "n": 4}, "10:00"),  # final
 }
+# Second release of a report in the same month (preliminary readings).
+PRELIM = {
+    "umich": ({"rule": "nth_weekday", "weekday": 4, "n": 2}, "10:00"),
+}
+
+
+def default_time(rid, rep):
+    """Release time when a source gives only the date."""
+    if rid in CADENCE:
+        return CADENCE[rid][1]
+    return rep.get("time_et")
 
 
 def build(now):
@@ -160,7 +180,7 @@ def build(now):
     for bank, dates in cb.items():
         for d in dates:
             dd = date.fromisoformat(d)
-            if today - timedelta(days=7) <= dd <= horizon:
+            if today - timedelta(days=PAST_DAYS) <= dd <= horizon:
                 events.append({"date": d, "time_et": C.decision_time_et(bank, dd),
                                "report": rid_for_bank[bank], "name": reports[rid_for_bank[bank]]["name"],
                                "source": "official"})
@@ -171,12 +191,12 @@ def build(now):
     except Exception as e:
         errors.append(f"bea: {e}")
     try:
-        official += fred_api_dates(today - timedelta(days=7), horizon)
+        official += fred_api_dates(today - timedelta(days=PAST_DAYS), horizon)
     except Exception as e:
         errors.append(f"fred_api: {e}")
     covered = set()
     for d, t, summary in official:
-        if not (today - timedelta(days=7) <= d <= horizon):
+        if not (today - timedelta(days=PAST_DAYS) <= d <= horizon):
             continue
         rid = match_report(summary, reports)
         if not rid:
@@ -185,8 +205,8 @@ def build(now):
         if key in covered:
             continue
         covered.add(key)
-        events.append({"date": d.isoformat(), "time_et": t, "report": rid, "name": reports[rid]["name"],
-                       "source": "official", "summary": summary})
+        events.append({"date": d.isoformat(), "time_et": t or default_time(rid, reports[rid]), "report": rid,
+                       "name": reports[rid]["name"], "source": "official", "summary": summary})
     covered_reports_month = {(e["report"], e["date"][:7]) for e in events}
 
     # cadence estimates and web-report due dates for this month and next
@@ -198,20 +218,24 @@ def build(now):
             d = due_date(rule, m0.year, m0.month)
             events.append({"date": d.isoformat(), "time_et": t, "report": rid, "name": reports[rid]["name"],
                            "source": "estimate"})
+        for rid, (rule, t) in PRELIM.items():
+            d = due_date(rule, m0.year, m0.month)
+            events.append({"date": d.isoformat(), "time_et": t, "report": rid,
+                           "name": reports[rid]["name"] + " (preliminary)", "source": "estimate", "vintage": "preliminary"})
         for rid, rep in reports.items():
             if rep.get("type") == "web" and rep.get("due_rule"):
                 d = due_date(rep["due_rule"], m0.year, m0.month)
-                events.append({"date": d.isoformat(), "time_et": None, "report": rid, "name": rep["name"],
+                events.append({"date": d.isoformat(), "time_et": rep.get("time_et"), "report": rid, "name": rep["name"],
                                "source": "estimate"})
     # weekly claims: every Thursday
-    d = today - timedelta(days=7)
+    d = today - timedelta(days=PAST_DAYS)
     while d <= horizon:
         if d.weekday() == 3:
             events.append({"date": d.isoformat(), "time_et": "08:30", "report": "claims",
                            "name": reports["claims"]["name"], "source": "estimate"})
         d += timedelta(days=1)
 
-    events = [e for e in events if today - timedelta(days=7) <= date.fromisoformat(e["date"]) <= horizon]
+    events = [e for e in events if today - timedelta(days=PAST_DAYS) <= date.fromisoformat(e["date"]) <= horizon]
     events.sort(key=lambda e: (e["date"], e["time_et"] or "99:99", e["report"]))
     for e in events:
         e["weekday"] = date.fromisoformat(e["date"]).strftime("%a")

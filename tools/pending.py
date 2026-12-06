@@ -7,6 +7,8 @@
                                               # validate analyst output, merge, compute surprise,
                                               # update stance, dequeue; prints the alert decision
     python -m tools.pending alerts            # alert texts for everything applied this run
+                                              # (plus a one-off line per expected release that never arrived)
+    python -m tools.pending health            # count of missing-release alerts not sent yet
 
 The analyst only ever writes data/inbox/<report>-<ref>.json. This module is
 the single writer of release records after the collector, so a malformed
@@ -17,7 +19,7 @@ import sys
 from pathlib import Path
 
 from collectors import common as C
-from tools import alert_gate, store
+from tools import alert_gate, consensus, store
 
 PENDING = C.DATA / "pending.json"
 OUTBOX = C.DATA / "outbox.json"
@@ -62,6 +64,7 @@ def cmd_brief(report, ref):
         "history": [{"ref": h["ref"], "metrics": h.get("metrics"), "consensus": h.get("consensus"),
                      "read": h.get("read")} for h in history],
         "series_context": rec.get("context"),
+        "preloaded_consensus": _preloaded(report, ref, rec),
         "current_stance": store.stance(dom["id"]).get("stance"),
         "lens_file": dom["lens"],
     }
@@ -71,6 +74,12 @@ def cmd_brief(report, ref):
                               "previous_consensus": rec.get("consensus"),
                               "consensus_source": rec.get("consensus_source")}
     print(json.dumps(packet, indent=2, ensure_ascii=False))
+
+
+def _preloaded(report, ref, rec):
+    det = C.parse_et(rec.get("detected_at"))
+    pre = consensus.lookup(report, ref, det.date() if det else None)
+    return None if pre is None else {k: pre.get(k) for k in ("ref", "consensus", "consensus_source", "sources", "release_date")}
 
 
 def _validate(out, rec, rep):
@@ -130,6 +139,12 @@ def cmd_apply(path):
     rec["fields"] = out.get("fields") or rec.get("fields")
     rec["consensus"] = out.get("consensus")
     rec["consensus_source"] = out.get("consensus_source")
+    if not rec["consensus"]:
+        pre = _preloaded(report, ref, rec)
+        keys = set((rec.get("metrics") or {}).keys())
+        if pre and set(pre["consensus"]) <= keys:
+            rec["consensus"] = pre["consensus"]
+            rec["consensus_source"] = f"{pre['consensus_source']} (collected before release)"
     rec["sources"] = out.get("sources") or []
     rec["read"] = out["read"].strip()
     gate = alert_gate.evaluate(rec)
@@ -182,17 +197,36 @@ def alert_text(rec):
     return "\n".join(lines)
 
 
+def _missing_release_alert(ob):
+    """One Slack line per expected release that never arrived (freshness
+    check), sent once per release. W49's missing GDP estimate went unnoticed
+    for 9 days."""
+    from collectors import freshness
+    st = freshness.status(C.now_et())
+    sent = set(ob.get("freshness_alerted", []))
+    new = [m for m in st["missing"] if f"{m['report']}:{m['date']}" not in sent]
+    if not new:
+        return None, []
+    lines = [f"{m['name']} was due {m['date']} {m.get('time_et') or ''} ({m['source']} date) and has not been ingested; "
+             f"last seen {m['last_seen'] or 'never'}." for m in new]
+    return "*Missing release*\n" + "\n".join(lines), [f"{m['report']}:{m['date']}" for m in new]
+
+
 def cmd_alerts(clear=False):
     ob = C.load_json(OUTBOX, {"items": []})
     texts = []
     for it in ob["items"]:
         if it["alert"]:
             texts.append(alert_text(C.load_json(C.ROOT / it["path"])))
+    miss_text, miss_keys = _missing_release_alert(ob)
+    if miss_text:
+        texts.append(miss_text)
     dep = C.deployment()
     print(json.dumps({"channel_id": dep["slack"]["channel_id"], "messages": texts,
                       "applied": len(ob["items"])}, indent=2, ensure_ascii=False))
     if clear:
-        C.save_json(OUTBOX, {"items": []})
+        keep = (ob.get("freshness_alerted", []) + miss_keys)[-200:]
+        C.save_json(OUTBOX, {"items": [], "freshness_alerted": keep})
 
 
 def main(argv):
@@ -206,6 +240,9 @@ def main(argv):
         cmd_brief(argv[1], argv[2])
     elif cmd == "apply":
         return cmd_apply(argv[1])
+    elif cmd == "health":
+        miss_text, keys = _missing_release_alert(C.load_json(OUTBOX, {"items": []}))
+        print(json.dumps({"count": len(keys), "unsent_missing_releases": keys}, indent=2))
     elif cmd == "alerts":
         cmd_alerts(clear="--clear" in argv)
     else:

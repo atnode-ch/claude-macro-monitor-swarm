@@ -300,7 +300,7 @@ def collect_series(domain, rep, now, rstate, seed, smap=None):
     return rec
 
 
-def scan_revisions(domain, rep, smap, now, skip_ref=None):
+def scan_revisions(domain, rep, smap, now, skip_ref=None, rstate=None):
     """Recompute the last REVISION_LOOKBACK logged periods from the current
     vintage. Changed figures replace the stored ones; the replaced values are
     kept in rec['vintages']. Returns [{ref, key, old, new, latest}], where
@@ -332,6 +332,8 @@ def scan_revisions(domain, rep, smap, now, skip_ref=None):
         went_final = vin == "final" and rec.get("vintage") == "preliminary"
         if not (moved or filled or went_final):
             continue
+        if (moved or went_final) and rstate is not None:
+            rstate["last_detected"] = C.fmt_et(now)   # a new vintage arrived (freshness check)
         if moved:
             rec.setdefault("vintages", []).append({
                 "replaced_at": C.fmt_et(now), "vintage": rec.get("vintage"),
@@ -399,13 +401,21 @@ def collect_decision(domain, rep, now, rstate, seed, cal_data):
     return rec
 
 
+def _released(rep, now):
+    """True once a web report's release time (time_et, ET) has passed today.
+    Without a time, from 08:30 ET. ISM used to be queued at midnight before its
+    10:00 release."""
+    h, m = map(int, (rep.get("time_et") or "08:30").split(":"))
+    return (now.hour, now.minute) >= (h, m)
+
+
 def collect_web(domain, rep, now, rstate, seed):
     today = now.date()
     candidates = []
     for back in (1, 0):
         mstart = C.add_months(date(today.year, today.month, 1), -back)
         due = due_date(rep["due_rule"], mstart.year, mstart.month)
-        if due <= today:
+        if due < today or (due == today and _released(rep, now)):
             ref_d = C.add_months(mstart, -rep.get("ref_lag_months", 1))
             candidates.append((due, C.ref_period(ref_d, "monthly")))
     if not candidates:
@@ -522,7 +532,7 @@ def run(domain_filter=None, seed=False, dry_run=False, now=None):
                     smap = fetch_series_map(rep, now)
                     rec = collect_series(domain, rep, now, rstate, seed, smap)
                     if not seed and not dry_run:
-                        revisions = scan_revisions(domain, rep, smap, now)
+                        revisions = scan_revisions(domain, rep, smap, now, rstate=rstate)
                         if revisions:
                             summary["revisions"].append({"report": rep["id"], "changes": revisions})
                 elif t == "decision":
@@ -552,6 +562,7 @@ def run(domain_filter=None, seed=False, dry_run=False, now=None):
                             "tier": old.get("tier", rep.get("tier", 3)), "detected_at": C.fmt_et(now),
                         }):
                             summary["new"].append({"report": rep["id"], "ref": ref, "status": "revision"})
+                        rstate["last_detected"] = C.fmt_et(now)
                     continue
                 if revisions:
                     rec["revisions"] = revisions
@@ -561,6 +572,7 @@ def run(domain_filter=None, seed=False, dry_run=False, now=None):
                     if not path.exists() and not (seed and t == "web"):
                         C.save_json(path, rec)
                     rstate["last_ref"] = rec["ref"]
+                    rstate["last_detected"] = C.fmt_et(now)
                     if not seed:
                         _queue(pending, {
                             "domain": domain["id"], "report": rep["id"], "ref": rec["ref"],
