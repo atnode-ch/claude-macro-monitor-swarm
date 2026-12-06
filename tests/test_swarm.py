@@ -262,6 +262,9 @@ class CountercheckFixTests(unittest.TestCase):
                 "at the top of the 2024 range of 2.8% to 3.2%.</p>")
         f = C.umich_front(live)
         self.assertEqual((f["infl_exp_1y"], f["infl_exp_5y"]), (3.5, 3.2))
+        # an earlier mention (chart title with several figures, no anchor) must not stop the search
+        titled = live.replace("<p>Year", "<h3>Long-Run Inflation Expectations 3.3% 3.2% 2.8%</h3><p>Year")
+        self.assertEqual(C.umich_front(titled)["infl_exp_5y"], 3.2)
 
     def test_umich_preliminary_appended_and_labelled(self):
         _, rep = C.report_index()["umich"]
