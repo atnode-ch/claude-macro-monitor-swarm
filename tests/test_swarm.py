@@ -602,3 +602,14 @@ class RobustnessTests(TempData):
         self.assertEqual(out["scored"], 2)
         self.assertEqual((out["policy_house_right"], out["policy_market_right"], out["metric_right"]), (0, 1, 0))
         self.assertTrue(ledger.validate_calls([{"id": "x", "statement": "y", "ref": "markets:ust_2y", "op": ">=", "value": 1}]))
+
+
+class ReissueTests(TempData):
+    def test_reissue_keeps_corrections(self):
+        from tools import synthesis as S
+        now = C.now_et("2026-12-06 10:00")
+        C.save_json(S.SYN_DIR / "2026-W49.json", {"week": "2026-W49", "regime": "old", "corrections": [{"date": "2026-12-06", "summary": "fixed"}]})
+        C.save_json(self.tmp / "calendar.json", {"events": [], "cb_meetings": {}})
+        out = S.finalize({"regime": "new", "executive_summary": "", "narrative": [], "domain_scorecard": [],
+                          "regime_watch": "", "week_ahead": [], "kpis": [], "slack_summary": ""}, now)
+        self.assertEqual([c["summary"][:9] for c in out["corrections"]], ["fixed", "Edition r"])
