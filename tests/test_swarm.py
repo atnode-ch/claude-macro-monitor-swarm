@@ -255,6 +255,13 @@ class CountercheckFixTests(unittest.TestCase):
         vague = html.replace("fell from 3.7% last month to 3.5% this month", "were 3.7% and 3.5% in two readings")
         self.assertIsNone(C.umich_front(vague)["infl_exp_1y"])          # two figures, no anchor: not guessed
         self.assertIsNone(C.umich_front("<h2>Surveys of Consumers</h2>"))
+        # the live page's wording, with a non-breaking hyphen, an entity and a span inside the sentence
+        live = ("<h2>Preliminary Results for December 2026</h2><td>Index of Consumer Sentiment</td><td>55.7</td>"
+                "<p>Year&#8209;ahead inflation expectations ticked down from 3.7% last month to 3.5% this month. "
+                "<span>Long\u2011run</span> inflation expectations ticked down from 3.3% last month to 3.2%,&nbsp;landing "
+                "at the top of the 2024 range of 2.8% to 3.2%.</p>")
+        f = C.umich_front(live)
+        self.assertEqual((f["infl_exp_1y"], f["infl_exp_5y"]), (3.5, 3.2))
 
     def test_umich_preliminary_appended_and_labelled(self):
         _, rep = C.report_index()["umich"]
