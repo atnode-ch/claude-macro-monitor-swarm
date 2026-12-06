@@ -204,6 +204,41 @@ def bls_series(series_ids, start_year, end_year, payload_override=None):
     return out
 
 
+def bls_pct12(series_ids, start_year, end_year, payload_override=None):
+    """{series_id: {date: published 12-month % change}} from the BLS API with
+    calculations=true. BLS publishes these with the release, so they exist
+    even when our own y/y can't be computed (a year-ago month that was never
+    published, as in October 2025)."""
+    payload = {"seriesid": list(series_ids), "startyear": str(start_year), "endyear": str(end_year),
+               "calculations": True}
+    key = os.environ.get("BLS_API_KEY")
+    if key:
+        payload["registrationkey"] = key
+    if payload_override is not None:
+        data = payload_override
+    else:
+        body = http_get("https://api.bls.gov/publicAPI/v2/timeseries/data/",
+                        data=json.dumps(payload).encode(),
+                        headers={"Content-Type": "application/json"}, browser_ua=False)
+        data = json.loads(body)
+    if data.get("status") != "REQUEST_SUCCEEDED":
+        raise RuntimeError(f"BLS error: {data.get('message')}")
+    out = {}
+    for s in data["Results"]["series"]:
+        pts = {}
+        for d in s["data"]:
+            per = d.get("period", "")
+            pct = ((d.get("calculations") or {}).get("pct_changes") or {}).get("12")
+            if not per.startswith("M") or per == "M13" or pct in (None, "", "-"):
+                continue
+            try:
+                pts[date(int(d["year"]), int(per[1:]), 1)] = float(pct)
+            except ValueError:
+                continue
+        out[s["seriesID"]] = pts
+    return out
+
+
 # ---------- periods ----------
 
 def ref_period(d, freq):

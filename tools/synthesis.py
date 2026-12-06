@@ -18,12 +18,13 @@ import sys
 from datetime import date, timedelta
 
 from collectors import common as C
-from tools import expectations, store
+from tools import expectations, ledger, store
 
 SYN_DIR = C.DATA / "synthesis"
 DRAFT_KEYS = ("regime", "executive_summary", "narrative", "domain_scorecard", "regime_watch",
               "week_ahead", "kpis", "slack_summary")
-# optional: house_figures [{figure, why}], policy_view [{bank, meeting, house_bp, why}]
+# optional: house_figures [{figure, why}], policy_view [{bank, meeting, house_bp, why}],
+#           calls [{id, statement, ref, op, value}] (scored later by tools.ledger)
 
 
 def _week_bounds(now):
@@ -49,6 +50,9 @@ def digest(now=None):
                 "metrics": r.get("metrics"),
                 "consensus": r.get("consensus"), "surprise": r.get("surprise"),
                 "read": r.get("read"), "status": r.get("status"),
+                "gaps": r.get("gaps"), "vintage": r.get("vintage"),
+                "context": {k: v for k, v in ((r.get("context") or {}).get("metrics") or {}).items()
+                            if k in (C.thresholds()["surprise"].get(r["report"]) or {})} or None,
                 "freq": idx[r["report"]].get("freq"),
             } for r in latest.values()],
         })
@@ -61,7 +65,8 @@ def digest(now=None):
     prior_files = sorted(SYN_DIR.glob("*.json"))
     prior = C.load_json(prior_files[-1]) if prior_files else None
     m = C.load_json(C.DATA / "markets_latest.json", {})
-    pend = C.load_json(C.DATA / "pending.json", {"items": []})["items"]
+    from collectors import queue as Q
+    pend = Q.items()
     return {
         "generated_at": C.fmt_et(now),
         "week": C.iso_week(now.date()),
@@ -78,6 +83,7 @@ def digest(now=None):
         "next_week_calendar": ahead,
         "prior_synthesis": None if not prior else {k: prior.get(k) for k in ("week", "regime", "regime_watch")},
         "policy_expectations": expectations.for_digest(now),
+        "track_record": ledger.summary(),
         "figure_placeholders_help": "write every figure as {{<domain>/<report>/<ref>:<metric_key>}} or {{markets:<series>}} / {{markets:<series>.chg_5d}}; add |abs to drop the sign",
         "kpi_refs_help": "kpis[].ref = '<domain>/<report>/<ref>:<metric_key>' or 'markets:<series>'",
     }
@@ -251,12 +257,61 @@ def audit(draft, now=None):
     missing = [k for k in DRAFT_KEYS if k not in draft]
     if missing:
         issues.append({"type": "schema", "text": ", ".join(missing), "problem": "missing draft keys"})
+    issues += direction_checks(draft)
+    for e in ledger.validate_calls(draft.get("calls")):
+        issues.append({"type": "call", "text": "calls", "problem": e})
     issues += policy_checks(resolved, now)
     return {"issues": issues, "ok": not issues, "checked_at": C.fmt_et(now),
             "house_figures": house, "figure_refs": used,
-            "scope": "Internal consistency only: dates, calendar, figures against logged data, KPI references, "
-                     "market-pricing records. It does not check that the logged data are complete or current, "
+            "scope": "Internal consistency only: dates, calendar, figures against logged data, direction words against "
+                     "logged changes, KPI references, market-pricing records. It does not check that the logged data are complete or current, "
                      "or that the interpretation is right."}
+
+
+UP_RE = re.compile(r"\b(rose|rise|rises|rising|increased|increase|climbed|jumped|gained|accelerated|up|higher)\b", re.I)
+DOWN_RE = re.compile(r"\b(fell|fall|falls|falling|decreased|declined|dropped|slipped|eased|cooled|slowed|down|lower)\b", re.I)
+FLAT_RE = re.compile(r"\b(held|holds|unchanged|flat|steady)\b", re.I)
+
+
+def _change_for(ref):
+    """The change behind a placeholder: the value itself for a change metric,
+    else the same part's .diff / chg_5d if logged (to judge 'held at {{level}}')."""
+    v = resolve_ref(ref)
+    if ref.startswith("markets:"):
+        series, _, field = ref.split(":", 1)[1].partition(".")
+        return v if field.startswith("chg_") else resolve_ref(f"markets:{series}.chg_5d")
+    path, _, key = ref.partition(":")
+    part, _, t = key.rpartition(".")
+    if t in ("diff", "chg_pct", "change_bp"):
+        return v
+    if t == "level" and part:
+        return resolve_ref(f"{path}:{part}.diff")
+    return None
+
+
+def direction_checks(draft):
+    """Direction words next to a figure must match the sign of its change:
+    'continuing claims held at {{...level}}' when the logged change is +33k is
+    an issue (W49), as is 'rose' with a negative change."""
+    issues = []
+    for get, _ in _text_fields(draft):
+        text = get()
+        for m in PH_RE.finditer(text):
+            ch = _change_for(m.group(1))
+            if not isinstance(ch, (int, float)):
+                continue
+            window = text[max(0, m.start() - 45):m.start()]
+            window = PH_RE.sub(" ", window)
+            words = [(w.start(), kind) for kind, rx in (("up", UP_RE), ("down", DOWN_RE), ("flat", FLAT_RE))
+                     for w in rx.finditer(window)]
+            if not words:
+                continue
+            kind = max(words)[1]
+            bad = (kind == "up" and ch < 0) or (kind == "down" and ch > 0) or (kind == "flat" and abs(ch) > 1e-9)
+            if bad:
+                issues.append({"type": "direction", "text": text[max(0, m.start() - 45):m.end()].strip(),
+                               "problem": f"'{kind}' wording but the logged change is {ch:+g}"})
+    return issues
 
 
 BANK_RE = {"fed": re.compile(r"\b(FOMC|Fed)\b"), "ecb": re.compile(r"\bECB\b"),
@@ -363,6 +418,7 @@ def finalize(draft, now=None):
                 "swarm_health": health_line, "health": h, "audit": rep, "finalized_at": C.fmt_et(now),
                 "policy_pricing": _policy_rows(draft, now), "data_cutoff": data_cutoff(now)})
     C.save_json(SYN_DIR / f"{out['week']}.json", out)
+    ledger.record(out, now)
     return out
 
 
@@ -412,6 +468,7 @@ def correct(week, patch, now=None):
         _set_path(s, k, tmp["_set"].get(k, v))
     if "policy_view" in patch["set"]:
         s["policy_pricing"] = _policy_rows(s, C.parse_et(s.get("finalized_at")) or now)
+        ledger.record(s, now)
     s.setdefault("corrections", []).append({
         "date": now.date().isoformat(), "corrected_at": C.fmt_et(now), "summary": patch["summary"],
         "items": patch.get("items", []), "sources": patch.get("sources", []), "replaced": replaced})

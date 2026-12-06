@@ -7,7 +7,7 @@ Ported from a Hyperagent swarm. Why it's built this way: [MIGRATION.md](MIGRATIO
 ```
 GitHub Action (weekdays, free)        Claude routines
 collectors -> data/releases/**  ───▶  macro-release (sonnet): analyst per release -> Slack alerts
-           -> data/pending.json       macro-strategist (opus, Fri): synthesis -> site -> pages repo -> Slack
+           -> data/pending/           macro-strategist (opus, Fri): synthesis -> site -> pages repo -> Slack
 ```
 
 ## Set it up in any Claude Code account
@@ -58,7 +58,8 @@ config/            domains.json (reports + series), thresholds.json (alert polic
 collectors/        engine.py (fetch, dedup, queue), calendar.py (Fed/ECB/BoE/BEA calendars), common.py
 tools/             pending.py (analyst I/O + validation), alert_gate.py, synthesis.py (digest, audit, finalize),
                    render_blackboard.py, build_site.py, publish_pages.py, store.py
-data/              releases/<domain>/<report>/<ref>.json, stances/, synthesis/, state.json, pending.json, calendar.json
+data/              releases/<domain>/<report>/<ref>.json, stances/, synthesis/, state.json, pending/, calendar.json,
+                   consensus/, expectations/, ledger.json
 blackboard/        BLACKBOARD.md (rendered, read-only)
 docs/macro-monitor site staging copy (published to the pages repo by tools/publish_pages.py)
 .claude/           agents/domain-analyst.md, skills/{macro-release,macro-strategist,swarm-setup}

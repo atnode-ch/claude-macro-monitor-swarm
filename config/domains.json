@@ -20,7 +20,8 @@
               "transforms": [
                 "chg_pct",
                 "yoy_pct"
-              ]
+              ],
+              "yoy_fallback_bls": "CUUR0000SA0"
             },
             "core": {
               "id": "CPILFESL",
@@ -28,7 +29,8 @@
               "transforms": [
                 "chg_pct",
                 "yoy_pct"
-              ]
+              ],
+              "yoy_fallback_bls": "CUUR0000SA0L1E"
             }
           },
           "release_url": "https://www.bls.gov/news.release/cpi.htm",
@@ -122,7 +124,8 @@
               "transforms": [
                 "chg_pct",
                 "yoy_pct"
-              ]
+              ],
+              "yoy_fallback_bls": "CES0500000003"
             }
           },
           "release_url": "https://www.bls.gov/news.release/empsit.htm",
