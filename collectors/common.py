@@ -214,6 +214,18 @@ def ref_period(d, freq):
     return d.isoformat()
 
 
+def ref_date(ref, freq):
+    """Inverse of ref_period: '2026-10' -> 2026-10-01, '2026-Q3' -> 2026-07-01,
+    '2026-11-28' -> that date."""
+    if freq == "monthly":
+        y, m = ref.split("-")
+        return date(int(y), int(m), 1)
+    if freq == "quarterly":
+        y, q = ref.split("-Q")
+        return date(int(y), (int(q) - 1) * 3 + 1, 1)
+    return date.fromisoformat(ref)
+
+
 def add_months(d, n):
     m = d.month - 1 + n
     return date(d.year + m // 12, m % 12 + 1, 1)

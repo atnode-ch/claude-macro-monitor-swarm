@@ -3,7 +3,7 @@
     python -m tools.build_site [--week 2026-W41]
 
 Pages per edition: reports/<week>.html (business briefing), blackboard/<week>.html
-(full blackboard), audit/<week>.html (automated fact-check). index.html is
+(full blackboard), audit/<week>.html (automated internal consistency check). index.html is
 regenerated from the files on disk, so there are no insert markers to maintain.
 Everything is plain HTML/CSS, no CDN.
 """
@@ -136,7 +136,11 @@ def inflation_bars():
                     f'<div class="n">{label}<br>{latest["ref"]}</div></div>')
     if not bars:
         return ""
-    return '<h2>Inflation, y/y</h2><div class="bars">' + "".join(bars) + "</div><p class='muted'>Scale 0 to 8%. Fed target: 2% core PCE.</p>"
+    return '<h2>Inflation, y/y</h2><div class="bars">' + "".join(bars) + "</div><p class='muted'>Scale 0 to 8%. Fed target: 2% headline PCE over the longer run.</p>"
+
+
+def _bp(v):
+    return "n/a" if not isinstance(v, (int, float)) else "{:+.0f}bp".format(v)
 
 
 def report_page(s):
@@ -150,32 +154,74 @@ def report_page(s):
                  f"<td>{esc(e.get('name', ''))}{' (est.)' if e.get('date_source') == 'estimate' else ''}</td><td>{esc(e.get('why', ''))}</td></tr>"
                  for e in s.get("week_ahead", []))
     issues = len(s.get("audit", {}).get("issues", []))
+    dc = s.get("data_cutoff") or {}
+    cutoff = ""
+    if dc:
+        late = dc.get("released_after_market_data") or []
+        cutoff = (f"<p class='muted'>Data cutoff: written {esc(dc.get('generated_at') or '')}; market figures as of "
+                  f"{esc(dc.get('markets_as_of') or 'n/a')}"
+                  + (f". Released after the market data end, so not reflected in the market figures: {esc(', '.join(late))}" if late else "")
+                  + ".</p>")
+    pol = s.get("policy_pricing") or []
+    pol_html = ""
+    if pol:
+        rows = "".join(
+            f"<tr><td>{esc(r['name'])} {esc(r['meeting'])}</td><td>{esc(r['market_line'].split(': ', 1)[-1])}</td>"
+            f"<td>{_bp(r.get('house_bp'))}"
+            f"{' (differs from market)' if r.get('differs') else ''}</td><td>{esc(r.get('why') or '')}</td></tr>" for r in pol)
+        pol_html = ("<h2>Central bank meetings: market pricing vs house view</h2><div class='table-wrap'><table><thead><tr>"
+                    "<th>Meeting</th><th>Market pricing and survey (logged)</th><th>House view</th><th>Why</th></tr></thead>"
+                    f"<tbody>{rows}</tbody></table></div>")
+    corr = s.get("corrections") or []
+    corr_html = ""
+    if corr:
+        items = "".join(f"<li><strong>{esc(c.get('date', ''))}</strong>: {esc(c.get('summary', ''))}"
+                        + ("<ul>" + "".join(f"<li>{esc(x)}</li>" for x in c.get("items", [])) + "</ul>" if c.get("items") else "")
+                        + ("<p class='muted'>Sources: " + " · ".join(f'<a href="{esc(u)}">{esc(u.split("/")[2])}</a>' for u in c.get("sources", [])) + "</p>" if c.get("sources") else "")
+                        + "</li>" for c in corr)
+        corr_html = f"<div class='banner'>Corrected edition. See the correction note at the end.</div>"
+        corr_tail = f"<h2>Corrections</h2><ul>{items}</ul>"
+    else:
+        corr_tail = ""
     body = f"""<p class="muted">No. {esc(s['week'])} · week ending {esc(s['week_ending'])}</p>
 <h1>Weekly macro briefing</h1>
+{corr_html}
 <div class="banner">{esc(s.get('regime', ''))}</div>
 <h2>Executive summary</h2><p>{esc(s.get('executive_summary', ''))}</p>
+{cutoff}
 <div class="kpis">{kpis}</div>
 <h2>Domain scorecard</h2><div class="table-wrap"><table><thead><tr><th>Domain</th><th>Signal</th><th>Note</th></tr></thead><tbody>{score}</tbody></table></div>
 <h2>What the data is saying</h2>{narr}
 {inflation_bars()}
 <h2>Regime watch</h2><p>{esc(s.get('regime_watch', ''))}</p>
+{pol_html}
 <h2>Week ahead</h2><div class="table-wrap"><table><thead><tr><th>Date</th><th>ET</th><th>Release</th><th>Why it matters</th></tr></thead><tbody>{wa}</tbody></table></div>
 <h2>Monitoring status</h2><p>{esc(s.get('swarm_health', ''))}</p>
 <p class="muted">Figures come from official sources (FRED, BLS, BEA, Fed, ECB, BoE) via deterministic collectors.
-<a href="../blackboard/{esc(s['week'])}.html">Full blackboard</a> · <a href="../audit/{esc(s['week'])}.html">Automated fact-check ({issues} open issue{'s' if issues != 1 else ''})</a></p>"""
+<a href="../blackboard/{esc(s['week'])}.html">Full blackboard</a> · <a href="../audit/{esc(s['week'])}.html">Automated internal consistency check ({issues} issue{'s' if issues != 1 else ''} detected)</a>. Independent verification: not yet run.</p>
+{corr_tail}"""
     return page(f"Macro briefing {s['week']}", body)
 
 
 def audit_page(s):
     a = s.get("audit", {})
     rows = "".join(f"<tr><td>{html.escape(i['type'])}</td><td>{html.escape(str(i.get('text', '')))}</td><td>{html.escape(i['problem'])}</td></tr>"
-                   for i in a.get("issues", [])) or "<tr><td colspan=3>No issues found.</td></tr>"
-    body = f"""<h1>Fact-check {html.escape(s['week'])}</h1>
-<p class="muted">Automated checks run {html.escape(a.get('checked_at', ''))}: weekday/date consistency, week-ahead items against the release calendar,
-every quoted figure against the logged data, KPI references. Corrections are applied before publishing; anything left is listed here.</p>
+                   for i in a.get("issues", [])) or "<tr><td colspan=3>No internal consistency issues detected.</td></tr>"
+    house = "".join(f"<tr><td>{html.escape(h.get('figure', ''))}</td><td>{html.escape(h.get('why', ''))}</td></tr>"
+                    for h in a.get("house_figures", []))
+    house_html = ("<h2>House figures</h2><p class='muted'>Figures the strategist set itself (thresholds, estimates). They are not from logged data.</p>"
+                  f"<div class='table-wrap'><table><thead><tr><th>Figure</th><th>Why</th></tr></thead><tbody>{house}</tbody></table></div>") if house else ""
+    refs = a.get("figure_refs")
+    refs_html = f"<p class='muted'>{len(refs)} figures in the text were filled by code from logged data.</p>" if refs is not None else ""
+    scope = a.get("scope") or ("Internal consistency only: weekday/date consistency, week-ahead items against the release calendar, "
+                               "quoted figures against the logged data, KPI references. It does not check that the logged data are complete or current, "
+                               "or that the interpretation is right.")
+    body = f"""<h1>Internal consistency check {html.escape(s['week'])}</h1>
+<p class="muted">Automated checks run {html.escape(a.get('checked_at', ''))}. {html.escape(scope)} Corrections are applied before publishing; anything left is listed here.</p>
 <div class="table-wrap"><table><thead><tr><th>Check</th><th>Item</th><th>Finding</th></tr></thead><tbody>{rows}</tbody></table></div>
+{refs_html}{house_html}
 <p><a href="../reports/{html.escape(s['week'])}.html">Back to the briefing</a></p>"""
-    return page(f"Fact-check {s['week']}", body)
+    return page(f"Consistency check {s['week']}", body)
 
 
 def index_page():
@@ -185,9 +231,10 @@ def index_page():
         s = C.load_json(C.DATA / "synthesis" / f"{wk}.json", {})
         n = len(s.get("audit", {}).get("issues", []))
         rows.append(f'<div class="row"><div><strong>{wk}</strong> · {html.escape(s.get("regime", ""))}</div>'
-                    f'<div><span class="qa{" open" if n else ""}">{"Verified" if not n else f"{n} open"}</span>'
+                    f'<div><span class="qa{" open" if n or s.get("corrections") else ""}">'
+                    f'{"Corrected" if s.get("corrections") else ("0 consistency issues" if not n else f"{n} consistency issues")}</span>'
                     f'<a href="reports/{wk}.html">Briefing</a> · <a href="blackboard/{wk}.html">Blackboard</a> · '
-                    f'<a href="audit/{wk}.html">Fact-check</a></div></div>')
+                    f'<a href="audit/{wk}.html">Consistency check</a></div></div>')
     body = f"""<h1>{html.escape(C.deployment()['site'].get('title', 'Macro Monitor'))}</h1>
 <p class="muted">Weekly synthesis of 7 macro domains (inflation, labour, growth, housing, sentiment, central banks, financial conditions).
 Collectors pull official data every weekday; an LLM strategist writes the weekly read from that data only.</p>

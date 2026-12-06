@@ -28,6 +28,17 @@ def evaluate(rec, thr=None):
         if k in surprise and abs(surprise[k]) >= lim - 1e-9:
             material = True
             reasons.append(f"{k} surprise {surprise[k]:+g} (threshold {lim:g})")
+    # Revisions: a revised latest period (rec["revision"]) or prior periods
+    # revised with this release (rec["revisions"], summed per metric) alert
+    # when they move a metric by at least its surprise threshold.
+    for label, changes in (("revised", rec.get("revision")), ("revisions to prior periods", rec.get("revisions"))):
+        net = {}
+        for c in changes or []:
+            net[c["key"]] = net.get(c["key"], 0.0) + (c["new"] - c["old"])
+        for k, delta in net.items():
+            if k in limits and abs(delta) >= limits[k] - 1e-9:
+                material = True
+                reasons.append(f"{k} {label} {delta:+g} (threshold {limits[k]:g})")
     if rec.get("tier") in thr["always_alert_tiers"]:
         reasons.append(f"tier-{rec['tier']} release")
     chg = (rec.get("metrics") or {}).get("rate.change_bp")

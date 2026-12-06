@@ -41,5 +41,9 @@
     "nfci_zero_cross": true,
     "fedwatch_trigger": "ust_2y"
   },
-  "health": {"stale_hours": 36}
+  "health": {"stale_hours": 36},
+  "audit": {
+    "_doc": "Raw figures the strategist may write without a {{ref}} placeholder (policy targets). Its own thresholds go in the draft's house_figures.",
+    "allowed_figures": ["2%"]
+  }
 }

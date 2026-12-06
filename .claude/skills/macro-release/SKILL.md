@@ -12,9 +12,12 @@ Read `config/deployment.json` first: `github.branch`, `slack.channel_id`.
 ```bash
 git fetch origin <branch> && git checkout <branch> && git pull --ff-only origin <branch>
 python -m tools.pending list
+python -m tools.expectations due
 ```
 
-If `count` is 0: answer `Quiet: nothing pending.` and stop. No commit, no Slack. This is the common case and must stay cheap.
+If both `count`s are 0: answer `Quiet: nothing pending.` and stop. No commit, no Slack. This is the common case and must stay cheap.
+
+Items with `kind: revision` are periods the agency revised after we analysed them (GDP second estimate, UMich final). They go through the same steps; the brief tells the analyst what changed.
 
 ## 1. Analyse (one subagent per release, in parallel)
 
@@ -25,6 +28,16 @@ python -m tools.pending brief <report> <ref>
 ```
 
 Spawn the `domain-analyst` subagent with that JSON packet as its prompt (prefix: "Context packet:"). Run up to 7 in parallel. Each writes `data/inbox/<report>-<ref>.json`.
+
+## 1b. Market pricing for upcoming central bank meetings
+
+For each item from `python -m tools.expectations due` (meetings in the next 10 days without a record from the last 3 days):
+
+```bash
+python -m tools.expectations brief <bank> <meeting>
+```
+
+Spawn the `domain-analyst` subagent with that packet (prefix: "Context packet:"). It writes `data/inbox/expectations-<bank>-<meeting>.json`. Merge with `python -m tools.expectations apply <file>`; on `ok: false`, send the errors back once. No Slack for these.
 
 ## 2. Merge
 
@@ -62,7 +75,7 @@ python -m tools.pending alerts --clear
 
 ```bash
 git add data blackboard
-git commit -m "release: <report ref, ...>"
+git commit -m "release: <report ref, ...>"   # add "expectations: <bank meeting>" when you logged pricing
 git push origin <branch>
 ```
 

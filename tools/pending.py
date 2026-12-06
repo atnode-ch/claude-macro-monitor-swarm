@@ -39,7 +39,8 @@ def _find(report, ref):
 def cmd_list():
     items = _pending()["items"]
     print(json.dumps({"count": len(items), "items": [
-        {k: it[k] for k in ("domain", "report", "ref", "tier", "needs_fetch")} for it in items]}, indent=2))
+        {**{k: it[k] for k in ("domain", "report", "ref", "tier", "needs_fetch")},
+         "kind": it.get("kind", "release")} for it in items]}, indent=2))
 
 
 def cmd_brief(report, ref):
@@ -54,15 +55,21 @@ def cmd_brief(report, ref):
         "inbox_file": f"data/inbox/{report}-{ref}.json",
         "release": {k: rec.get(k) for k in ("domain", "report", "name", "ref", "tier", "metrics", "prior",
                                             "source_url", "needs_fetch", "signals", "fedwatch_check_needed",
-                                            "due_date")},
+                                            "due_date", "part_dates", "vintage", "revisions")},
         "report_type": rep["type"],
         "metric_keys": list((rec.get("metrics") or {}).keys()) or rep.get("fields", []),
         "web_fields": rep.get("fields", []) if rep["type"] in ("web", "decision") else [],
         "history": [{"ref": h["ref"], "metrics": h.get("metrics"), "consensus": h.get("consensus"),
                      "read": h.get("read")} for h in history],
+        "series_context": rec.get("context"),
         "current_stance": store.stance(dom["id"]).get("stance"),
         "lens_file": dom["lens"],
     }
+    if it.get("kind") == "revision":
+        packet["task"] = "analyse_revision"
+        packet["revision"] = {"changes": rec.get("revision"), "previous_read": rec.get("read"),
+                              "previous_consensus": rec.get("consensus"),
+                              "consensus_source": rec.get("consensus_source")}
     print(json.dumps(packet, indent=2, ensure_ascii=False))
 
 
@@ -159,6 +166,13 @@ def alert_text(rec):
         lines.append("Signals: " + "; ".join(rec["signals"]))
     else:
         lines.append("Consensus unconfirmed.")
+    if rec.get("revision"):
+        lines.insert(0, "_Revision of an earlier release._")
+    revs = rec.get("revision") or rec.get("revisions") or []
+    if revs:
+        lines.append("Revised: " + "; ".join(
+            f"{c['ref']} {store.fmt_metric(c['key'], c['old'], freq)} -> {store.fmt_metric(c['key'], c['new'], freq)}"
+            for c in revs[:6]))
     if rec.get("read"):
         lines.append(rec["read"])
     if rec.get("source_url"):

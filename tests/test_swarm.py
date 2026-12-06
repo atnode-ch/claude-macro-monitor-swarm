@@ -46,7 +46,7 @@ class MetricTests(unittest.TestCase):
     def test_mom_yoy_and_prior(self):
         sa = monthly(2025, 1, [100 + i for i in range(20)])  # through 2026-08
         rep = {"freq": "monthly", "parts": {"headline": {"id": "SA", "yoy_id": "NSA", "transforms": ["chg_pct", "yoy_pct"]}}}
-        ref, m, prior = E.compute_series_report(rep, {"SA": sa, "NSA": sa})
+        ref, m, prior, _ = E.compute_series_report(rep, {"SA": sa, "NSA": sa})
         self.assertEqual(ref, date(2026, 8, 1))
         self.assertAlmostEqual(m["headline.chg_pct"], round((119 / 118 - 1) * 100, 3))
         self.assertAlmostEqual(m["headline.yoy_pct"], round((119 / 107 - 1) * 100, 3))
@@ -55,7 +55,7 @@ class MetricTests(unittest.TestCase):
     def test_diff_with_scale(self):
         s = monthly(2026, 1, [1000, 1100, 1250])
         rep = {"freq": "monthly", "parts": {"p_k": {"id": "X", "scale": 0.001, "transforms": ["diff", "level"]}}}
-        _, m, _ = E.compute_series_report(rep, {"X": s})
+        _, m, _, _ = E.compute_series_report(rep, {"X": s})
         self.assertAlmostEqual(m["p_k.diff"], 0.15)
         self.assertAlmostEqual(m["p_k.level"], 1.25)
 
@@ -239,16 +239,13 @@ class CountercheckFixTests(unittest.TestCase):
         txt = "Month,YYYY,PX_MD,PX5_MD\nSeptember,2026,4.6,3.4\nOctober,2026,4.7,3.5\n"
         self.assertEqual(C.umich_csv("t", 2, text=txt), [(date(2026, 9, 1), 3.4), (date(2026, 10, 1), 3.5)])
 
-    def test_umich_current_month_waits_for_final(self):
+    def test_umich_preliminary_then_final(self):
         _, rep = C.report_index()["umich"]
-        rows = [(date(2026, 9, 1), 48.1), (date(2026, 10, 1), 48.0)]
-        orig = C.umich_csv
-        C.umich_csv = lambda table, col=1, text=None: list(rows)
-        try:
-            self.assertEqual(E.umich_final("tbmics:1", rep, C.now_et("2026-10-16 12:00"))[-1][1], 48.1)  # preliminary week
-            self.assertEqual(E.umich_final("tbmics:1", rep, C.now_et("2026-10-23 10:30"))[-1][1], 48.0)  # final day
-        finally:
-            C.umich_csv = orig
+        oct1 = date(2026, 10, 1)
+        self.assertEqual(E.vintage_label(rep, oct1, C.now_et("2026-10-16 12:00")), "preliminary")
+        self.assertEqual(E.vintage_label(rep, oct1, C.now_et("2026-10-23 10:30")), "final")  # 4th Friday
+        self.assertEqual(E.vintage_label(rep, date(2026, 9, 1), C.now_et("2026-10-16 12:00")), "final")
+        self.assertIsNone(E.vintage_label(C.report_index()["cpi"][1], oct1, C.now_et("2026-10-16 12:00")))
 
     def test_snapshot_uses_one_as_of_date(self):
         d = lambda day: date(2026, 10, day)
@@ -277,3 +274,157 @@ class CountercheckFixTests(unittest.TestCase):
         self.assertEqual(C.decision_time_et("ecb", date(2026, 10, 29)), "09:15")  # Europe switched 25 Oct, US 1 Nov
         self.assertEqual(C.decision_time_et("ecb", date(2026, 12, 17)), "08:15")
         self.assertEqual(C.decision_time_et("boe", date(2026, 11, 5)), "07:00")
+
+
+class RevisionTests(TempData):
+    """Fact-check W49: GDP second estimate and payroll revisions were dropped,
+    continuing claims were paired with the wrong week."""
+
+    def _log(self, domain, report, ref, metrics, status="analysed"):
+        C.save_json(self.tmp / "releases" / domain / report / f"{ref}.json",
+                    {"domain": domain, "report": report, "ref": ref, "tier": 2, "metrics": metrics,
+                     "status": status, "read": "old read"})
+
+    def test_gdp_second_estimate_is_queued_as_revision(self):
+        gdp = [(date(2026, 1, 1), 1.0), (date(2026, 4, 1), 2.2), (date(2026, 7, 1), 4.3)]
+        self._log("growth", "gdp", "2026-Q3", {"real_gdp_saar.level": 3.4, "real_gdp_saar.diff": 1.2})
+        orig = E.fetch_series_map
+        E.fetch_series_map = lambda r, n: {"A191RL1Q225SBEA": gdp} if r["id"] == "gdp" else (_ for _ in ()).throw(RuntimeError("offline"))
+        orig_root = C.ROOT
+        C.ROOT = self.tmp.parent
+        try:
+            C.save_json(E.STATE, {"reports": {"gdp": {"last_ref": "2026-Q3"}}, "collectors": {}})
+            E.run(domain_filter="growth", now=C.now_et("2026-11-25 10:45"))
+        finally:
+            E.fetch_series_map = orig
+            C.ROOT = orig_root
+        rec = C.load_json(self.tmp / "releases/growth/gdp/2026-Q3.json")
+        self.assertEqual(rec["metrics"]["real_gdp_saar.level"], 4.3)
+        self.assertEqual(rec["vintages"][0]["metrics"]["real_gdp_saar.level"], 3.4)
+        items = [i for i in C.load_json(E.PENDING)["items"] if i["report"] == "gdp"]
+        self.assertEqual([(i["report"], i["ref"], i["kind"]) for i in items], [("gdp", "2026-Q3", "revision")])
+        from tools.alert_gate import evaluate
+        g = evaluate(rec)
+        self.assertTrue(g["alert"])           # +0.9pp revision >= 0.7 GDP threshold
+        self.assertTrue(any("revised" in r for r in g["reasons"]))
+
+    def test_new_payrolls_carry_prior_month_revisions(self):
+        # PAYEMS levels (thousands): Sep +3, Oct +144, Nov -6 in the current vintage
+        lv = [150000, 150003, 150147, 150141]
+        data = {"PAYEMS": monthly(2026, 8, lv), "UNRATE": monthly(2026, 8, [4.2, 4.2, 4.1, 4.0]),
+                "CES0500000003": monthly(2025, 1, [35 + i * 0.1 for i in range(23)])}
+        self._log("labor", "nfp", "2026-09", {"payrolls_k.diff": 60.0})
+        self._log("labor", "nfp", "2026-10", {"payrolls_k.diff": 165.0})
+        orig = E.fetch_series_map
+        E.fetch_series_map = lambda r, n: data if r["id"] == "nfp" else (_ for _ in ()).throw(RuntimeError("offline"))
+        orig_root = C.ROOT
+        C.ROOT = self.tmp.parent
+        try:
+            C.save_json(E.STATE, {"reports": {"nfp": {"last_ref": "2026-10"}}, "collectors": {}})
+            E.run(domain_filter="labor", now=C.now_et("2026-12-04 09:00"))
+        finally:
+            E.fetch_series_map = orig
+            C.ROOT = orig_root
+        nov = C.load_json(self.tmp / "releases/labor/nfp/2026-11.json")
+        self.assertEqual(nov["metrics"]["payrolls_k.diff"], -6.0)
+        revs = {(r["ref"], r["key"]): (r["old"], r["new"]) for r in nov["revisions"]}
+        self.assertEqual(revs[("2026-09", "payrolls_k.diff")], (60.0, 3.0))
+        self.assertEqual(revs[("2026-10", "payrolls_k.diff")], (165.0, 144.0))
+        self.assertEqual(C.load_json(self.tmp / "releases/labor/nfp/2026-10.json")["metrics"]["payrolls_k.diff"], 144.0)
+        items = [i for i in C.load_json(E.PENDING)["items"] if i["report"] == "nfp"]
+        self.assertEqual([(i["report"], i["ref"], i.get("kind", "release")) for i in items], [("nfp", "2026-11", "release")])
+        ctx = nov["context"]["metrics"]["payrolls_k.diff"]
+        self.assertAlmostEqual(ctx["avg_3"], round((3 + 144 - 6) / 3, 3))
+        from tools.alert_gate import evaluate
+        self.assertTrue(any("revisions" in r for r in evaluate(nov)["reasons"]))   # -78k >= 75k
+
+    def test_continuing_claims_uses_its_own_week(self):
+        d = lambda m, day: date(2026, m, day)
+        icsa = [(d(11, 14), 200000), (d(11, 21), 191000), (d(11, 28), 181000)]
+        ccsa = [(d(11, 7), 1680000), (d(11, 14), 1686000), (d(11, 21), 1730000)]   # a week behind
+        _, rep = C.report_index()["claims"]
+        ref, m, prior, part_dates = E.compute_series_report(rep, {"ICSA": icsa, "IC4WSA": icsa, "CCSA": ccsa})
+        self.assertEqual(ref, d(11, 28))
+        self.assertEqual(m["continuing.level"], 1730000)
+        self.assertEqual(prior["continuing.level"], 1686000)       # was 1730000 = "held"
+        self.assertEqual(m["continuing.diff"], 44000)
+        self.assertEqual(part_dates, {"continuing": "2026-11-21"})
+
+    def test_yoy_needs_same_period_in_yoy_series(self):
+        sa = monthly(2025, 1, [100 + i for i in range(20)])
+        nsa = sa[:-1]   # NSA not posted for the latest month yet
+        rep = {"freq": "monthly", "parts": {"h": {"id": "SA", "yoy_id": "NSA", "transforms": ["yoy_pct"]}}}
+        _, m, _, _ = E.compute_series_report(rep, {"SA": sa, "NSA": nsa})
+        self.assertIsNone(m["h.yoy_pct"])
+
+
+class PlaceholderAuditTests(TempData):
+    """Fact-check W49: the old figure check passed any small number; policy
+    base case ignored market pricing."""
+
+    def setUp(self):
+        super().setUp()
+        C.save_json(self.tmp / "releases/labor/nfp/2026-11.json",
+                    {"report": "nfp", "ref": "2026-11", "metrics": {"payrolls_k.diff": -6.0, "unemployment_rate.level": 4.0}})
+        C.save_json(self.tmp / "releases/labor/claims/2026-11-28.json",
+                    {"report": "claims", "ref": "2026-11-28", "metrics": {"initial.level": 181000.0, "continuing.level": 1730000.0}})
+        C.save_json(self.tmp / "markets_latest.json", {"as_of": "2026-12-02", "series": {
+            "ust_2y": {"level": 4.86, "unit": "bp", "chg_1d": 0.0, "chg_5d": 25.0}}})
+        C.save_json(self.tmp / "calendar.json", {"events": [], "cb_meetings": {"fed": ["2026-12-09"]}})
+        self.now = C.now_et("2026-12-04 17:45")
+
+    def _draft(self, text, **kw):
+        d = {"regime": "r", "executive_summary": text, "narrative": [], "domain_scorecard": [], "regime_watch": "",
+             "week_ahead": [], "kpis": [], "slack_summary": ""}
+        d.update(kw)
+        return d
+
+    def test_placeholders_resolve_with_units(self):
+        from tools.synthesis import resolve_placeholders
+        d, used, missing = resolve_placeholders(self._draft(
+            "Payrolls fell {{labor/nfp/2026-11:payrolls_k.diff|abs}} ({{labor/nfp/2026-11:payrolls_k.diff}}), "
+            "unemployment {{labor/nfp/2026-11:unemployment_rate.level}}, claims {{labor/claims/2026-11-28:initial.level}}, "
+            "continuing {{labor/claims/2026-11-28:continuing.level}}, 2y {{markets:ust_2y.chg_5d}} to {{markets:ust_2y}}."))
+        self.assertEqual(d["executive_summary"],
+                         "Payrolls fell 6k (-6k), unemployment 4.0%, claims 181,000, continuing 1.73M, 2y +25bp to 4.86%.")
+        self.assertEqual(missing, [])
+
+    def test_raw_and_unresolved_figures_are_issues(self):
+        from tools.synthesis import audit
+        a = audit(self._draft("Core PCE 3.3% y/y, GDP 4.6%, PMI 55.8 and {{labor/nfp/2026-10:payrolls_k.diff}}; target 2%."), self.now)
+        types = {i["type"]: i for i in a["issues"]}
+        self.assertIn("3.3%", types["figure"]["text"])
+        self.assertIn("55.8", types["figure"]["text"])
+        self.assertNotIn("2%,", types["figure"]["text"] + ",")       # the target is allowed
+        self.assertIn("figure_ref", types)
+
+    def test_house_figures_are_declared_not_issues(self):
+        from tools.synthesis import audit
+        a = audit(self._draft("A turn needs claims above 215k.",
+                              house_figures=[{"figure": "215k", "why": "labour turn threshold"}]), self.now)
+        self.assertFalse([i for i in a["issues"] if i["type"] == "figure"])
+        self.assertEqual(a["house_figures"][0]["figure"], "215k")
+
+    def test_policy_base_case_needs_pricing_record_and_view(self):
+        from tools.synthesis import audit
+        text = "A hawkish hold is the FOMC base case."
+        self.assertTrue([i for i in audit(self._draft(text), self.now)["issues"] if "market-pricing record" in i["problem"]])
+        C.save_json(self.tmp / "expectations" / "fed-2026-12-09.json", {"bank": "fed", "meeting": "2026-12-09", "as_of": "2026-12-04",
+                    "market": {"move_bp": 25, "probability_pct": 93, "source": "CME FedWatch"}, "sources": ["https://x"]})
+        iss = audit(self._draft(text), self.now)["issues"]
+        self.assertTrue([i for i in iss if "policy_view row missing" in i["problem"]])
+        iss = audit(self._draft(text, policy_view=[{"bank": "fed", "meeting": "2026-12-09", "house_bp": 0}]), self.now)["issues"]
+        self.assertTrue([i for i in iss if "differs from market" in i["problem"]])
+        iss = audit(self._draft(text, policy_view=[{"bank": "fed", "meeting": "2026-12-09", "house_bp": 0,
+                                                    "why": "payrolls fell"}]), self.now)["issues"]
+        self.assertFalse([i for i in iss if i["type"] == "policy"])
+
+    def test_expectations_validate(self):
+        from tools import expectations as X
+        ok = {"bank": "fed", "meeting": "2026-12-09", "as_of": "2026-12-04",
+              "market": {"move_bp": 25, "probability_pct": 93, "source": "CME FedWatch"}, "sources": ["https://example.com"]}
+        self.assertEqual(X.validate(ok), [])
+        self.assertTrue(X.validate({**ok, "meeting": "2026-12-10"}))
+        self.assertTrue(X.validate({**ok, "sources": []}))
+        self.assertTrue(X.validate({**ok, "market": {"move_bp": 25, "probability_pct": 130, "source": "x"}}))
+        self.assertIn("+25bp (93%", X.summary_line(ok))
