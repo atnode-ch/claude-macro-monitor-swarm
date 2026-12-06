@@ -23,10 +23,12 @@
   "consensus": null,
   "consensus_source": "No consensus found for October 2026 in a targeted search on 2026-11-18",
   "surprise": null,
-  "read": "October starts rose 9.9% to 1,309k SAAR from a revised 1,191k, but permits fell 7.4% to 1,295k from 1,398k. Permits lead starts by about a month, so the rebound looks fragile. No consensus found.",
+  "read": "October permits revised up to 1,297k from 1,295k, a 7.2% drop from 1,398k (was -7.4%). Starts unchanged at 1,309k, up 9.9%. The revision is minor; permits still lead starts lower. No consensus found.",
   "status": "analysed",
   "fields": null,
-  "sources": [],
+  "sources": [
+    "https://www.census.gov/construction/nrc/index.html"
+  ],
   "alert": {
     "alert": false,
     "material": false,
@@ -34,7 +36,7 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-11-18 17:08 ET",
+  "analysed_at": "2026-12-06 03:07 ET",
   "vintages": [
     {
       "replaced_at": "2026-12-06 03:04 ET",

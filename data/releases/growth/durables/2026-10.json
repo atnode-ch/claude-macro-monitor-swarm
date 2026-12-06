@@ -19,12 +19,10 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": "Durable orders +0.22% m/m after +1.99%, in line with a Continuum preview of +0.2% (not a poll). Core capex orders +1.18% after +0.83%, a second month of acceleration, so business investment is firming into Q4.",
+  "read": "Oct durable orders revised to +0.2% m/m (from 0.22% unrounded, 0.24% now) after +2.0%. Core capex orders revised up to +1.2% from 1.18%, after +0.8%. Revisions are small and keep business investment firming into Q4. No poll consensus found.",
   "status": "analysed",
   "fields": null,
-  "sources": [
-    "https://continuumeconomics.com/a/60fc5d9d/preview-due-november-25-us-october-durable-goods-orders-momentum-has-slowed"
-  ],
+  "sources": [],
   "alert": {
     "alert": false,
     "material": false,
@@ -32,7 +30,7 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-11-26 11:09 ET",
+  "analysed_at": "2026-12-06 03:07 ET",
   "vintages": [
     {
       "replaced_at": "2026-12-06 03:04 ET",

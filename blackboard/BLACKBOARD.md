@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-06 03:05 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-06 03:08 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -40,12 +40,12 @@ _Rendered 2026-12-06 03:05 ET from data/. Do not edit by hand; edit data/ or rer
 |---|---|---|---|---|---|---|
 | **ISM Services PMI** | 2026-11 | pmi 55.8; new orders 61.9; prices paid 68.5; employment 48.9 |  | unconfirmed |  | ISM Services PMI 55.8 (54.5 in Oct), new orders 61.9 (55.9), prices 68.5 (73.0), employment 48.9 (51.4). Orders point to firm demand and easing prices, but employment slipped into contraction. No confirmed consensus. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
 | **ISM Manufacturing PMI** | 2026-11 | pmi 55.4; new orders 56.9; prices paid 70.2; employment 54.2 |  | unconfirmed |  | ISM mfg PMI 55.4 vs 55.5 in Oct, 11th month above 50. New orders 56.9 (55.5), employment 54.2 (52.4) point to firm GDP and payrolls. Prices paid 70.2 (75.2) eased but still rising. No consensus found. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
-| **Durable Goods** | 2026-10 | orders +0.2% m/m; core capex orders +1.2% m/m | orders +2.0% m/m; core capex orders +0.8% m/m | unconfirmed |  | Durable orders +0.22% m/m after +1.99%, in line with a Continuum preview of +0.2% (not a poll). Core capex orders +1.18% after +0.83%, a second month of acceleration, so business investment is firming into Q4. [source](https://www.census.gov/manufacturing/m3/index.html) |
+| **Durable Goods** | 2026-10 | orders +0.2% m/m; core capex orders +1.2% m/m | orders +2.0% m/m; core capex orders +0.8% m/m | unconfirmed |  | Oct durable orders revised to +0.2% m/m (from 0.22% unrounded, 0.24% now) after +2.0%. Core capex orders revised up to +1.2% from 1.18%, after +0.8%. Revisions are small and keep business investment firming into Q4. No poll consensus found. [source](https://www.census.gov/manufacturing/m3/index.html) |
 | **Retail Sales** | 2026-10 | headline +0.2% m/m; headline 6.8% y/y; ex auto +0.2% m/m | headline +0.8% m/m; headline 6.6% y/y; ex auto +0.8% m/m | unconfirmed |  | Headline +0.21% m/m (prior +0.83%), ex-auto +0.21% (prior +0.82%): sharp slowdown, no consensus found. YoY 6.82% (prior 6.57%) still firm. Slower consumption input to Q4 GDP; CARTS +1.0% ex-auto pointed higher, so it diverged. [source](https://www.census.gov/retail/index.html) |
-| **Industrial Production** | 2026-10 | ip -0.4% m/m; ip 1.7% y/y; capacity util 76.8 | ip +0.7% m/m; ip 2.1% y/y; capacity util 76.8 | unconfirmed |  | IP -0.43% m/m (prior +0.73%), +2.15% y/y (prior 2.14%), capacity utilization 76.36% (prior 76.77%). Consensus not found. Output gave back part of the September gain; a soft hard-data input to Q4 GDP against firm spending. [source](https://www.federalreserve.gov/releases/g17/current/) |
+| **Industrial Production** | 2026-10 | ip -0.4% m/m; ip 1.7% y/y; capacity util 76.8 | ip +0.7% m/m; ip 2.1% y/y; capacity util 76.8 | unconfirmed |  | Oct IP revised to -0.4% m/m (still a decline; prior month +0.7%), y/y cut to 1.7% from 2.15%, capacity utilization raised to 76.761 from 76.36. Level is revised up, the monthly drop is unchanged. Still soft versus ISM surveys. [source](https://www.federalreserve.gov/releases/g17/current/) |
 | **ISM Services PMI** | 2026-10 | pmi 54.5; new orders 55.9; prices paid 73.0; employment 51.4 |  | unconfirmed |  | ISM Services PMI 54.5 (54.9 in Sep), new orders 55.9 (59.8), employment 51.4 (50.1), prices 73.0 (74.0). Still expansion; orders cooled 3.9 pts, hiring improved, prices stay hot. No confirmed consensus. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
 
-**Current stance:** Growth: Q3 advance GDP 3.4% SAAR. Spending strong. ISM services Nov 55.8 (Oct 54.5): new orders 61.9 and prices paid 68.5 (73.0) eased inflation pressure, but employment fell to 48.9, a payrolls risk. ISM manufacturing Nov 55.4 (Oct 55.5), orders 56.9, employment 54.2. Leads supportive on demand. Oct IP fell 0.43% m/m, a soft hard-data gap vs surveys. Watch IP revisions, CARTS, retail control group, core capex, payrolls. _(updated 2026-12-03 11:10 ET)_
+**Current stance:** Growth: Q3 GDP revised up to 4.3% SAAR from 3.4% advance (consensus 3.5%), vs Q2 2.2%; consumer spending revised to 4.2%. Demand strong. ISM services Nov 55.8 (Oct 54.5): new orders 61.9, prices paid 68.5 (73.0), but employment 48.9 is a payrolls risk. ISM manufacturing Nov 55.4, orders 56.9, employment 54.2. Oct IP fell 0.43% m/m, a soft hard-data gap vs surveys. Watch third estimate, IP, CARTS, retail control group, core capex, payrolls. _(updated 2026-12-06 03:07 ET)_
 
 ## Housing
 
@@ -54,13 +54,13 @@ _Rendered 2026-12-06 03:05 ET from data/. Do not edit by hand; edit data/ or rer
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
 | **New Home Sales** | 2026-10 | sales 701k; sales +14.2% m/m | sales 614k; sales -9.7% m/m | unconfirmed |  | New home sales rose 14.2% to 701k SAAR in October from a revised 614k (September first printed 676k). No consensus found. Contract signings rebounded, but the gain is off a downward-revised base and the level is only 3.7% above the first September print. [source](https://www.census.gov/construction/nrs/index.html) |
-| **Housing Starts & Building Permits** | 2026-10 | starts 1,309k; starts +9.9% m/m; permits 1,297k; permits -7.2% m/m | starts 1,191k; starts -7.0% m/m; permits 1,398k; permits -0.4% m/m | unconfirmed |  | October starts rose 9.9% to 1,309k SAAR from a revised 1,191k, but permits fell 7.4% to 1,295k from 1,398k. Permits lead starts by about a month, so the rebound looks fragile. No consensus found. [source](https://www.census.gov/construction/nrc/index.html) |
+| **Housing Starts & Building Permits** | 2026-10 | starts 1,309k; starts +9.9% m/m; permits 1,297k; permits -7.2% m/m | starts 1,191k; starts -7.0% m/m; permits 1,398k; permits -0.4% m/m | unconfirmed |  | October permits revised up to 1,297k from 1,295k, a 7.2% drop from 1,398k (was -7.4%). Starts unchanged at 1,309k, up 9.9%. The revision is minor; permits still lead starts lower. No consensus found. [source](https://www.census.gov/construction/nrc/index.html) |
 | **Existing Home Sales** | 2026-10 | sales 3.75m; sales -5.5% m/m | sales 3.97m; sales +1.0% m/m | unconfirmed |  | Existing home sales fell 5.5% to 3.75M SAAR from a revised 3.97M. No consensus found. Closings lag, so this reflects the Aug/Sep rate rise to near 7.4%. Confirms affordability stress and a residential investment drag; negative for builders and REITs. [source](https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales) |
 | **New Home Sales** | 2026-09 | sales 614k; sales -9.7% m/m | sales 680k; sales +5.1% m/m | unconfirmed |  | New home sales were 676k SAAR in September, down 0.6% from 680k after +5.1% in the prior period. No consensus found. A flat print at this level on a leading contract series does not confirm further deterioration but shows no recovery. [source](https://www.census.gov/construction/nrs/index.html) |
 | **Housing Starts & Building Permits** | 2026-09 | starts 1,191k; starts -7.0% m/m; permits 1,398k; permits -0.4% m/m | starts 1,288k; starts -5.9% m/m; permits 1,403k; permits -2.1% m/m | unconfirmed |  | September starts fell 5.2% to 1,221k SAAR, a second straight drop (prior -5.9%). Permits slipped 0.2% to 1,400k, so the leading series is steady. No consensus found. Weak starts signal a residential investment drag in Q3 GDP. [source](https://www.census.gov/construction/nrc/index.html) |
 | **Existing Home Sales** | 2026-09 | sales 3.97m; sales +1.0% m/m | sales 3.93m; sales -3.2% m/m | sales 3.95m | sales_m.level +0.04 | Existing home sales rose 1.5% to 3.99M SAAR, about 0.04M above the 3.95M consensus. Closings lag, and 30-year rates near 7.4% point to weaker Oct and Nov prints. Mild support for builders and REITs, limited GDP lift. [source](https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales) |
 
-**Current stance:** Housing is weak at a low level, with a tentative stabilisation signal. New home sales rose 14.2% to 701k SAAR in October, but from a September revised down to 614k from 676k. October starts rebounded 9.9% to 1,309k, while permits fell 7.4% to 1,295k, below the 1,350k warning level, so the starts bounce is likely to fade. Existing sales were 3.75M with mortgage rates near 7.4%. Residential investment stays a GDP drag. Another print above 700k would ease the concern; View is provisional. _(updated 2026-11-26 11:09 ET)_
+**Current stance:** Housing is weak at a low level, with a tentative stabilisation signal. New home sales rose 14.2% to 701k SAAR in October, but from a September revised down to 614k from 676k. October starts rebounded 9.9% to 1,309k, while permits fell 7.2% to 1,297k (revised from 1,295k), below the 1,350k warning level, so the starts bounce is likely to fade. Existing sales were 3.75M with mortgage rates near 7.4%. Residential investment stays a GDP drag. Another print above 700k would ease the concern; view is provisional. _(updated 2026-12-06 03:07 ET)_
 
 ## Sentiment & Surveys
 
@@ -139,10 +139,10 @@ The week tested the hot-economy view from the labour side. November payrolls fel
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-06 03:04 ET | 0.0 | ok |
-| Labor | 2026-12-06 03:04 ET | 0.0 | ok |
-| Growth & Activity | 2026-12-06 03:04 ET | 0.0 | ok |
-| Housing | 2026-12-06 03:04 ET | 0.0 | ok |
-| Sentiment & Surveys | 2026-12-06 03:04 ET | 0.0 | ok |
-| Central Banks & Policy | 2026-12-06 03:04 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2026-12-06 03:04 ET | 0.0 | ok |
+| Inflation | 2026-12-06 03:04 ET | 0.1 | ok |
+| Labor | 2026-12-06 03:04 ET | 0.1 | ok |
+| Growth & Activity | 2026-12-06 03:04 ET | 0.1 | ok |
+| Housing | 2026-12-06 03:04 ET | 0.1 | ok |
+| Sentiment & Surveys | 2026-12-06 03:04 ET | 0.1 | ok |
+| Central Banks & Policy | 2026-12-06 03:04 ET | 0.1 | ok |
+| Financial Conditions & Markets | 2026-12-06 03:04 ET | 0.1 | ok |

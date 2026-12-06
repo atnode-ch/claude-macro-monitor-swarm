@@ -16,23 +16,30 @@
     "real_gdp_saar.diff": -0.3
   },
   "verified": true,
-  "consensus": null,
-  "consensus_source": "No economist consensus found for Q3 2026 advance GDP (calendar listing showed not yet published)",
-  "surprise": null,
-  "read": "Q3 advance real GDP +3.4% SAAR vs 2.2% in Q2 (+1.2pt), reversing the prior slowdown. No consensus found. Fits strong nominal retail and positive capex; watch the second estimate and real consumption.",
+  "consensus": {
+    "real_gdp_saar.level": 3.5
+  },
+  "consensus_source": "Reuters poll for the Q3 2026 second estimate (3.5%), per investinglive 2026-11-25; LSEG poll also 3.5% per Fox Business",
+  "surprise": {
+    "real_gdp_saar.level": 0.8
+  },
+  "read": "Q3 GDP revised up to 4.3% SAAR from 3.4% advance, 0.8pt above the 3.5% consensus; Q2 was 2.2%. Consumer spending 4.2% (3.8% before). Strengthens the demand view; third estimate due Dec 23.",
   "status": "analysed",
   "fields": null,
   "sources": [
-    "https://www.financecalendar.com/event/us-gross-domestic-product-october-2026/"
+    "https://investinglive.com/news/us-gdp-2nd-estimate-for-the-3rd-quarter-3-5-vs-3-5-estimate/",
+    "https://foxbusiness.com/economy/us-economy-q3-2026-second-estimate",
+    "https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
   ],
   "alert": {
-    "alert": false,
-    "material": false,
+    "alert": true,
+    "material": true,
     "reasons": [
-      "no consensus available; surprise not assessed"
+      "real_gdp_saar.level surprise +0.8 (threshold 0.7)",
+      "real_gdp_saar.level revised +0.9 (threshold 0.7)"
     ]
   },
-  "analysed_at": "2026-10-29 17:10 ET",
+  "analysed_at": "2026-12-06 03:07 ET",
   "vintages": [
     {
       "replaced_at": "2026-12-06 03:04 ET",

@@ -2,15 +2,31 @@
   "bank": "fed",
   "meeting": "2026-12-09",
   "as_of": "2026-12-02",
-  "market": null,
+  "market": {
+    "move_bp": 25,
+    "probability_pct": 76.8,
+    "source": "CME FedWatch, 2026-11-06 (after October payrolls; stale, predates the 4 Dec report)"
+  },
   "survey": {
     "median_bp": 25,
     "share_pct": 100,
     "source": "Reuters poll of 93 economists, 30 Nov to 2 Dec"
   },
   "sources": [
+    "https://247wallst.com/investing/2026/11/07/odds-of-a-december-rate-hike-jump-to-77-after-a-blowout-jobs-report/",
     "https://virginiabusiness.com/fed-to-raise-interest-rates-this-month-and-again-early-next-year/"
   ],
-  "note": "Poll predates the 4 Dec payroll report. Market-implied probability not logged yet. 52 of 93 expect another hike after December.",
-  "recorded_at": "2026-12-06 08:30 ET"
+  "note": "FedWatch hike odds rose to 76.8% on 6 Nov from 66.9% a week earlier. No post-4 Dec payroll market reading found. Poll: 52 of 93 see another hike after December.",
+  "recorded_at": "2026-12-06 03:07 ET",
+  "history": [
+    {
+      "as_of": "2026-12-02",
+      "market": null,
+      "survey": {
+        "median_bp": 25,
+        "share_pct": 100,
+        "source": "Reuters poll of 93 economists, 30 Nov to 2 Dec"
+      }
+    }
+  ]
 }

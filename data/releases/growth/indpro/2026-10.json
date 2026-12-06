@@ -21,7 +21,7 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": "IP -0.43% m/m (prior +0.73%), +2.15% y/y (prior 2.14%), capacity utilization 76.36% (prior 76.77%). Consensus not found. Output gave back part of the September gain; a soft hard-data input to Q4 GDP against firm spending.",
+  "read": "Oct IP revised to -0.4% m/m (still a decline; prior month +0.7%), y/y cut to 1.7% from 2.15%, capacity utilization raised to 76.761 from 76.36. Level is revised up, the monthly drop is unchanged. Still soft versus ISM surveys.",
   "status": "analysed",
   "fields": null,
   "sources": [
@@ -34,7 +34,7 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-11-17 17:09 ET",
+  "analysed_at": "2026-12-06 03:07 ET",
   "vintages": [
     {
       "replaced_at": "2026-12-06 03:04 ET",
