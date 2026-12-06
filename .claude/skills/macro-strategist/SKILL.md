@@ -21,6 +21,7 @@ If items are pending, run the `macro-release` skill first so the week is complet
 ## 1. Digest (never read data/ wholesale)
 
 ```bash
+python -m tools.ledger score
 python -m tools.synthesis digest
 ```
 
@@ -46,7 +47,8 @@ Write `data/inbox/synthesis-draft.json`:
   "kpis": [{"label": "Core PCE y/y", "ref": "inflation/pce/2026-08:core.yoy_pct", "unit": "%"}],
   "slack_summary": "3 lines max: regime headline, the week's key prints, what to watch next week",
   "policy_view": [{"bank": "fed", "meeting": "<date from policy_expectations>", "house_bp": 25, "why": "required when house_bp differs from what the market prices"}],
-  "house_figures": [{"figure": "215k", "why": "claims level that would signal a labour turn"}]
+  "house_figures": [{"figure": "215k", "why": "claims level that would signal a labour turn; 90th percentile of the last 2 years (pct_rank in context)"}],
+  "calls": [{"id": "core-cpi-nov", "statement": "November core CPI prints 0.3% or more", "ref": "inflation/cpi/2026-11:core.chg_pct", "op": ">=", "value": 0.25}]
 }
 ```
 
@@ -63,7 +65,11 @@ Rules:
 - **Market pricing vs house view.** For every meeting in `policy_expectations`, add a `policy_view` row. The prose states what the market prices first, then the house call. If the house call differs, write "our call differs from market pricing" and why. If a meeting has no record, say pricing is unconfirmed; never describe a base case as what markets expect.
 - **Data cutoff.** Market figures end at `markets_as_of`. If a major release came after that date, the executive summary must say the market reaction to it isn't in the figures yet. Code also prints the cutoff under the summary.
 - **Sequence matters.** Check `next_week_calendar`: a release that comes after a meeting (CPI the day after the FOMC) informs the next meeting, not this one.
+- **Gaps.** A metric listed in a release's `gaps` (for example a y/y whose year-ago month was never published) is unavailable: say so, don't fill it.
 - **Revisions and context.** Use each release's `revisions` (payroll revisions, GDP estimates) and the analyst's reads; a revised period is the current figure. "First", "lowest since" and similar need the analyst's `series_context`, not the few logged releases.
+- **Testable calls.** Put 1 to 3 of the regime-watch conditions in `calls`, tied to a future release ref, so `tools.ledger` can score them. `track_record` in the digest shows how past calls did; say so when the house view has been wrong lately.
+- **Thresholds need history.** Each `house_figures` threshold says in `why` where it sits in history (use the digest's `context`: `pct_rank`, `min`, `max`), not just what it would signal.
+- **Rates decomposition.** Split the 10y nominal move into `real_10y` and `be_10y` (10y breakeven); 5y5y is a separate, longer-horizon gauge.
 - **Weigh, don't count.** Weigh indicators by importance, timeliness and reliability, not by how many point one way. Phrase regime calls as probabilities ("weakens the case"), not verdicts.
 - The Fed's target is 2% headline PCE over the longer run; core PCE is the underlying gauge. Don't call core PCE the target.
 - Policy decisions: `rate.change_bp` > 0 is a hike, < 0 a cut. Say which, and frame the next meeting around what is actually live (another hike, a pause, a cut).

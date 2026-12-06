@@ -9,6 +9,12 @@ from pathlib import Path
 from collectors import common as C
 from collectors import engine as E
 from collectors import calendar as CAL
+from collectors import queue as Q
+
+
+def _enqueue(*items):
+    for it in items:
+        Q.add(it)
 
 
 def monthly(start_y, start_m, values):
@@ -28,17 +34,17 @@ class TempData(unittest.TestCase):
         C.DATA = self.tmp
         import tools.pending as P
         import tools.synthesis as S
-        self._saved = (E.STATE, E.PENDING, E.MARKETS_LATEST, E.CALENDAR, P.PENDING, P.OUTBOX, S.SYN_DIR)
-        E.STATE, E.PENDING = self.tmp / "state.json", self.tmp / "pending.json"
+        self._saved = (E.STATE, E.MARKETS_LATEST, E.CALENDAR, P.OUTBOX, S.SYN_DIR)
+        E.STATE = self.tmp / "state.json"
         E.MARKETS_LATEST, E.CALENDAR = self.tmp / "markets_latest.json", self.tmp / "calendar.json"
-        P.PENDING, P.OUTBOX = self.tmp / "pending.json", self.tmp / "outbox.json"
+        P.OUTBOX = self.tmp / "outbox.json"
         S.SYN_DIR = self.tmp / "synthesis"
 
     def tearDown(self):
         import tools.pending as P
         import tools.synthesis as S
         C.DATA = self._orig
-        (E.STATE, E.PENDING, E.MARKETS_LATEST, E.CALENDAR, P.PENDING, P.OUTBOX, S.SYN_DIR) = self._saved
+        (E.STATE, E.MARKETS_LATEST, E.CALENDAR, P.OUTBOX, S.SYN_DIR) = self._saved
         shutil.rmtree(self.tmp)
 
 
@@ -147,8 +153,8 @@ class PipelineTests(TempData):
         path = self.tmp / "releases/inflation/cpi/2026-09.json"
         C.save_json(path, rec)
         rel = Path("data") / "releases/inflation/cpi/2026-09.json"
-        C.save_json(P.PENDING, {"items": [{"domain": "inflation", "report": "cpi", "ref": "2026-09",
-                                           "path": str(rel), "needs_fetch": False, "tier": 1}]})
+        _enqueue(*[{"domain": "inflation", "report": "cpi", "ref": "2026-09",
+                                           "path": str(rel), "needs_fetch": False, "tier": 1}])
         orig_root = C.ROOT
         C.ROOT = self.tmp.parent / "_root"
         (C.ROOT).mkdir(exist_ok=True)
@@ -164,7 +170,7 @@ class PipelineTests(TempData):
             out = C.load_json(path)
             self.assertAlmostEqual(out["surprise"]["core.chg_pct"], 0.1)
             self.assertTrue(out["alert"]["alert"])
-            self.assertEqual(C.load_json(P.PENDING)["items"], [])
+            self.assertEqual(Q.items(), [])
             self.assertEqual(C.load_json(self.tmp / "stances/inflation.json")["stance"], "Re-accelerating.")
         finally:
             shutil.rmtree(C.ROOT)
@@ -301,7 +307,7 @@ class RevisionTests(TempData):
         rec = C.load_json(self.tmp / "releases/growth/gdp/2026-Q3.json")
         self.assertEqual(rec["metrics"]["real_gdp_saar.level"], 4.3)
         self.assertEqual(rec["vintages"][0]["metrics"]["real_gdp_saar.level"], 3.4)
-        items = [i for i in C.load_json(E.PENDING)["items"] if i["report"] == "gdp"]
+        items = [i for i in Q.items() if i["report"] == "gdp"]
         self.assertEqual([(i["report"], i["ref"], i["kind"]) for i in items], [("gdp", "2026-Q3", "revision")])
         from tools.alert_gate import evaluate
         g = evaluate(rec)
@@ -331,7 +337,7 @@ class RevisionTests(TempData):
         self.assertEqual(revs[("2026-09", "payrolls_k.diff")], (60.0, 3.0))
         self.assertEqual(revs[("2026-10", "payrolls_k.diff")], (165.0, 144.0))
         self.assertEqual(C.load_json(self.tmp / "releases/labor/nfp/2026-10.json")["metrics"]["payrolls_k.diff"], 144.0)
-        items = [i for i in C.load_json(E.PENDING)["items"] if i["report"] == "nfp"]
+        items = [i for i in Q.items() if i["report"] == "nfp"]
         self.assertEqual([(i["report"], i["ref"], i.get("kind", "release")) for i in items], [("nfp", "2026-11", "release")])
         ctx = nov["context"]["metrics"]["payrolls_k.diff"]
         self.assertAlmostEqual(ctx["avg_3"], round((3 + 144 - 6) / 3, 3))
@@ -516,8 +522,8 @@ class TimelinessTests(TempData):
                    "detected_at": "2026-12-10 08:37 ET"}
             path = self.tmp / "releases/inflation/cpi/2026-11.json"
             C.save_json(path, rec)
-            C.save_json(P.PENDING, {"items": [{"domain": "inflation", "report": "cpi", "ref": "2026-11",
-                                               "path": str(path.relative_to(C.ROOT)), "needs_fetch": False, "tier": 1}]})
+            _enqueue(*[{"domain": "inflation", "report": "cpi", "ref": "2026-11",
+                                               "path": str(path.relative_to(C.ROOT)), "needs_fetch": False, "tier": 1}])
             C.save_json(self.tmp / "inbox/a.json", {"report": "cpi", "ref": "2026-11", "consensus": None, "read": "Hot core."})
             self.assertEqual(P.cmd_apply(self.tmp / "inbox/a.json"), 0)
             out = C.load_json(path)
@@ -526,3 +532,73 @@ class TimelinessTests(TempData):
             self.assertAlmostEqual(out["surprise"]["core.chg_pct"], 0.1)
         finally:
             C.ROOT = orig_root
+
+
+class QueueTests(TempData):
+    def test_one_file_per_item_and_legacy_migration(self):
+        C.save_json(self.tmp / "pending.json", {"items": [{"report": "cpi", "ref": "2026-10", "detected_at": "2026-11-10 08:37 ET"}]})
+        self.assertEqual([(i["report"], i["ref"]) for i in Q.items()], [("cpi", "2026-10")])
+        self.assertFalse((self.tmp / "pending.json").exists())
+        self.assertTrue(Q.add({"report": "nfp", "ref": "2026-11", "detected_at": "2026-12-04 08:37 ET"}))
+        self.assertFalse(Q.add({"report": "nfp", "ref": "2026-11"}))
+        Q.remove("cpi", "2026-10")
+        self.assertEqual(sorted(p.name for p in (self.tmp / "pending").iterdir()), ["nfp__2026-11.json"])
+
+
+class RobustnessTests(TempData):
+    """P2: y/y gaps, agency rounding, direction words, stance history, ledger."""
+
+    def test_bls_published_yoy_fills_gap_else_flagged(self):
+        payload = {"status": "REQUEST_SUCCEEDED", "Results": {"series": [
+            {"seriesID": "CUUR0000SA0L1E", "data": [
+                {"year": "2026", "period": "M10", "value": "330.1", "calculations": {"pct_changes": {"1": "0.3", "12": "2.6"}}}]}]}}
+        self.assertEqual(C.bls_pct12(["CUUR0000SA0L1E"], 2025, 2026, payload_override=payload),
+                         {"CUUR0000SA0L1E": {date(2026, 10, 1): 2.6}})
+        _, rep = C.report_index()["cpi"]
+        rec = {"metrics": {"headline.yoy_pct": None, "core.yoy_pct": None, "core.chg_pct": 0.296}}
+        fetch = lambda ids, a, b: C.bls_pct12(ids, a, b, payload_override=payload)
+        E.fill_yoy_gaps(rep, date(2026, 10, 1), rec, fetch=fetch)
+        self.assertEqual(rec["metrics"]["core.yoy_pct"], 2.6)
+        self.assertIn("BLS", rec["metric_sources"]["core.yoy_pct"])
+        self.assertIn("headline.yoy_pct", rec["gaps"])       # not in the payload: flagged, not invented
+
+    def test_published_precision(self):
+        from tools import store
+        self.assertEqual(store.published_metrics({"core.chg_pct": 0.296, "ahe.yoy_pct": 2.973, "payrolls_k.diff": -6.4,
+                                                  "unemployment_rate.level": 4.04, "initial.level": 181000.0}),
+                         {"core.chg_pct": 0.3, "ahe.yoy_pct": 3.0, "payrolls_k.diff": -6, "unemployment_rate.level": 4.0,
+                          "initial.level": 181000.0})
+
+    def test_direction_words_must_match_logged_change(self):
+        from tools.synthesis import direction_checks
+        C.save_json(self.tmp / "releases/labor/claims/2026-11-28.json",
+                    {"report": "claims", "ref": "2026-11-28",
+                     "metrics": {"initial.level": 181000.0, "initial.diff": -10000.0,
+                                 "continuing.level": 1730000.0, "continuing.diff": 33000.0}})
+        d = lambda t: {"executive_summary": t}
+        iss = direction_checks(d("continuing claims held at {{labor/claims/2026-11-28:continuing.level}}"))
+        self.assertEqual(iss[0]["type"], "direction")
+        self.assertTrue(direction_checks(d("initial claims rose {{labor/claims/2026-11-28:initial.diff|abs}}")))
+        self.assertFalse(direction_checks(d("initial claims fell {{labor/claims/2026-11-28:initial.diff|abs}} to "
+                                            "{{labor/claims/2026-11-28:initial.level}}, continuing claims rose to "
+                                            "{{labor/claims/2026-11-28:continuing.level}}")))
+
+    def test_ledger_scores_policy_and_metric_calls(self):
+        from tools import ledger
+        s = {"week": "2026-W49",
+             "policy_pricing": [{"bank": "fed", "meeting": "2026-12-09", "house_bp": 0, "market_bp": 25}],
+             "calls": [{"id": "core-cpi-nov", "statement": "core CPI >= 0.3", "ref": "inflation/cpi/2026-11:core.chg_pct",
+                        "op": ">=", "value": 0.25}]}
+        now = C.now_et("2026-12-04 17:45")
+        ledger.record(s, now)
+        ledger.record(s, now)                                   # idempotent
+        self.assertEqual(len(ledger.load()["calls"]), 2)
+        self.assertEqual(ledger.score(now)["scored"], 0)        # nothing logged yet
+        C.save_json(self.tmp / "releases/policy/fomc/2026-12-09.json",
+                    {"report": "fomc", "ref": "2026-12-09", "metrics": {"rate.level": 4.25, "rate.change_bp": 25.0}})
+        C.save_json(self.tmp / "releases/inflation/cpi/2026-11.json",
+                    {"report": "cpi", "ref": "2026-11", "metrics": {"core.chg_pct": 0.21}})
+        out = ledger.score(C.now_et("2026-12-10 09:00"))
+        self.assertEqual(out["scored"], 2)
+        self.assertEqual((out["policy_house_right"], out["policy_market_right"], out["metric_right"]), (0, 1, 0))
+        self.assertTrue(ledger.validate_calls([{"id": "x", "statement": "y", "ref": "markets:ust_2y", "op": ">=", "value": 1}]))

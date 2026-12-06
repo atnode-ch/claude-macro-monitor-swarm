@@ -1,7 +1,7 @@
 """Collector engine: one pass over config/domains.json.
 
 Writes figures to data/releases/**, keeps data/state.json (dedup baseline +
-collector health) and queues anything new in data/pending.json for the
+collector health) and queues anything new in data/pending/ for the
 macro-release routine. Numbers come from official APIs only; the LLM never
 types a figure for an API-backed report.
 
@@ -19,9 +19,9 @@ import sys
 from datetime import date, timedelta
 
 from collectors import common as C
+from collectors import queue as Q
 
 STATE = C.DATA / "state.json"
-PENDING = C.DATA / "pending.json"
 MARKETS_LATEST = C.DATA / "markets_latest.json"
 CALENDAR = C.DATA / "calendar.json"
 
@@ -189,20 +189,12 @@ def load_state():
     return C.load_json(STATE, {"reports": {}, "collectors": {}})
 
 
-def load_pending():
-    return C.load_json(PENDING, {"items": []})
-
-
 def release_path(domain_id, report_id, ref):
     return C.DATA / "releases" / domain_id / report_id / f"{ref}.json"
 
 
-def _queue(pending, item):
-    key = (item["report"], item["ref"])
-    if any((i["report"], i["ref"]) == key for i in pending["items"]):
-        return False
-    pending["items"].append(item)
-    return True
+def _queue(item):
+    return Q.add(item)
 
 
 def _new_release(domain, rep, ref, now, **kw):
@@ -258,8 +250,12 @@ def series_context(rep, smap, ref_d):
         low = next((d for d, v in reversed(earlier) if v <= cur), None)
         high = next((d for d, v in reversed(earlier) if v >= cur), None)
         last3 = [v for _, v in pts[-3:]]
+        vals = [v for _, v in pts]
+        rank = 100.0 * sum(1 for v in vals[:-1] if v < cur) / max(1, len(vals) - 1)
         out["metrics"][k] = {
             "avg_3": _r(sum(last3) / len(last3)),
+            "pct_rank": round(rank),
+            "min": _r(min(vals)), "max": _r(max(vals)),
             "last_as_low": low.isoformat() if low else f"lowest since at least {dates[0].isoformat()}",
             "last_as_high": high.isoformat() if high else f"highest since at least {dates[0].isoformat()}",
         }
@@ -281,6 +277,34 @@ def _changed(old, new):
     return out
 
 
+def fill_yoy_gaps(rep, ref_d, rec, fetch=None):
+    """A y/y our maths can't produce (year-ago month missing at the source)
+    is taken from the agency's own published 12-month change when the part
+    names one (yoy_fallback_bls); otherwise the gap is recorded in
+    rec['gaps'] so reads and the weekly report say y/y is unavailable
+    instead of skipping it silently."""
+    missing = {name: part for name, part in rep["parts"].items()
+               if "yoy_pct" in part.get("transforms", []) and rec["metrics"].get(f"{name}.yoy_pct") is None}
+    if not missing:
+        return
+    ids = {part["yoy_fallback_bls"]: name for name, part in missing.items() if part.get("yoy_fallback_bls")}
+    got = {}
+    if ids and rep.get("freq") == "monthly":
+        try:
+            got = (fetch or C.bls_pct12)(list(ids), ref_d.year - 1, ref_d.year)
+        except Exception as e:  # the fallback is best effort
+            rec.setdefault("gaps", {})["_bls_error"] = f"{type(e).__name__}: {e}"[:200]
+    for name in missing:
+        key = f"{name}.yoy_pct"
+        sid = missing[name].get("yoy_fallback_bls")
+        val = (got.get(sid) or {}).get(ref_d) if sid else None
+        if val is not None:
+            rec["metrics"][key] = val
+            rec.setdefault("metric_sources", {})[key] = f"BLS published 12-month change ({sid})"
+        else:
+            rec.setdefault("gaps", {})[key] = "y/y unavailable: the year-ago observation is missing at the source"
+
+
 def collect_series(domain, rep, now, rstate, seed, smap=None):
     smap = smap if smap is not None else fetch_series_map(rep, now)
     ref_d, metrics, prior, part_dates = compute_series_report(rep, smap)
@@ -289,6 +313,7 @@ def collect_series(domain, rep, now, rstate, seed, smap=None):
     if last is not None and ref <= last:
         return None
     rec = _new_release(domain, rep, ref, now, metrics=metrics, prior=prior)
+    fill_yoy_gaps(rep, ref_d, rec)
     rec["context"] = series_context(rep, smap, ref_d)
     if part_dates:
         rec["part_dates"] = part_dates
@@ -513,7 +538,6 @@ def run(domain_filter=None, seed=False, dry_run=False, now=None):
     now = now or C.now_et()
     thr = C.thresholds()
     state = load_state()
-    pending = load_pending()
     cal_data = C.load_json(CALENDAR, {})
     summary = {"run_at": C.fmt_et(now), "new": [], "revisions": [], "errors": [], "seed": seed}
 
@@ -556,7 +580,7 @@ def run(domain_filter=None, seed=False, dry_run=False, now=None):
                             continue
                         old["revision"] = [c for c in revisions if c["ref"] == ref]
                         C.save_json(path, old)
-                        if _queue(pending, {
+                        if _queue({
                             "domain": domain["id"], "report": rep["id"], "ref": ref, "kind": "revision",
                             "path": str(path.relative_to(C.ROOT)), "needs_fetch": False,
                             "tier": old.get("tier", rep.get("tier", 3)), "detected_at": C.fmt_et(now),
@@ -574,7 +598,7 @@ def run(domain_filter=None, seed=False, dry_run=False, now=None):
                     rstate["last_ref"] = rec["ref"]
                     rstate["last_detected"] = C.fmt_et(now)
                     if not seed:
-                        _queue(pending, {
+                        _queue({
                             "domain": domain["id"], "report": rep["id"], "ref": rec["ref"],
                             "path": str(path.relative_to(C.ROOT)),
                             "needs_fetch": bool(rec.get("needs_fetch")),
@@ -593,8 +617,7 @@ def run(domain_filter=None, seed=False, dry_run=False, now=None):
 
     if not dry_run:
         C.save_json(STATE, state)
-        C.save_json(PENDING, pending)
-    summary["pending_total"] = len(pending["items"])
+    summary["pending_total"] = len(Q.items())
     return summary
 
 

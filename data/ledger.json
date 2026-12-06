@@ -1,0 +1,16 @@
+{
+  "calls": [
+    {
+      "week": "2026-W49",
+      "kind": "policy",
+      "key": "fed:2026-12-09",
+      "made_at": "2026-12-06 08:30 ET",
+      "bank": "fed",
+      "meeting": "2026-12-09",
+      "house_bp": 25,
+      "market_bp": 25,
+      "why": "",
+      "outcome": null
+    }
+  ]
+}

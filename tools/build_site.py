@@ -235,9 +235,16 @@ def index_page():
                     f'{"Corrected" if s.get("corrections") else ("0 consistency issues" if not n else f"{n} consistency issues")}</span>'
                     f'<a href="reports/{wk}.html">Briefing</a> · <a href="blackboard/{wk}.html">Blackboard</a> · '
                     f'<a href="audit/{wk}.html">Consistency check</a></div></div>')
+    from tools import ledger
+    t = ledger.summary()
+    track = (f"<h2>Track record</h2><p class='muted'>Central bank calls: house view right {t['policy_house_right']} of {t['policy_scored']}"
+             + (f"; market pricing right {t['policy_market_right']} of {t['policy_with_market']}" if t["policy_with_market"] else "")
+             + f". Testable calls: {t['metric_right']} of {t['metric_scored']} right. {t['open']} open.</p>"
+             if t["policy_scored"] or t["metric_scored"] or t["open"] else "")
     body = f"""<h1>{html.escape(C.deployment()['site'].get('title', 'Macro Monitor'))}</h1>
 <p class="muted">Weekly synthesis of 7 macro domains (inflation, labour, growth, housing, sentiment, central banks, financial conditions).
 Collectors pull official data every weekday; an LLM strategist writes the weekly read from that data only.</p>
+{track}
 <h2>Editions</h2>{''.join(rows) or '<p>No editions yet.</p>'}"""
     return page("Macro Monitor", body, depth=0)
 

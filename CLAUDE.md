@@ -4,7 +4,7 @@ A macro-monitoring swarm: 7 domain collectors (code), a domain-analyst subagent 
 
 ## How it runs
 
-1. **GitHub Action** (`.github/workflows/collect.yml`, every 15 minutes in the US release windows on weekdays; `collectors.gate` skips firings with nothing due) runs `collectors.calendar` and `collectors.engine`. Official data lands in `data/releases/**`; anything new is queued in `data/pending.json`. No LLM, no tokens.
+1. **GitHub Action** (`.github/workflows/collect.yml`, every 15 minutes in the US release windows on weekdays; `collectors.gate` skips firings with nothing due) runs `collectors.calendar` and `collectors.engine`. Official data lands in `data/releases/**`; anything new is queued in `data/pending/` (one file per item). No LLM, no tokens.
 2. **macro-release routine** (skill `macro-release`) drains the queue: one `domain-analyst` subagent per release adds consensus, a one-line read and the domain stance; `tools.pending` validates, computes surprise and decides alerts; alerts go to Slack.
 3. **macro-strategist routine** (skill `macro-strategist`, Friday) reads `tools.synthesis digest`, writes the weekly synthesis, fact-checks it, builds the site in `docs/` and publishes it to `<pages.repo>/docs/<slug>/` (`tools.publish_pages`), posts one Slack summary.
 
@@ -35,6 +35,7 @@ python -m tools.pending list|brief|apply|alerts
 python -m tools.synthesis digest|audit|finalize
 python -m tools.expectations due|brief|apply|show   # market pricing for upcoming CB meetings
 python -m tools.consensus due|brief|apply|show      # consensus collected before release day
+python -m tools.ledger score|show                   # forecast ledger: house calls vs outcomes
 python -m collectors.gate                           # does this scheduled firing need to collect?
 python -m collectors.freshness                      # expected vs ingested releases
 python -m tools.render_blackboard

@@ -87,6 +87,24 @@ def health(now, stale_hours=None):
             "alert_text": alert, "checked_at": C.fmt_et(now)}
 
 
+def published(key, v):
+    """A metric at the precision its agency publishes: % changes and rates at
+    one decimal (core CPI 0.296 -> 0.3), thousands at whole numbers. Reads
+    quoted unrounded figures like 0.30% and 0.21%."""
+    if not isinstance(v, (int, float)):
+        return v
+    part, _, t = key.rpartition(".") if "." in key else (key, "", "level")
+    if t in ("chg_pct", "yoy_pct") or "rate" in part or part.startswith("infl_exp") or part.endswith("_saar"):
+        return round(v, 1)
+    if part.endswith("_k") or t == "change_bp":
+        return round(v)
+    return v
+
+
+def published_metrics(metrics):
+    return {k: published(k, v) for k, v in (metrics or {}).items()}
+
+
 def _num(v, nd=1, sign=False):
     if v is None:
         return "n/a"

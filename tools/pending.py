@@ -19,27 +19,20 @@ import sys
 from pathlib import Path
 
 from collectors import common as C
+from collectors import queue as Q
 from tools import alert_gate, consensus, store
 
-PENDING = C.DATA / "pending.json"
 OUTBOX = C.DATA / "outbox.json"
 MAX_READ = 320
 MAX_STANCE = 700
 
 
-def _pending():
-    return C.load_json(PENDING, {"items": []})
-
-
 def _find(report, ref):
-    for it in _pending()["items"]:
-        if it["report"] == report and it["ref"] == ref:
-            return it
-    return None
+    return Q.get(report, ref)
 
 
 def cmd_list():
-    items = _pending()["items"]
+    items = Q.items()
     print(json.dumps({"count": len(items), "items": [
         {**{k: it[k] for k in ("domain", "report", "ref", "tier", "needs_fetch")},
          "kind": it.get("kind", "release")} for it in items]}, indent=2))
@@ -57,7 +50,9 @@ def cmd_brief(report, ref):
         "inbox_file": f"data/inbox/{report}-{ref}.json",
         "release": {k: rec.get(k) for k in ("domain", "report", "name", "ref", "tier", "metrics", "prior",
                                             "source_url", "needs_fetch", "signals", "fedwatch_check_needed",
-                                            "due_date", "part_dates", "vintage", "revisions")},
+                                            "due_date", "part_dates", "vintage", "revisions", "gaps",
+                                            "metric_sources")},
+        "metrics_as_published": store.published_metrics(rec.get("metrics")),
         "report_type": rep["type"],
         "metric_keys": list((rec.get("metrics") or {}).keys()) or rep.get("fields", []),
         "web_fields": rep.get("fields", []) if rep["type"] in ("web", "decision") else [],
@@ -154,12 +149,14 @@ def cmd_apply(path):
     rec["analysed_at"] = C.fmt_et(now)
     C.save_json(rec_path, rec)
     if out.get("stance"):
-        C.save_json(C.DATA / "stances" / f"{dom['id']}.json",
-                    {"domain": dom["id"], "stance": out["stance"].strip(), "updated_at": C.fmt_et(now),
-                     "from": f"{report} {ref}"})
-    p = _pending()
-    p["items"] = [i for i in p["items"] if not (i["report"] == report and i["ref"] == ref)]
-    C.save_json(PENDING, p)
+        sp = C.DATA / "stances" / f"{dom['id']}.json"
+        old = C.load_json(sp) or {}
+        hist = (old.get("history") or [])
+        if old.get("stance"):
+            hist = (hist + [{k: old.get(k) for k in ("stance", "updated_at", "from")}])[-12:]
+        C.save_json(sp, {"domain": dom["id"], "stance": out["stance"].strip(), "updated_at": C.fmt_et(now),
+                         "from": f"{report} {ref}", "history": hist})
+    Q.remove(report, ref)
     ob = C.load_json(OUTBOX, {"items": []})
     ob["items"].append({"report": report, "ref": ref, "path": it["path"], "alert": gate["alert"]})
     C.save_json(OUTBOX, ob)
