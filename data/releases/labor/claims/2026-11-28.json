@@ -35,5 +35,8 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-12-03 11:09 ET"
+  "analysed_at": "2026-12-03 11:09 ET",
+  "part_dates": {
+    "continuing": "2026-11-21"
+  }
 }
