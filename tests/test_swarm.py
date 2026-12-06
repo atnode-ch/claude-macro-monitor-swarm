@@ -681,3 +681,27 @@ class PollOnlyTests(TempData):
         self.assertEqual([m["date"] for m in out["missing"]], ["2026-12-25"])     # Dec final never seen
         st["reports"]["umich"]["last_detected_final"] = "2026-12-18 10:07 ET"
         self.assertEqual(F.status(C.now_et("2026-12-27 12:00"), st, cal)["missing"], [])
+
+
+class PartDatesRefreshTests(TempData):
+    def test_part_dates_follow_the_recomputed_figures(self):
+        _, rep = C.report_index()["umich"]
+        dom = C.report_index()["umich"][0]
+        C.save_json(self.tmp / "releases/sentiment/umich/2026-12.json",
+                    {"report": "umich", "ref": "2026-12", "vintage": "preliminary", "status": "analysed",
+                     "metrics": {"sentiment.level": 55.7, "infl_exp_5y.level": 3.3},
+                     "part_dates": {"infl_exp_5y": "2026-11-01"}})
+        smap = {"tbmics:1": [(date(2026, 11, 1), 51.5), (date(2026, 12, 1), 55.7)],
+                "tbmpx1px5:1": [(date(2026, 11, 1), 3.7), (date(2026, 12, 1), 3.5)],
+                "tbmpx1px5:2": [(date(2026, 11, 1), 3.3), (date(2026, 12, 1), 3.2)],
+                "_vintage": {date(2026, 12, 1): "preliminary"}}
+        changes = E.scan_revisions(dom, rep, smap, C.now_et("2026-12-06 05:31"))
+        rec = C.load_json(self.tmp / "releases/sentiment/umich/2026-12.json")
+        self.assertEqual(rec["metrics"]["infl_exp_5y.level"], 3.2)
+        self.assertNotIn("part_dates", rec)                        # 5y caught up: no stale November label
+        self.assertIn(("infl_exp_5y.level", 3.3, 3.2), [(c["key"], c["old"], c["new"]) for c in changes])
+        # a part still behind keeps its own date
+        smap["tbmpx1px5:2"] = smap["tbmpx1px5:2"][:1]
+        C.save_json(self.tmp / "releases/sentiment/umich/2026-12.json", {**rec, "metrics": {**rec["metrics"], "infl_exp_5y.level": 3.3}})
+        E.scan_revisions(dom, rep, smap, C.now_et("2026-12-06 06:00"))
+        self.assertEqual(C.load_json(self.tmp / "releases/sentiment/umich/2026-12.json")["part_dates"], {"infl_exp_5y": "2026-11-01"})
