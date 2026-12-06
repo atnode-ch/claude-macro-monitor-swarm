@@ -8,8 +8,8 @@
   "source": "fred",
   "source_url": "https://www.census.gov/foreign-trade/Press-Release/current_press_release/index.html",
   "metrics": {
-    "balance_bn.level": -105.572,
-    "balance_bn.diff": -12.746
+    "balance_bn.level": -105.737,
+    "balance_bn.diff": -12.911
   },
   "prior": {
     "balance_bn.level": -92.826,
@@ -20,5 +20,16 @@
   "consensus_source": null,
   "surprise": null,
   "read": null,
-  "status": "baseline"
+  "status": "baseline",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-06 03:04 ET",
+      "vintage": null,
+      "metrics": {
+        "balance_bn.level": -105.572,
+        "balance_bn.diff": -12.746
+      }
+    }
+  ],
+  "revised_at": "2026-12-06 03:04 ET"
 }

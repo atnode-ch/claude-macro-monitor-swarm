@@ -8,9 +8,9 @@
   "source": "fred",
   "source_url": "https://www.census.gov/retail/index.html",
   "metrics": {
-    "headline.chg_pct": 0.771,
-    "headline.yoy_pct": 6.288,
-    "ex_auto.chg_pct": 0.722
+    "headline.chg_pct": 0.828,
+    "headline.yoy_pct": 6.569,
+    "ex_auto.chg_pct": 0.816
   },
   "prior": {
     "headline.chg_pct": 1.289,
@@ -38,5 +38,17 @@
       "headline.chg_pct surprise +0.5 (threshold 0.5)"
     ]
   },
-  "analysed_at": "2026-10-18 08:26 ET"
+  "analysed_at": "2026-10-18 08:26 ET",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-06 03:04 ET",
+      "vintage": null,
+      "metrics": {
+        "headline.chg_pct": 0.771,
+        "headline.yoy_pct": 6.288,
+        "ex_auto.chg_pct": 0.722
+      }
+    }
+  ],
+  "revised_at": "2026-12-06 03:04 ET"
 }

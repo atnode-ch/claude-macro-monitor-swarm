@@ -8,7 +8,7 @@
   "source": "fred",
   "source_url": "https://adpemploymentreport.com/",
   "metrics": {
-    "private_payrolls_k.diff": 90.0
+    "private_payrolls_k.diff": 86.0
   },
   "prior": {
     "private_payrolls_k.diff": 36.0
@@ -18,5 +18,15 @@
   "consensus_source": null,
   "surprise": null,
   "read": null,
-  "status": "baseline"
+  "status": "baseline",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-06 03:04 ET",
+      "vintage": null,
+      "metrics": {
+        "private_payrolls_k.diff": 90.0
+      }
+    }
+  ],
+  "revised_at": "2026-12-06 03:04 ET"
 }

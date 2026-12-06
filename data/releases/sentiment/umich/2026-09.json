@@ -9,7 +9,11 @@
   "source_url": "https://www.sca.isr.umich.edu/",
   "metrics": {
     "sentiment.level": 48.1,
-    "sentiment.diff": -3.6
+    "sentiment.diff": -3.6,
+    "infl_exp_1y.level": 4.6,
+    "infl_exp_1y.diff": 0.6,
+    "infl_exp_5y.level": 3.4,
+    "infl_exp_5y.diff": 0.1
   },
   "prior": {
     "sentiment.level": 51.7,
@@ -30,5 +34,6 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-10-23 17:08 ET"
+  "analysed_at": "2026-10-23 17:08 ET",
+  "vintage": "final"
 }

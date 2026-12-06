@@ -8,10 +8,10 @@
   "source": "fred",
   "source_url": "https://www.bea.gov/data/income-saving/personal-income",
   "metrics": {
-    "headline.chg_pct": 0.491,
-    "headline.yoy_pct": 3.649,
-    "core.chg_pct": 0.317,
-    "core.yoy_pct": 3.121
+    "headline.chg_pct": 0.5,
+    "headline.yoy_pct": 3.669,
+    "core.chg_pct": 0.325,
+    "core.yoy_pct": 3.142
   },
   "prior": {
     "headline.chg_pct": 0.323,
@@ -35,5 +35,18 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-10-29 17:10 ET"
+  "analysed_at": "2026-10-29 17:10 ET",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-06 03:04 ET",
+      "vintage": null,
+      "metrics": {
+        "headline.chg_pct": 0.491,
+        "headline.yoy_pct": 3.649,
+        "core.chg_pct": 0.317,
+        "core.yoy_pct": 3.121
+      }
+    }
+  ],
+  "revised_at": "2026-12-06 03:04 ET"
 }

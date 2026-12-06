@@ -8,9 +8,9 @@
   "source": "fred",
   "source_url": "https://www.federalreserve.gov/releases/g17/current/",
   "metrics": {
-    "ip.chg_pct": 0.022,
-    "ip.yoy_pct": 1.42,
-    "capacity_util.level": 76.272
+    "ip.chg_pct": -0.141,
+    "ip.yoy_pct": 1.143,
+    "capacity_util.level": 76.84
   },
   "prior": {
     "ip.chg_pct": 0.198,
@@ -22,5 +22,17 @@
   "consensus_source": null,
   "surprise": null,
   "read": null,
-  "status": "baseline"
+  "status": "baseline",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-06 03:04 ET",
+      "vintage": null,
+      "metrics": {
+        "ip.chg_pct": 0.022,
+        "ip.yoy_pct": 1.42,
+        "capacity_util.level": 76.272
+      }
+    }
+  ],
+  "revised_at": "2026-12-06 03:04 ET"
 }

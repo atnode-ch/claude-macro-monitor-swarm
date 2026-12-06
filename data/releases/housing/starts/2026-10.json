@@ -10,8 +10,8 @@
   "metrics": {
     "starts_k.level": 1309.0,
     "starts_k.chg_pct": 9.908,
-    "permits_k.level": 1295.0,
-    "permits_k.chg_pct": -7.368
+    "permits_k.level": 1297.0,
+    "permits_k.chg_pct": -7.225
   },
   "prior": {
     "starts_k.level": 1191.0,
@@ -34,5 +34,32 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-11-18 17:08 ET"
+  "analysed_at": "2026-11-18 17:08 ET",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-06 03:04 ET",
+      "vintage": null,
+      "metrics": {
+        "permits_k.level": 1295.0,
+        "permits_k.chg_pct": -7.368
+      }
+    }
+  ],
+  "revised_at": "2026-12-06 03:04 ET",
+  "revision": [
+    {
+      "ref": "2026-10",
+      "key": "permits_k.level",
+      "old": 1295.0,
+      "new": 1297.0,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "permits_k.chg_pct",
+      "old": -7.368,
+      "new": -7.225,
+      "latest": true
+    }
+  ]
 }

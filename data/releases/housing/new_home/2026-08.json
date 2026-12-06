@@ -8,8 +8,8 @@
   "source": "fred",
   "source_url": "https://www.census.gov/construction/nrs/index.html",
   "metrics": {
-    "sales_k.level": 684.0,
-    "sales_k.chg_pct": 6.376
+    "sales_k.level": 680.0,
+    "sales_k.chg_pct": 5.59
   },
   "prior": {
     "sales_k.level": 643.0,
@@ -20,5 +20,16 @@
   "consensus_source": null,
   "surprise": null,
   "read": null,
-  "status": "baseline"
+  "status": "baseline",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-06 03:04 ET",
+      "vintage": null,
+      "metrics": {
+        "sales_k.level": 684.0,
+        "sales_k.chg_pct": 6.376
+      }
+    }
+  ],
+  "revised_at": "2026-12-06 03:04 ET"
 }

@@ -8,8 +8,8 @@
   "source": "fred",
   "source_url": "https://ec.europa.eu/eurostat/web/euro-indicators",
   "metrics": {
-    "headline.chg_pct": 0.608,
-    "headline.yoy_pct": 3.75
+    "headline.chg_pct": 0.617,
+    "headline.yoy_pct": 3.76
   },
   "prior": {
     "headline.chg_pct": 0.426,
@@ -36,5 +36,16 @@
       "headline.yoy_pct surprise +0.2 (threshold 0.2)"
     ]
   },
-  "analysed_at": "2026-10-18 08:26 ET"
+  "analysed_at": "2026-10-18 08:26 ET",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-06 03:04 ET",
+      "vintage": null,
+      "metrics": {
+        "headline.chg_pct": 0.608,
+        "headline.yoy_pct": 3.75
+      }
+    }
+  ],
+  "revised_at": "2026-12-06 03:04 ET"
 }

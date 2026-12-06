@@ -8,11 +8,11 @@
   "source": "fred",
   "source_url": "https://www.bls.gov/news.release/empsit.htm",
   "metrics": {
-    "payrolls_k.diff": 165.0,
+    "payrolls_k.diff": 144.0,
     "unemployment_rate.level": 4.1,
     "unemployment_rate.diff": -0.1,
     "ahe.chg_pct": 0.37,
-    "ahe.yoy_pct": 3.121
+    "ahe.yoy_pct": 3.175
   },
   "prior": {
     "payrolls_k.diff": 60.0,
@@ -39,5 +39,16 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-11-06 17:09 ET"
+  "analysed_at": "2026-11-06 17:09 ET",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-06 03:04 ET",
+      "vintage": null,
+      "metrics": {
+        "payrolls_k.diff": 165.0,
+        "ahe.yoy_pct": 3.121
+      }
+    }
+  ],
+  "revised_at": "2026-12-06 03:04 ET"
 }
