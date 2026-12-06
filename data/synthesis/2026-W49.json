@@ -12,7 +12,7 @@
     },
     {
       "title": "Growth, housing and sentiment",
-      "body": "Survey demand is strong. ISM Manufacturing was 55.4 with new orders at 56.9. ISM Services rose to 55.8, and its new orders reached 61.9. BEA's second estimate revised Q3 GDP up to 4.3% SAAR, above consensus, so Q4 starts from a strong base. Hard data for October are softer: industrial production fell 0.4% m/m and retail sales rose +0.2% m/m after a stronger September. Core capex orders rose +1.2%. Housing is weak at a low level: permits fell 7.2% to 1,297k, below the 1,350,000 warning level, so the starts rebound to 1,309k is likely to fade. The December UMich preliminary, now logged, rose 4.2 to 55.7 from 51.5, above consensus. That is the second straight rise, but the level is still below the middle of its logged range. The preliminary carries no new 5y expectations figure, so 5y stays at the November reading of 3.3% and anchoring is unchanged. Single-survey rebounds often fail to carry into spending. The Conference Board index of 103.3 rests on one source and is unconfirmed."
+      "body": "Survey demand is strong. ISM Manufacturing was 55.4 with new orders at 56.9. ISM Services rose to 55.8, and its new orders reached 61.9. BEA's second estimate revised Q3 GDP up to 4.3% SAAR, above consensus, so Q4 starts from a strong base. Hard data for October are softer: industrial production fell 0.4% m/m and retail sales rose +0.2% m/m after a stronger September. Core capex orders rose +1.2%. Housing is weak at a low level: permits fell 7.2% to 1,297k, below the 1,350,000 warning level, so the starts rebound to 1,309k is likely to fade. The December UMich preliminary, now logged, rose 4.2 to 55.7 from 51.5, above consensus. That is the second straight rise, but the level is still below the middle of its logged range. Long-run (5y) inflation expectations eased to 3.2% from 3.3% in November, a small easing of the anchoring concern. Single-survey rebounds often fail to carry into spending. The Conference Board index of 103.3 rests on one source and is unconfirmed."
     },
     {
       "title": "Financial conditions",
@@ -43,7 +43,7 @@
     {
       "domain": "Sentiment & Surveys",
       "signal": "steady",
-      "note": "UMich Dec prelim 55.7, 1y expectations 3.5%; 5y unchanged"
+      "note": "UMich Dec prelim 55.7; 1y expectations 3.5%, 5y 3.2%"
     },
     {
       "domain": "Central Banks & Policy",
@@ -110,7 +110,7 @@
       "weekday": "Fri",
       "time_et": "10:00",
       "date_source": "estimate",
-      "why": "Estimated date; the December preliminary is logged, so watch for a new 5y expectations reading"
+      "why": "Estimated date; the December final confirms or revises the preliminary 1y and 5y expectations"
     }
   ],
   "kpis": [
@@ -151,7 +151,7 @@
       "unit": ""
     }
   ],
-  "slack_summary": "Re-issued W49, adding the December UMich preliminary (55.7 from 51.5, 1y expectations 3.5%). Hot economy, softer jobs: November payrolls -6k with September and October revised lower, against ISM Mfg 55.4, Services 55.8 and Q3 GDP at 4.3%.\nWeek to 3 Dec (before payrolls): 2y +25bp to 4.86%, HY OAS -29bp; core PCE 3.3% y/y.\nNext week: FOMC (every polled economist expects a hike; our call agrees), November CPI the day after, claims.",
+  "slack_summary": "Re-issued W49 to correct the UMich 5y figure: the December preliminary does carry long-run inflation expectations, 3.2% from 3.3%. Hot economy, softer jobs: November payrolls -6k with September and October revised lower, against ISM Mfg 55.4, Services 55.8 and Q3 GDP at 4.3%.\nWeek to 3 Dec (before payrolls): 2y +25bp to 4.86%, HY OAS -29bp; core PCE 3.3% y/y.\nNext week: FOMC (every polled economist expects a hike; our call agrees), November CPI the day after, claims.",
   "policy_view": [
     {
       "bank": "fed",
@@ -281,6 +281,24 @@
       "sources": [],
       "replaced": {
         "regime": "Hot economy, softer jobs: payrolls -6k after downward revisions, against ISM above 55, Q3 GDP at 4.3% and core PCE at 3.3% y/y"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "corrected_at": "2026-12-06 06:04 ET",
+      "summary": "Corrected the UMich long-run inflation expectations statement. The edition said the December preliminary carried no new 5y figure and that 5y stayed at November's 3.3%. The preliminary does include it: 3.2%, down from 3.3%. The earlier reading came from a parser gap, now fixed; it was not a source revision.",
+      "items": [
+        "UMich 5y inflation expectations, December preliminary: 3.2% (from 3.3% in November), not unchanged at 3.3%.",
+        "Sentiment scorecard note and the week-ahead note for the UMich final updated to match."
+      ],
+      "sources": [
+        "data/releases/sentiment/umich/2026-12.json (metric infl_exp_5y.level)"
+      ],
+      "replaced": {
+        "narrative.2.body": "Survey demand is strong. ISM Manufacturing was 55.4 with new orders at 56.9. ISM Services rose to 55.8, and its new orders reached 61.9. BEA's second estimate revised Q3 GDP up to 4.3% SAAR, above consensus, so Q4 starts from a strong base. Hard data for October are softer: industrial production fell 0.4% m/m and retail sales rose +0.2% m/m after a stronger September. Core capex orders rose +1.2%. Housing is weak at a low level: permits fell 7.2% to 1,297k, below the 1,350,000 warning level, so the starts rebound to 1,309k is likely to fade. The December UMich preliminary, now logged, rose 4.2 to 55.7 from 51.5, above consensus. That is the second straight rise, but the level is still below the middle of its logged range. The preliminary carries no new 5y expectations figure, so 5y stays at the November reading of 3.3% and anchoring is unchanged. Single-survey rebounds often fail to carry into spending. The Conference Board index of 103.3 rests on one source and is unconfirmed.",
+        "domain_scorecard.4.note": "UMich Dec prelim 55.7, 1y expectations 3.5%; 5y unchanged",
+        "week_ahead.5.why": "Estimated date; the December preliminary is logged, so watch for a new 5y expectations reading",
+        "slack_summary": "Re-issued W49, adding the December UMich preliminary (55.7 from 51.5, 1y expectations 3.5%). Hot economy, softer jobs: November payrolls -6k with September and October revised lower, against ISM Mfg 55.4, Services 55.8 and Q3 GDP at 4.3%.\nWeek to 3 Dec (before payrolls): 2y +25bp to 4.86%, HY OAS -29bp; core PCE 3.3% y/y.\nNext week: FOMC (every polled economist expects a hike; our call agrees), November CPI the day after, claims."
       }
     }
   ],
