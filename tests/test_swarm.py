@@ -428,3 +428,101 @@ class PlaceholderAuditTests(TempData):
         self.assertTrue(X.validate({**ok, "sources": []}))
         self.assertTrue(X.validate({**ok, "market": {"move_bp": 25, "probability_pct": 130, "source": "x"}}))
         self.assertIn("+25bp (93%", X.summary_line(ok))
+
+
+class TimelinessTests(TempData):
+    """P1: releases picked up hours late, consensus searched only on the day,
+    health blind to releases that never arrived."""
+
+    def _cal(self, events):
+        C.save_json(self.tmp / "calendar.json", {"events": events, "cb_meetings": {}})
+        return C.load_json(self.tmp / "calendar.json")
+
+    def _state(self, **reports):
+        return {"collectors": {"labor": {"last_run": "2026-12-04 08:22 ET"}},
+                "reports": {k: {"last_detected": v} for k, v in reports.items()}}
+
+    def test_gate_runs_while_release_due_until_seen(self):
+        from collectors import gate as G
+        cal = self._cal([{"date": "2026-12-04", "time_et": "08:30", "report": "nfp", "source": "official", "name": "NFP"}])
+        st = self._state(nfp="2026-11-06 08:37 ET")
+        self.assertFalse(G.decide(C.now_et("2026-12-04 08:22"), st, cal)["run"])          # before release
+        self.assertTrue(G.decide(C.now_et("2026-12-04 08:29"), st, cal)["run"])           # 2 min lead
+        self.assertIn("nfp", G.decide(C.now_et("2026-12-04 08:37"), st, cal)["reason"])
+        st["reports"]["nfp"]["last_detected"] = "2026-12-04 08:37 ET"
+        st["collectors"]["labor"]["last_run"] = "2026-12-04 08:37 ET"
+        self.assertFalse(G.decide(C.now_et("2026-12-04 08:52"), st, cal)["run"])          # seen: stop
+        self.assertTrue(G.decide(C.now_et("2026-12-04 13:00"), st, cal)["run"])           # 4h sweep
+        self.assertTrue(G.decide(C.now_et("2026-12-04 08:52"), st, cal, force=True)["run"])
+
+    def test_freshness_flags_missing_gdp_estimate(self):
+        from collectors import freshness as F
+        cal = self._cal([
+            {"date": "2026-11-25", "time_et": "08:30", "report": "gdp", "source": "official", "name": "GDP"},
+            {"date": "2026-12-04", "time_et": "08:30", "report": "nfp", "source": "official", "name": "NFP"},
+            {"date": "2026-12-11", "time_et": "10:00", "report": "umich", "source": "estimate", "name": "UMich (prelim)"},
+        ])
+        st = self._state(gdp="2026-10-29 14:49 ET", nfp="2026-12-04 08:37 ET", umich="2026-12-04 10:07 ET")
+        out = F.status(C.now_et("2026-12-04 17:45"), st, cal)
+        self.assertEqual([m["report"] for m in out["missing"]], ["gdp"])
+        self.assertEqual([a["report"] for a in out["arrived"]], ["nfp"])
+        # an estimated date that came early still counts once it is due
+        out = F.status(C.now_et("2026-12-11 12:00"), st, cal)
+        self.assertIn("umich", [a["report"] for a in out["arrived"]])
+
+    def test_health_reports_missing_release(self):
+        from tools import store
+        self._cal([{"date": "2026-11-25", "time_et": "08:30", "report": "gdp", "source": "official", "name": "GDP"}])
+        C.save_json(self.tmp / "state.json", {"collectors": {d["id"]: {"last_success": "2026-12-04 16:15 ET"}
+                                                             for d in C.domains_config()},
+                                              "reports": {"gdp": {"last_detected": "2026-10-29 14:49 ET"}}})
+        h = store.health(C.now_et("2026-12-04 17:45"))
+        self.assertFalse(h["all_ok"])
+        self.assertIn("GDP expected 2026-11-25", h["alert_text"])
+
+    def test_web_report_waits_for_release_time(self):
+        dom, rep = C.report_index()["ism_mfg"]
+        self.assertIsNone(E.collect_web(dom, rep, C.now_et("2026-12-01 00:09"), {"last_ref": "2026-10"}, False))
+        self.assertIsNone(E.collect_web(dom, rep, C.now_et("2026-12-01 09:59"), {"last_ref": "2026-10"}, False))
+        self.assertEqual(E.collect_web(dom, rep, C.now_et("2026-12-01 10:07"), {"last_ref": "2026-10"}, False)["ref"], "2026-11")
+
+    def test_calendar_gdp_match_excludes_lookalikes(self):
+        reps = {r: rep for r, (_, rep) in C.report_index().items()}
+        m = lambda s: CAL.match_report(s, reps)
+        self.assertEqual(m("GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026"), "gdp")
+        self.assertEqual(m("Gross Domestic Product"), "gdp")
+        for s in ("GDPNow", "GDP by County and Personal Income by County, 2025", "National Accounts - GDP (Eurostat)"):
+            self.assertIsNone(m(s))
+
+    def test_consensus_before_release_is_used_on_the_day(self):
+        import tools.consensus as K
+        import tools.pending as P
+        self._cal([{"date": "2026-12-10", "time_et": "08:30", "report": "cpi", "source": "official", "name": "CPI"}])
+        now = C.now_et("2026-12-08 11:07")
+        good = {"report": "cpi", "release_date": "2026-12-10", "ref": "2026-11",
+                "consensus": {"core.chg_pct": 0.3}, "consensus_source": "Reuters poll, 2026-12-07",
+                "sources": ["https://example.com/poll"]}
+        self.assertEqual(K.validate(good), [])
+        self.assertTrue(K.validate({**good, "consensus": {"core.yoy_pct": 3.0}}))      # no threshold key
+        self.assertTrue(K.validate({**good, "release_date": "2026-12-11"}))
+        orig_root = C.ROOT
+        C.ROOT = self.tmp.parent
+        try:
+            C.save_json(self.tmp / "inbox/c.json", good)
+            self.assertEqual(K.cmd_apply(self.tmp / "inbox/c.json", now), 0)
+            # release arrives; analyst finds no consensus; apply falls back to the stored one
+            rec = {"domain": "inflation", "report": "cpi", "name": "CPI", "ref": "2026-11", "tier": 1,
+                   "metrics": {"core.chg_pct": 0.4, "headline.chg_pct": 0.3}, "status": "pending_analysis",
+                   "detected_at": "2026-12-10 08:37 ET"}
+            path = self.tmp / "releases/inflation/cpi/2026-11.json"
+            C.save_json(path, rec)
+            C.save_json(P.PENDING, {"items": [{"domain": "inflation", "report": "cpi", "ref": "2026-11",
+                                               "path": str(path.relative_to(C.ROOT)), "needs_fetch": False, "tier": 1}]})
+            C.save_json(self.tmp / "inbox/a.json", {"report": "cpi", "ref": "2026-11", "consensus": None, "read": "Hot core."})
+            self.assertEqual(P.cmd_apply(self.tmp / "inbox/a.json"), 0)
+            out = C.load_json(path)
+            self.assertEqual(out["consensus"], {"core.chg_pct": 0.3})
+            self.assertIn("collected before release", out["consensus_source"])
+            self.assertAlmostEqual(out["surprise"]["core.chg_pct"], 0.1)
+        finally:
+            C.ROOT = orig_root

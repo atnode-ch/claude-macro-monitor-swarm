@@ -13,9 +13,11 @@ Read `config/deployment.json` first: `github.branch`, `slack.channel_id`.
 git fetch origin <branch> && git checkout <branch> && git pull --ff-only origin <branch>
 python -m tools.pending list
 python -m tools.expectations due
+python -m tools.consensus due
+python -m tools.pending health
 ```
 
-If both `count`s are 0: answer `Quiet: nothing pending.` and stop. No commit, no Slack. This is the common case and must stay cheap.
+If all four `count`s are 0: answer `Quiet: nothing pending.` and stop. No commit, no Slack. This is the common case and must stay cheap. If only `tools.pending health` has a count, skip to step 4 (alerts) and step 5 (commit the outbox).
 
 Items with `kind: revision` are periods the agency revised after we analysed them (GDP second estimate, UMich final). They go through the same steps; the brief tells the analyst what changed.
 
@@ -38,6 +40,16 @@ python -m tools.expectations brief <bank> <meeting>
 ```
 
 Spawn the `domain-analyst` subagent with that packet (prefix: "Context packet:"). It writes `data/inbox/expectations-<bank>-<meeting>.json`. Merge with `python -m tools.expectations apply <file>`; on `ok: false`, send the errors back once. No Slack for these.
+
+## 1c. Consensus before release day
+
+For each item from `python -m tools.consensus due` (calendar releases in the next 3 days with surprise thresholds and no consensus yet):
+
+```bash
+python -m tools.consensus brief <report> <release_date>
+```
+
+Spawn the `domain-analyst` with that packet. It writes `data/inbox/consensus-<report>-<release_date>.json`; merge with `python -m tools.consensus apply <file>` (send errors back once). A `not_found` result is saved and retried after 20 hours. No Slack. When the release arrives, its brief carries `preloaded_consensus`, so the release analyst doesn't have to search on the day.
 
 ## 2. Merge
 
@@ -63,7 +75,7 @@ python -m tools.render_blackboard
 python -m tools.pending alerts
 ```
 
-Post each entry of `messages` as its own message to `channel_id` with the Slack connector's send-message tool. Text verbatim. If the Slack connector isn't attached or the post fails, don't retry in a loop: keep the outbox (skip step 5's `--clear`) and report `WRITE BLOCKED` with the exact texts.
+`messages` also carries a one-off "Missing release" line for any calendar release that is overdue and not ingested (the freshness check), even when nothing else is pending. Post each entry of `messages` as its own message to `channel_id` with the Slack connector's send-message tool. Text verbatim. If the Slack connector isn't attached or the post fails, don't retry in a loop: keep the outbox (skip step 5's `--clear`) and report `WRITE BLOCKED` with the exact texts.
 
 When all posts succeeded:
 
@@ -75,7 +87,7 @@ python -m tools.pending alerts --clear
 
 ```bash
 git add data blackboard
-git commit -m "release: <report ref, ...>"   # add "expectations: <bank meeting>" when you logged pricing
+git commit -m "release: <report ref, ...>"   # add "expectations: ..." / "consensus: ..." for those records
 git push origin <branch>
 ```
 
