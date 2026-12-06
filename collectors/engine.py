@@ -376,7 +376,8 @@ def scan_revisions(domain, rep, smap, now, skip_ref=None, rstate=None):
                   if v is not None and (rec.get("metrics") or {}).get(k) is None}
         vin = vintage_label(rep, smap, ref_d)
         went_final = vin == "final" and rec.get("vintage") == "preliminary"
-        if not (moved or filled or went_final):
+        dates_changed = (rec.get("part_dates") or {}) != (part_dates or {})
+        if not (moved or filled or went_final or dates_changed):
             continue
         if (moved or went_final) and rstate is not None:
             rstate["last_detected"] = C.fmt_et(now)   # a new vintage arrived (freshness check)
@@ -390,6 +391,12 @@ def scan_revisions(domain, rep, smap, now, skip_ref=None, rstate=None):
             for k, (o, n) in moved.items():
                 out.append({"ref": ref, "key": k, "old": o, "new": n, "latest": ref == newest})
         rec["metrics"] = {**(rec.get("metrics") or {}), **moved_new(moved), **filled}
+        # which parts sit on an older date than the ref: recomputed with the figures,
+        # so a part that caught up (UMich 5y on the front page) loses its stale date
+        if part_dates:
+            rec["part_dates"] = part_dates
+        else:
+            rec.pop("part_dates", None)
         if vin:
             rec["vintage"] = vin
         C.save_json(path, rec)
