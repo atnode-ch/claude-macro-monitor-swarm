@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 03:04 ET",
+  "generated_at": "2026-12-06 05:13 ET",
   "cb_meetings": {
     "fed": [
       "2021-01-27",
@@ -168,6 +168,16 @@
       "weekday": "Fri"
     },
     {
+      "date": "2026-12-04",
+      "time_et": "10:00",
+      "report": "umich",
+      "name": "UMich Consumer Sentiment (possible preliminary date)",
+      "source": "estimate",
+      "poll_only": true,
+      "vintage": "preliminary",
+      "weekday": "Fri"
+    },
+    {
       "date": "2026-12-07",
       "time_et": null,
       "report": "carts",
@@ -213,7 +223,7 @@
       "date": "2026-12-11",
       "time_et": "10:00",
       "report": "umich",
-      "name": "UMich Consumer Sentiment (final) (preliminary)",
+      "name": "UMich Consumer Sentiment (preliminary)",
       "source": "estimate",
       "vintage": "preliminary",
       "weekday": "Fri"
@@ -339,6 +349,7 @@
       "report": "umich",
       "name": "UMich Consumer Sentiment (final)",
       "source": "estimate",
+      "vintage": "final",
       "weekday": "Fri"
     },
     {
@@ -379,6 +390,16 @@
       "report": "ism_mfg",
       "name": "ISM Manufacturing PMI",
       "source": "estimate",
+      "weekday": "Fri"
+    },
+    {
+      "date": "2027-01-01",
+      "time_et": "10:00",
+      "report": "umich",
+      "name": "UMich Consumer Sentiment (possible preliminary date)",
+      "source": "estimate",
+      "poll_only": true,
+      "vintage": "preliminary",
       "weekday": "Fri"
     },
     {
@@ -426,7 +447,7 @@
       "date": "2027-01-08",
       "time_et": "10:00",
       "report": "umich",
-      "name": "UMich Consumer Sentiment (final) (preliminary)",
+      "name": "UMich Consumer Sentiment (preliminary)",
       "source": "estimate",
       "vintage": "preliminary",
       "weekday": "Fri"

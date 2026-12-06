@@ -1,0 +1,90 @@
+{
+  "domain": "sentiment",
+  "report": "umich",
+  "name": "UMich Consumer Sentiment",
+  "ref": "2026-12",
+  "tier": 3,
+  "detected_at": "2026-12-06 05:13 ET",
+  "source": "umich",
+  "source_url": "https://www.sca.isr.umich.edu/",
+  "metrics": {
+    "sentiment.level": 55.7,
+    "sentiment.diff": 4.2,
+    "infl_exp_1y.level": 3.5,
+    "infl_exp_1y.diff": -0.2,
+    "infl_exp_5y.level": 3.3,
+    "infl_exp_5y.diff": -0.2
+  },
+  "prior": {
+    "sentiment.level": 51.5,
+    "sentiment.diff": 3.5,
+    "infl_exp_1y.level": 3.7,
+    "infl_exp_1y.diff": -1.0,
+    "infl_exp_5y.level": 3.5,
+    "infl_exp_5y.diff": 0.1
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2023-12-01",
+    "periods": 36,
+    "metrics": {
+      "sentiment.level": {
+        "avg_3": 51.733,
+        "pct_rank": 42,
+        "min": 44.8,
+        "max": 79.4,
+        "last_as_low": "2026-11-01",
+        "last_as_high": "2026-02-01"
+      },
+      "sentiment.diff": {
+        "avg_3": 2.533,
+        "pct_rank": 86,
+        "min": -8.1,
+        "max": 9.3,
+        "last_as_low": "2026-11-01",
+        "last_as_high": "2026-07-01"
+      },
+      "infl_exp_1y.level": {
+        "avg_3": 3.967,
+        "pct_rank": 42,
+        "min": 2.6,
+        "max": 6.6,
+        "last_as_low": "2026-02-01",
+        "last_as_high": "2026-11-01"
+      },
+      "infl_exp_1y.diff": {
+        "avg_3": -0.367,
+        "pct_rank": 22,
+        "min": -1.6,
+        "max": 1.5,
+        "last_as_low": "2026-11-01",
+        "last_as_high": "2026-10-01"
+      },
+      "infl_exp_5y.level": {
+        "avg_3": 3.367,
+        "pct_rank": 44,
+        "min": 2.8,
+        "max": 4.4,
+        "last_as_low": "2026-11-01",
+        "last_as_high": "2026-11-01"
+      },
+      "infl_exp_5y.diff": {
+        "avg_3": -0.1,
+        "pct_rank": 11,
+        "min": -0.6,
+        "max": 0.6,
+        "last_as_low": "2026-11-01",
+        "last_as_high": "2026-11-01"
+      }
+    }
+  },
+  "part_dates": {
+    "infl_exp_5y": "2026-11-01"
+  },
+  "vintage": "preliminary"
+}
