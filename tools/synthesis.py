@@ -414,6 +414,14 @@ def finalize(draft, now=None):
                    if h["all_ok"] else h["alert_text"])
     out = dict(draft)
     _, fri = _week_bounds(now)
+    prev = C.load_json(SYN_DIR / f"{C.iso_week(now.date())}.json")
+    if prev and prev.get("corrections"):
+        # a re-issue keeps the edition's correction history visible
+        out["corrections"] = prev["corrections"] + [{
+            "date": now.date().isoformat(), "corrected_at": C.fmt_et(now),
+            "summary": "Edition re-issued from the updated pipeline (revisions, freshness check, market pricing, "
+                       "figure placeholders). The text above replaces the corrected edition.",
+            "items": [], "sources": [], "replaced": {"regime": prev.get("regime")}}]
     out.update({"week": C.iso_week(now.date()), "week_ending": fri.isoformat(), "week_ahead": wa, "kpis": kpis,
                 "swarm_health": health_line, "health": h, "audit": rep, "finalized_at": C.fmt_et(now),
                 "policy_pricing": _policy_rows(draft, now), "data_cutoff": data_cutoff(now)})

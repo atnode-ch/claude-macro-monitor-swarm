@@ -91,7 +91,8 @@ jobs:
 
       # Optional: wake the macro-release routine right away instead of waiting
       # for its next scheduled run. Set ROUTINE_FIRE_URL (+ ROUTINE_FIRE_TOKEN)
-      # as repository secrets if your account offers an HTTP trigger for routines.
+      # as repository secrets (API trigger of the macro-release scheduled task).
+      # The /fire endpoint needs the anthropic-beta and anthropic-version headers.
       - name: Fire release routine
         if: steps.gate.outputs.run == 'true' && steps.collect.outputs.new_count != '0' && env.ROUTINE_FIRE_URL != ''
         env:
@@ -99,8 +100,10 @@ jobs:
         run: |
           curl -fsS -X POST "$ROUTINE_FIRE_URL" \
             -H "Authorization: Bearer $ROUTINE_FIRE_TOKEN" \
+            -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
+            -H "anthropic-version: 2023-06-01" \
             -H "Content-Type: application/json" \
-            -d "{\"text\": \"${{ steps.collect.outputs.new_count }} new release(s) queued\"}" || echo "fire failed; scheduled run will pick it up"
+            -d "{\"text\": \"${{ steps.collect.outputs.new_count }} new release(s) queued\"}" || echo "::warning::fire failed; the scheduled run will pick the releases up"
 
       - name: Fail on collector errors
         if: steps.gate.outputs.run == 'true' && steps.collect.outputs.error_count != '0'
