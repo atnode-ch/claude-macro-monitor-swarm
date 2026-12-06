@@ -4,6 +4,7 @@ import csv
 import io
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.request
@@ -148,6 +149,42 @@ def umich_csv(table, col=1, text=None):
         except ValueError:
             continue
     return sorted(rows)
+
+
+def _infl_from_sentence(text, keyword):
+    """Expectation figure from the survey's prose, without guessing: 'fell from
+    3.7% last month to 3.5% this month' -> 3.5; 'unchanged at 3.2%' -> 3.2; a
+    sentence with one percentage -> that; anything else -> None."""
+    m = re.search(keyword + r"(?:[^.]|\.(?=\d))*(?:\.|$)", text, re.I)   # a decimal point doesn't end it
+    if not m:
+        return None
+    sent = m.group(0)
+    for pat in (r"\bto (\d+(?:\.\d+)?)%", r"\bat (\d+(?:\.\d+)?)%", r"(\d+(?:\.\d+)?)% this month"):
+        hit = re.search(pat, sent)
+        if hit:
+            return float(hit.group(1))
+    nums = re.findall(r"(\d+(?:\.\d+)?)%", sent)
+    return float(nums[0]) if len(nums) == 1 else None
+
+
+def umich_front(text=None):
+    """Latest reading from the Surveys of Consumers front page, which carries
+    the preliminary month that the data files (finals only) don't have.
+    -> {month, vintage, sentiment, infl_exp_1y, infl_exp_5y} or None."""
+    if text is None:
+        text = http_get("https://www.sca.isr.umich.edu/", timeout=30)
+    t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text))
+    head = re.search(r"(Preliminary|Final) Results for ([A-Za-z]+) (\d{4})", t)
+    if not head or head.group(2).lower() not in MONTH_NAMES:
+        return None
+    sent = re.search(r"Index of Consumer Sentiment\s+(\d+(?:\.\d+)?)", t)
+    if not sent:
+        return None
+    return {"month": date(int(head.group(3)), MONTH_NAMES.index(head.group(2).lower()) + 1, 1),
+            "vintage": "preliminary" if head.group(1) == "Preliminary" else "final",
+            "sentiment": float(sent.group(1)),
+            "infl_exp_1y": _infl_from_sentence(t, r"(?:year-ahead|one-year|short-run) inflation expectations"),
+            "infl_exp_5y": _infl_from_sentence(t, r"(?:long-run|long-term|five-year) inflation expectations")}
 
 
 def fred_csv(series_id, text=None, years=4):

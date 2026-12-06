@@ -479,7 +479,7 @@
       "reports": [
         {
           "id": "umich",
-          "name": "UMich Consumer Sentiment (final)",
+          "name": "UMich Consumer Sentiment",
           "type": "series",
           "freq": "monthly",
           "tier": 3,
@@ -507,12 +507,7 @@
               ]
             }
           },
-          "release_url": "https://www.sca.isr.umich.edu/",
-          "final_rule": {
-            "rule": "nth_weekday",
-            "weekday": 4,
-            "n": 4
-          }
+          "release_url": "https://www.sca.isr.umich.edu/"
         },
         {
           "id": "conf_board",

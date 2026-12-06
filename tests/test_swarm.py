@@ -245,13 +245,41 @@ class CountercheckFixTests(unittest.TestCase):
         txt = "Month,YYYY,PX_MD,PX5_MD\nSeptember,2026,4.6,3.4\nOctober,2026,4.7,3.5\n"
         self.assertEqual(C.umich_csv("t", 2, text=txt), [(date(2026, 9, 1), 3.4), (date(2026, 10, 1), 3.5)])
 
-    def test_umich_preliminary_then_final(self):
+    def test_umich_front_page_parse(self):
+        html = ("<h2>Preliminary Results for December 2026</h2><table><tr><td>Index of Consumer Sentiment</td>"
+                "<td>55.7</td><td>51.5</td><td>52.9</td></tr></table><p>Year-ahead inflation expectations fell from "
+                "3.7% last month to 3.5% this month. Long-run inflation expectations slipped to 3.2% from 3.3%.</p>")
+        f = C.umich_front(html)
+        self.assertEqual((f["month"], f["vintage"], f["sentiment"], f["infl_exp_1y"], f["infl_exp_5y"]),
+                         (date(2026, 12, 1), "preliminary", 55.7, 3.5, 3.2))
+        vague = html.replace("fell from 3.7% last month to 3.5% this month", "were 3.7% and 3.5% in two readings")
+        self.assertIsNone(C.umich_front(vague)["infl_exp_1y"])          # two figures, no anchor: not guessed
+        self.assertIsNone(C.umich_front("<h2>Surveys of Consumers</h2>"))
+
+    def test_umich_preliminary_appended_and_labelled(self):
         _, rep = C.report_index()["umich"]
-        oct1 = date(2026, 10, 1)
-        self.assertEqual(E.vintage_label(rep, oct1, C.now_et("2026-10-16 12:00")), "preliminary")
-        self.assertEqual(E.vintage_label(rep, oct1, C.now_et("2026-10-23 10:30")), "final")  # 4th Friday
-        self.assertEqual(E.vintage_label(rep, date(2026, 9, 1), C.now_et("2026-10-16 12:00")), "final")
-        self.assertIsNone(E.vintage_label(C.report_index()["cpi"][1], oct1, C.now_et("2026-10-16 12:00")))
+        csv = {"tbmics:1": [(date(2026, 10, 1), 48.0), (date(2026, 11, 1), 51.5)],
+               "tbmpx1px5:1": [(date(2026, 10, 1), 4.7), (date(2026, 11, 1), 3.7)],
+               "tbmpx1px5:2": [(date(2026, 10, 1), 3.5), (date(2026, 11, 1), 3.3)]}
+        orig = E.umich_series
+        E.umich_series = lambda sid: list(csv[sid])
+        try:
+            front = {"month": date(2026, 12, 1), "vintage": "preliminary", "sentiment": 55.7,
+                     "infl_exp_1y": 3.5, "infl_exp_5y": None}
+            smap = E.umich_map(rep, front=front)
+            ref, m, prior, part_dates = E.compute_series_report(rep, smap)
+            self.assertEqual(ref, date(2026, 12, 1))
+            self.assertEqual((m["sentiment.level"], m["sentiment.diff"], m["infl_exp_1y.level"]), (55.7, 4.2, 3.5))
+            self.assertEqual(part_dates, {"infl_exp_5y": "2026-11-01"})   # unreadable: shows its own month
+            self.assertEqual(E.vintage_label(rep, smap, ref), "preliminary")
+            self.assertEqual(E.vintage_label(rep, smap, date(2026, 11, 1)), "final")
+            # once the data file has December, the front page adds nothing and December is final
+            csv["tbmics:1"].append((date(2026, 12, 1), 55.1))
+            smap = E.umich_map(rep, front={**front, "vintage": "final"})
+            self.assertEqual(smap["tbmics:1"][-1], (date(2026, 12, 1), 55.1))
+            self.assertEqual(E.vintage_label(rep, smap, date(2026, 12, 1)), "final")
+        finally:
+            E.umich_series = orig
 
     def test_snapshot_uses_one_as_of_date(self):
         d = lambda day: date(2026, 10, day)
@@ -613,3 +641,33 @@ class ReissueTests(TempData):
         out = S.finalize({"regime": "new", "executive_summary": "", "narrative": [], "domain_scorecard": [],
                           "regime_watch": "", "week_ahead": [], "kpis": [], "slack_summary": ""}, now)
         self.assertEqual([c["summary"][:9] for c in out["corrections"]], ["fixed", "Edition r"])
+
+
+class PollOnlyTests(TempData):
+    def test_poll_only_date_is_polled_but_never_missing(self):
+        from collectors import freshness as F, gate as G
+        cal = {"events": [{"date": "2026-12-04", "time_et": "10:00", "report": "umich", "source": "estimate",
+                           "name": "UMich (possible preliminary date)", "poll_only": True, "vintage": "preliminary"}], "cb_meetings": {}}
+        st = {"collectors": {"sentiment": {"last_run": "2026-12-04 09:52 ET"}},
+              "reports": {"umich": {"last_detected": "2026-11-27 10:07 ET", "last_detected_final": "2026-11-27 10:07 ET",
+                                    "last_detected_preliminary": "2026-11-13 10:07 ET"}}}
+        self.assertTrue(G.decide(C.now_et("2026-12-04 10:07"), st, cal)["run"])    # Nov final doesn't count
+        st["reports"]["umich"]["last_detected_preliminary"] = "2026-12-04 10:07 ET"
+        st["collectors"]["sentiment"]["last_run"] = "2026-12-04 10:07 ET"
+        self.assertFalse(G.decide(C.now_et("2026-12-04 10:22"), st, cal)["run"])   # seen: stop
+        self.assertEqual(F.status(C.now_et("2026-12-07 12:00"), st, cal)["missing"], [])
+
+
+    def test_prelim_and_final_tracked_separately(self):
+        from collectors import freshness as F
+        cal = {"events": [
+            {"date": "2026-12-11", "time_et": "10:00", "report": "umich", "source": "estimate", "vintage": "preliminary", "name": "UMich (preliminary)"},
+            {"date": "2026-12-25", "time_et": "10:00", "report": "umich", "source": "estimate", "vintage": "final", "name": "UMich (final)"}],
+            "cb_meetings": {}}
+        st = {"reports": {"umich": {"last_detected_final": "2026-11-27 10:07 ET", "last_detected_preliminary": "2026-12-04 10:07 ET"}}}
+        out = F.status(C.now_et("2026-12-12 12:00"), st, cal)
+        self.assertEqual([a["report"] for a in out["arrived"]], ["umich"])        # prelim came a week early: fine
+        out = F.status(C.now_et("2026-12-27 12:00"), st, cal)
+        self.assertEqual([m["date"] for m in out["missing"]], ["2026-12-25"])     # Dec final never seen
+        st["reports"]["umich"]["last_detected_final"] = "2026-12-18 10:07 ET"
+        self.assertEqual(F.status(C.now_et("2026-12-27 12:00"), st, cal)["missing"], [])
