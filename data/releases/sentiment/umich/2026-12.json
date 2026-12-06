@@ -24,11 +24,15 @@
     "infl_exp_5y.diff": 0.1
   },
   "verified": true,
-  "consensus": null,
-  "consensus_source": null,
-  "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "consensus": {
+    "sentiment.level": 53.0
+  },
+  "consensus_source": "investinglive poll expectation 53.0 (Bloomberg median 53.2 per newsquawk/search summary), 2026-12-04",
+  "surprise": {
+    "sentiment.level": 2.7
+  },
+  "read": "Preliminary Dec sentiment 55.7 vs 53.0 consensus, up 4.2 from 51.5, second straight rise. 1y inflation expectations 3.5% from 3.7%. 5y 3.3% is dated Nov, not a new Dec reading. Mildly soft-inflation, supportive for retail sales; single survey.",
+  "status": "analysed",
   "context": {
     "window_from": "2023-12-01",
     "periods": 36,
@@ -86,5 +90,16 @@
   "part_dates": {
     "infl_exp_5y": "2026-11-01"
   },
-  "vintage": "preliminary"
+  "vintage": "preliminary",
+  "fields": null,
+  "sources": [
+    "https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/",
+    "https://www.newsquawk.com/headlines/us-michigan-consumer-sentiment-prel-dec-557-vs-exp-53-prev-515"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": []
+  },
+  "analysed_at": "2026-12-06 05:14 ET"
 }
