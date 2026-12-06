@@ -1,22 +1,22 @@
 {
   "regime": "Hot economy, softer jobs: payrolls -6k after downward revisions, against ISM above 55, Q3 GDP at 4.3% and core PCE at 3.3% y/y",
-  "executive_summary": "This is a re-issue of the W49 edition, rebuilt on data that now log revisions. November payrolls fell 6k, and BLS revised September to +3k and October to +144k, both lower than first reported, so the 3-month average is 47k. ISM Services employment slipped to 48.9. Other labour data were firmer: unemployment fell to 4.0%, initial claims fell to 181,000 in Thanksgiving week and October openings rose to 7,739k, while continuing claims rose to 1.73M. Demand is strong: ISM Manufacturing 55.4, ISM Services 55.8, and BEA revised Q3 GDP up to 4.3% SAAR. Core PCE is 3.3% y/y. Market figures run to 3 December and do not include the reaction to the payroll report. For next week's FOMC, the Reuters poll and older FedWatch pricing both point to a hike. Our call matches: the payroll data weaken the case for further hikes in 2027 more than the case for this one.",
+  "executive_summary": "This re-issue of the W49 edition adds the December UMich preliminary. November payrolls fell 6k, and BLS revised September to +3k and October to +144k, so the 3-month average is 47k. ISM Services employment slipped to 48.9. Other labour data were firmer: unemployment fell to 4.0%, initial claims fell to 181,000 and October openings rose to 7,739k. Demand is strong: ISM Manufacturing 55.4, ISM Services 55.8 and Q3 GDP revised up to 4.3% SAAR. Consumer sentiment rose to 55.7 in the December preliminary, with 1y inflation expectations down to 3.5%. Core PCE is 3.3% y/y. Market figures run to 3 December and do not include the reaction to the payroll report or the UMich release. For next week's FOMC, the Reuters poll and older FedWatch pricing both point to a hike. Our call matches.",
   "narrative": [
     {
       "title": "Inflation and policy",
-      "body": "No new US inflation prints this week, so the October set stands: core CPI +0.3% m/m, core PPI +0.3% m/m and core PCE +0.3% m/m. Core PCE is 3.3% y/y and still rising; headline PCE is 3.8% y/y against the 2% target. The monthly pace sits above the 0.2% that a softer view needs. ISM prices paid eased in both surveys, to 70.2 in manufacturing and 68.5 in services, which points to slower increases, not falling prices. The Fed held its upper bound at 4.0% in October with 2 dissents for a hike. For next week's meeting, all 93 economists in the Reuters poll taken before the payroll report expect a 25bp hike. The latest logged market reading is CME FedWatch from early November, about three in four odds of a hike; it predates the payroll report, so current pricing is unconfirmed. Our call is the same 25bp hike: core inflation is still firm and Q3 demand was revised up, while the payroll data mainly weaken the case for hikes after this one. November CPI comes out the day after the decision, so it informs the next meeting. Abroad, the BoE hiked 25bp to 4.0% in November and the ECB held at 2.5% with euro-area HICP at 4.0%. Pricing for both mid-December meetings is unconfirmed."
+      "body": "No new US inflation prints this week, so the October set stands: core CPI +0.3% m/m, core PPI +0.3% m/m and core PCE +0.3% m/m. Core PCE is 3.3% y/y and still rising; headline PCE is 3.8% y/y against the 2% target. The monthly pace sits above the 0.2% that a softer view needs. ISM prices paid eased in both surveys, to 70.2 in manufacturing and 68.5 in services, which points to slower increases, not falling prices. Consumers expect less inflation a year out: UMich 1y expectations fell to 3.5%. The Fed held its upper bound at 4.0% in October with 2 dissents for a hike. For next week's meeting, all 93 economists in the Reuters poll taken before the payroll report expect a 25bp hike. The latest logged market reading is CME FedWatch from early November, about three in four odds of a hike; it predates the payroll report, so current pricing is unconfirmed. Our call is the same 25bp hike: core inflation is firm and Q3 demand was revised up, while the payroll data mainly weaken the case for hikes after this one. November CPI comes out the day after the decision, so it informs the next meeting. Abroad, the BoE hiked +25bp to 4.0% in November and the ECB held at 2.5% with euro-area HICP at 4.0%. Pricing for both mid-December meetings is unconfirmed."
     },
     {
       "title": "Labour",
-      "body": "Payrolls fell 6k in November. Revisions now in the data put September at +3k and October at +144k, both below first reports, which leaves the 3-month average at 47k. Unemployment fell 0.1pp to 4.0%, average hourly earnings rose +0.2% m/m and wage growth cooled to 3.0% y/y, and ADP showed +76k private jobs. Initial claims fell 10,000 to 181,000 in Thanksgiving week, when seasonal adjustment is less reliable; the 4-week average is 194,000. Continuing claims rose 44,000 to 1.73M, still below the 1.8M we watch. October openings rose 214k to 7,739k while the quits rate was 2.1%. The soft signals are payrolls, their revisions, ISM Services employment at 48.9 and rising continuing claims. Payrolls carry the most weight, so hiring momentum is weaker, but unemployment, initial claims and openings do not show a labour turn. A second negative payroll print or a 4-week claims average toward 215,000 would make a turn more likely."
+      "body": "Payrolls fell 6k in November. Revisions put September at +3k and October at +144k, both below first reports, which leaves the 3-month average at 47k. Unemployment fell 0.1pp to 4.0%, average hourly earnings rose +0.2% m/m and wage growth cooled to 3.0% y/y, and ADP showed +76k private jobs. Initial claims fell 10,000 to 181,000 in Thanksgiving week, when seasonal adjustment is less reliable; the 4-week average is 194,000. Continuing claims are 1.73M, still below the 1.8M we watch. October openings rose 214k to 7,739k while the quits rate was 2.1%. The soft signals are payrolls, their revisions and ISM Services employment at 48.9. Payrolls carry the most weight, so hiring momentum is weaker, but unemployment, initial claims and openings do not show a labour turn. A second negative payroll print or a 4-week claims average toward 215,000 would make a turn more likely."
     },
     {
       "title": "Growth, housing and sentiment",
-      "body": "Survey demand is strong. ISM Manufacturing was 55.4 with new orders at 56.9. ISM Services rose to 55.8, and its new orders reached 61.9. BEA's second estimate revised Q3 GDP up to 4.3% SAAR from the advance estimate, above consensus, so Q4 starts from a strong base. Hard data for October are softer: industrial production fell 0.4% m/m and retail sales rose +0.2% m/m after a stronger September. The CARTS nowcast excludes autos, so it is not directly comparable with headline retail. Core capex orders rose +1.2%. Housing is weak at a low level: permits fell 7.2% to 1,297k, below the 1,350,000 warning level, so the starts rebound to 1,309k is likely to fade. UMich sentiment rose to 51.5 in the November final, with 1y inflation expectations down to 3.7% and 5y at 3.3%. The December UMich preliminary is not in the logged data, so it is not used here. The Conference Board index of 103.3 rests on one source and is unconfirmed."
+      "body": "Survey demand is strong. ISM Manufacturing was 55.4 with new orders at 56.9. ISM Services rose to 55.8, and its new orders reached 61.9. BEA's second estimate revised Q3 GDP up to 4.3% SAAR, above consensus, so Q4 starts from a strong base. Hard data for October are softer: industrial production fell 0.4% m/m and retail sales rose +0.2% m/m after a stronger September. Core capex orders rose +1.2%. Housing is weak at a low level: permits fell 7.2% to 1,297k, below the 1,350,000 warning level, so the starts rebound to 1,309k is likely to fade. The December UMich preliminary, now logged, rose 4.2 to 55.7 from 51.5, above consensus. That is the second straight rise, but the level is still below the middle of its logged range. The preliminary carries no new 5y expectations figure, so 5y stays at the November reading of 3.3% and anchoring is unchanged. Single-survey rebounds often fail to carry into spending. The Conference Board index of 103.3 rests on one source and is unconfirmed."
     },
     {
       "title": "Financial conditions",
-      "body": "Figures cover the week to 3 December and predate the payroll report. The 2y rose +25bp to 4.86% and the 10y +23bp to 5.08%. The 10y real yield rose +22bp to 2.95%, nearly all of the nominal move, while the 10y breakeven rose only +1bp to 2.13%: the rise was in real rates, not inflation compensation. The longer-horizon 5y5y breakeven was unchanged at 2.11%. HY OAS fell 29bp to 3.48%, IG OAS fell 6bp to 0.93% and the VIX fell 8.3 points to 18.5. The credit widening of the prior two weeks has reversed, which weakens the credit signal behind last week's regime test. NFCI for the week of 27 November was -0.41, still loose. Q4 SLOOS showed a net 1.7% of banks tightening C&I standards, roughly neutral. The broad dollar series lags, with its last value from 27 November, so no current dollar move is quoted."
+      "body": "Figures cover the week to 3 December and predate the payroll and UMich reports. The 2y rose +25bp to 4.86% and the 10y +23bp to 5.08%. The 10y real yield rose +22bp to 2.95%, nearly all of the nominal move, while the 10y breakeven rose only +1bp to 2.13%: the rise was in real rates, not inflation compensation. The longer-horizon 5y5y breakeven was unchanged at 2.11%. HY OAS fell 29bp to 3.48%, IG OAS fell 6bp to 0.93% and the VIX fell 8.3 points to 18.5. The credit widening of the prior two weeks has reversed, which weakens the credit signal behind last week's regime test. NFCI for the week of 27 November was -0.41, still loose. Q4 SLOOS showed a net 1.7% of banks tightening C&I standards, roughly neutral. The broad dollar series lags, with its last value from 27 November, so no current dollar move is quoted."
     }
   ],
   "domain_scorecard": [
@@ -43,7 +43,7 @@
     {
       "domain": "Sentiment & Surveys",
       "signal": "steady",
-      "note": "UMich November final 51.5; December preliminary not logged"
+      "note": "UMich Dec prelim 55.7, 1y expectations 3.5%; 5y unchanged"
     },
     {
       "domain": "Central Banks & Policy",
@@ -56,7 +56,7 @@
       "note": "2y +25bp, HY OAS -29bp; NFCI loose"
     }
   ],
-  "regime_watch": "The hot-economy regime still has more support than not, but its labour leg is now the weak point, and credit no longer supports a slowdown call. A labour turn becomes more likely if the 4-week claims average moves toward 215,000, continuing claims pass 1.8M or December payrolls are negative again. With core inflation still at +0.3% m/m on CPI, that would be the dual-mandate dilemma. The turn becomes less likely if December payrolls are positive and claims stay near current levels. November core CPI at the October pace or higher keeps further hikes in play after next week; core CPI at 0.2% with a dovish FOMC statement would point toward a pause in 2027. The house calls are not yet scored, so there is no track record to weigh.",
+  "regime_watch": "The hot-economy regime still has more support than not, but its labour leg is now the weak point, and credit no longer supports a slowdown call. A labour turn becomes more likely if the 4-week claims average moves toward 215,000, continuing claims pass 1.8M or December payrolls are negative again. With core inflation still at +0.3% m/m on CPI, that would be the dual-mandate dilemma. The turn becomes less likely if December payrolls are positive and claims stay near current levels. The UMich rebound and lower 1y expectations lean slightly toward the soft-landing side but are one survey. November core CPI at the October pace or higher keeps further hikes in play after next week; core CPI at 0.2% with a dovish FOMC statement would point toward a pause in 2027. The house calls are not yet scored, so there is no track record to weigh.",
   "week_ahead": [
     {
       "report": "carts",
@@ -105,12 +105,12 @@
     },
     {
       "report": "umich",
-      "name": "UMich Consumer Sentiment (final)",
+      "name": "UMich Consumer Sentiment",
       "date": "2026-12-11",
       "weekday": "Fri",
       "time_et": "10:00",
       "date_source": "estimate",
-      "why": "Inflation expectations; 5y back toward the prior high would revive anchoring risk"
+      "why": "Estimated date; the December preliminary is logged, so watch for a new 5y expectations reading"
     }
   ],
   "kpis": [
@@ -145,13 +145,13 @@
       "unit": ""
     },
     {
-      "label": "UST 2y",
-      "ref": "markets:ust_2y",
-      "value": 4.86,
-      "unit": "%"
+      "label": "UMich sentiment (Dec prelim)",
+      "ref": "sentiment/umich/2026-12:sentiment.level",
+      "value": 55.7,
+      "unit": ""
     }
   ],
-  "slack_summary": "Re-issued W49. Hot economy, softer jobs: November payrolls -6k with September and October revised lower, against ISM Mfg 55.4, Services 55.8 and Q3 GDP revised to 4.3%.\nWeek to 3 Dec (before payrolls): 2y +25bp to 4.86%, HY OAS -29bp; core PCE 3.3% y/y.\nNext week: FOMC (every polled economist expects a hike; our call agrees), November CPI the day after, claims.",
+  "slack_summary": "Re-issued W49, adding the December UMich preliminary (55.7 from 51.5, 1y expectations 3.5%). Hot economy, softer jobs: November payrolls -6k with September and October revised lower, against ISM Mfg 55.4, Services 55.8 and Q3 GDP at 4.3%.\nWeek to 3 Dec (before payrolls): 2y +25bp to 4.86%, HY OAS -29bp; core PCE 3.3% y/y.\nNext week: FOMC (every polled economist expects a hike; our call agrees), November CPI the day after, claims.",
   "policy_view": [
     {
       "bank": "fed",
@@ -272,6 +272,16 @@
       "replaced": {
         "regime": "Hot economy, softer jobs: payrolls -6k with 78k of downward revisions, against ISM above 55, Q3 GDP revised to 4.3% and core PCE at 3.3% y/y"
       }
+    },
+    {
+      "date": "2026-12-06",
+      "corrected_at": "2026-12-06 05:16 ET",
+      "summary": "Edition re-issued from the updated pipeline (revisions, freshness check, market pricing, figure placeholders). The text above replaces the corrected edition.",
+      "items": [],
+      "sources": [],
+      "replaced": {
+        "regime": "Hot economy, softer jobs: payrolls -6k after downward revisions, against ISM above 55, Q3 GDP at 4.3% and core PCE at 3.3% y/y"
+      }
     }
   ],
   "week": "2026-W49",
@@ -283,56 +293,56 @@
       {
         "domain": "inflation",
         "name": "Inflation",
-        "last_success": "2026-12-06 03:04 ET",
-        "age_hours": 0.2,
+        "last_success": "2026-12-06 05:13 ET",
+        "age_hours": 0.1,
         "stale": false,
         "errors": []
       },
       {
         "domain": "labor",
         "name": "Labor",
-        "last_success": "2026-12-06 03:04 ET",
-        "age_hours": 0.2,
+        "last_success": "2026-12-06 05:13 ET",
+        "age_hours": 0.1,
         "stale": false,
         "errors": []
       },
       {
         "domain": "growth",
         "name": "Growth & Activity",
-        "last_success": "2026-12-06 03:04 ET",
-        "age_hours": 0.2,
+        "last_success": "2026-12-06 05:13 ET",
+        "age_hours": 0.1,
         "stale": false,
         "errors": []
       },
       {
         "domain": "housing",
         "name": "Housing",
-        "last_success": "2026-12-06 03:04 ET",
-        "age_hours": 0.2,
+        "last_success": "2026-12-06 05:13 ET",
+        "age_hours": 0.1,
         "stale": false,
         "errors": []
       },
       {
         "domain": "sentiment",
         "name": "Sentiment & Surveys",
-        "last_success": "2026-12-06 03:04 ET",
-        "age_hours": 0.2,
+        "last_success": "2026-12-06 05:13 ET",
+        "age_hours": 0.1,
         "stale": false,
         "errors": []
       },
       {
         "domain": "policy",
         "name": "Central Banks & Policy",
-        "last_success": "2026-12-06 03:04 ET",
-        "age_hours": 0.2,
+        "last_success": "2026-12-06 05:13 ET",
+        "age_hours": 0.1,
         "stale": false,
         "errors": []
       },
       {
         "domain": "markets",
         "name": "Financial Conditions & Markets",
-        "last_success": "2026-12-06 03:04 ET",
-        "age_hours": 0.2,
+        "last_success": "2026-12-06 05:13 ET",
+        "age_hours": 0.1,
         "stale": false,
         "errors": []
       }
@@ -408,15 +418,15 @@
       "awaiting": [],
       "missing": [],
       "since": "2026-11-22",
-      "checked_at": "2026-12-06 03:14 ET"
+      "checked_at": "2026-12-06 05:16 ET"
     },
     "alert_text": "",
-    "checked_at": "2026-12-06 03:14 ET"
+    "checked_at": "2026-12-06 05:16 ET"
   },
   "audit": {
     "issues": [],
     "ok": true,
-    "checked_at": "2026-12-06 03:14 ET",
+    "checked_at": "2026-12-06 05:16 ET",
     "house_figures": [
       {
         "figure": "47k",
@@ -464,8 +474,6 @@
       "inflation/pce/2026-10:headline.yoy_pct",
       "inflation/ppi/2026-10:core.chg_pct",
       "labor/adp/2026-11:private_payrolls_k.diff",
-      "labor/claims/2026-11-21:continuing.diff",
-      "labor/claims/2026-11-21:continuing.level",
       "labor/claims/2026-11-28:continuing.level",
       "labor/claims/2026-11-28:initial.diff",
       "labor/claims/2026-11-28:initial.level",
@@ -503,13 +511,15 @@
       "policy/ez_hicp/2026-10:headline.yoy_pct",
       "policy/fomc/2026-10-28:rate.level",
       "sentiment/conf_board/2026-11:index",
-      "sentiment/umich/2026-11:infl_exp_1y.level",
-      "sentiment/umich/2026-11:infl_exp_5y.level",
-      "sentiment/umich/2026-11:sentiment.level"
+      "sentiment/umich/2026-11:sentiment.level",
+      "sentiment/umich/2026-12:infl_exp_1y.level",
+      "sentiment/umich/2026-12:infl_exp_5y.level",
+      "sentiment/umich/2026-12:sentiment.diff",
+      "sentiment/umich/2026-12:sentiment.level"
     ],
     "scope": "Internal consistency only: dates, calendar, figures against logged data, direction words against logged changes, KPI references, market-pricing records. It does not check that the logged data are complete or current, or that the interpretation is right."
   },
-  "finalized_at": "2026-12-06 03:14 ET",
+  "finalized_at": "2026-12-06 05:16 ET",
   "policy_pricing": [
     {
       "bank": "fed",
@@ -543,9 +553,9 @@
     }
   ],
   "data_cutoff": {
-    "generated_at": "2026-12-06 03:14 ET",
+    "generated_at": "2026-12-06 05:16 ET",
     "markets_as_of": "2026-12-03",
-    "last_collector_run": "2026-12-06 03:04 ET",
+    "last_collector_run": "2026-12-06 05:13 ET",
     "released_after_market_data": [
       "Non-Farm Payrolls (2026-11)"
     ]

@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-06 05:14 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-06 05:16 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -129,20 +129,20 @@ _Rendered 2026-12-06 05:14 ET from data/. Do not edit by hand; edit data/ or rer
 
 **2026-W49: Hot economy, softer jobs: payrolls -6k after downward revisions, against ISM above 55, Q3 GDP at 4.3% and core PCE at 3.3% y/y**
 
-This is a re-issue of the W49 edition, rebuilt on data that now log revisions. November payrolls fell 6k, and BLS revised September to +3k and October to +144k, both lower than first reported, so the 3-month average is 47k. ISM Services employment slipped to 48.9. Other labour data were firmer: unemployment fell to 4.0%, initial claims fell to 181,000 in Thanksgiving week and October openings rose to 7,739k, while continuing claims rose to 1.73M. Demand is strong: ISM Manufacturing 55.4, ISM Services 55.8, and BEA revised Q3 GDP up to 4.3% SAAR. Core PCE is 3.3% y/y. Market figures run to 3 December and do not include the reaction to the payroll report. For next week's FOMC, the Reuters poll and older FedWatch pricing both point to a hike. Our call matches: the payroll data weaken the case for further hikes in 2027 more than the case for this one.
+This re-issue of the W49 edition adds the December UMich preliminary. November payrolls fell 6k, and BLS revised September to +3k and October to +144k, so the 3-month average is 47k. ISM Services employment slipped to 48.9. Other labour data were firmer: unemployment fell to 4.0%, initial claims fell to 181,000 and October openings rose to 7,739k. Demand is strong: ISM Manufacturing 55.4, ISM Services 55.8 and Q3 GDP revised up to 4.3% SAAR. Consumer sentiment rose to 55.7 in the December preliminary, with 1y inflation expectations down to 3.5%. Core PCE is 3.3% y/y. Market figures run to 3 December and do not include the reaction to the payroll report or the UMich release. For next week's FOMC, the Reuters poll and older FedWatch pricing both point to a hike. Our call matches.
 
-**Regime watch:** The hot-economy regime still has more support than not, but its labour leg is now the weak point, and credit no longer supports a slowdown call. A labour turn becomes more likely if the 4-week claims average moves toward 215,000, continuing claims pass 1.8M or December payrolls are negative again. With core inflation still at +0.3% m/m on CPI, that would be the dual-mandate dilemma. The turn becomes less likely if December payrolls are positive and claims stay near current levels. November core CPI at the October pace or higher keeps further hikes in play after next week; core CPI at 0.2% with a dovish FOMC statement would point toward a pause in 2027. The house calls are not yet scored, so there is no track record to weigh.
-**Week ahead:** Mon 2026-12-07 Chicago Fed CARTS retail nowcast; Tue 2026-12-08 Trade Balance; Wed 2026-12-09 FOMC decision; Thu 2026-12-10 CPI; Thu 2026-12-10 Initial Jobless Claims; Fri 2026-12-11 UMich Consumer Sentiment (final)
+**Regime watch:** The hot-economy regime still has more support than not, but its labour leg is now the weak point, and credit no longer supports a slowdown call. A labour turn becomes more likely if the 4-week claims average moves toward 215,000, continuing claims pass 1.8M or December payrolls are negative again. With core inflation still at +0.3% m/m on CPI, that would be the dual-mandate dilemma. The turn becomes less likely if December payrolls are positive and claims stay near current levels. The UMich rebound and lower 1y expectations lean slightly toward the soft-landing side but are one survey. November core CPI at the October pace or higher keeps further hikes in play after next week; core CPI at 0.2% with a dovish FOMC statement would point toward a pause in 2027. The house calls are not yet scored, so there is no track record to weigh.
+**Week ahead:** Mon 2026-12-07 Chicago Fed CARTS retail nowcast; Tue 2026-12-08 Trade Balance; Wed 2026-12-09 FOMC decision; Thu 2026-12-10 CPI; Thu 2026-12-10 Initial Jobless Claims; Fri 2026-12-11 UMich Consumer Sentiment
 **Swarm health:** freshness verified against expected releases: 8 of 8 calendar releases since 2026-11-22 arrived, none missing; collectors ran with no errors
 
 ## Collector health
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-06 05:13 ET | 0.0 | ok |
-| Labor | 2026-12-06 05:13 ET | 0.0 | ok |
-| Growth & Activity | 2026-12-06 05:13 ET | 0.0 | ok |
-| Housing | 2026-12-06 05:13 ET | 0.0 | ok |
-| Sentiment & Surveys | 2026-12-06 05:13 ET | 0.0 | ok |
-| Central Banks & Policy | 2026-12-06 05:13 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2026-12-06 05:13 ET | 0.0 | ok |
+| Inflation | 2026-12-06 05:13 ET | 0.1 | ok |
+| Labor | 2026-12-06 05:13 ET | 0.1 | ok |
+| Growth & Activity | 2026-12-06 05:13 ET | 0.1 | ok |
+| Housing | 2026-12-06 05:13 ET | 0.1 | ok |
+| Sentiment & Surveys | 2026-12-06 05:13 ET | 0.1 | ok |
+| Central Banks & Policy | 2026-12-06 05:13 ET | 0.1 | ok |
+| Financial Conditions & Markets | 2026-12-06 05:13 ET | 0.1 | ok |
