@@ -12,8 +12,8 @@
     "sentiment.diff": 4.2,
     "infl_exp_1y.level": 3.5,
     "infl_exp_1y.diff": -0.2,
-    "infl_exp_5y.level": 3.3,
-    "infl_exp_5y.diff": -0.2
+    "infl_exp_5y.level": 3.2,
+    "infl_exp_5y.diff": -0.1
   },
   "prior": {
     "sentiment.level": 51.5,
@@ -101,5 +101,32 @@
     "material": false,
     "reasons": []
   },
-  "analysed_at": "2026-12-06 05:14 ET"
+  "analysed_at": "2026-12-06 05:14 ET",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-06 05:31 ET",
+      "vintage": "preliminary",
+      "metrics": {
+        "infl_exp_5y.level": 3.3,
+        "infl_exp_5y.diff": -0.2
+      }
+    }
+  ],
+  "revised_at": "2026-12-06 05:31 ET",
+  "revision": [
+    {
+      "ref": "2026-12",
+      "key": "infl_exp_5y.level",
+      "old": 3.3,
+      "new": 3.2,
+      "latest": true
+    },
+    {
+      "ref": "2026-12",
+      "key": "infl_exp_5y.diff",
+      "old": -0.2,
+      "new": -0.1,
+      "latest": true
+    }
+  ]
 }

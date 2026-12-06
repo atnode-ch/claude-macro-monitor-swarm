@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-06 05:20 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-06 05:31 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -68,7 +68,7 @@ _Rendered 2026-12-06 05:20 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **UMich Consumer Sentiment** | 2026-12 | sentiment 55.7; sentiment +4.2 chg; infl exp 1y 3.50; infl exp 1y -0.20 chg; infl exp 5y 3.30; infl exp 5y -0.20 chg | sentiment 51.5; sentiment +3.5 chg; infl exp 1y 3.70; infl exp 1y -1.0 chg; infl exp 5y 3.50; infl exp 5y +0.10 chg | sentiment 53.0 | sentiment.level +2.7 | Preliminary Dec sentiment 55.7 vs 53.0 consensus, up 4.2 from 51.5, second straight rise. 1y inflation expectations 3.5% from 3.7%. 5y 3.3% is dated Nov, not a new Dec reading. Mildly soft-inflation, supportive for retail sales; single survey. [source](https://www.sca.isr.umich.edu/) |
+| **UMich Consumer Sentiment** | 2026-12 | sentiment 55.7; sentiment +4.2 chg; infl exp 1y 3.50; infl exp 1y -0.20 chg; infl exp 5y 3.20; infl exp 5y -0.10 chg | sentiment 51.5; sentiment +3.5 chg; infl exp 1y 3.70; infl exp 1y -1.0 chg; infl exp 5y 3.50; infl exp 5y +0.10 chg | sentiment 53.0 | sentiment.level +2.7 | Preliminary Dec sentiment 55.7 vs 53.0 consensus, up 4.2 from 51.5, second straight rise. 1y inflation expectations 3.5% from 3.7%. 5y 3.3% is dated Nov, not a new Dec reading. Mildly soft-inflation, supportive for retail sales; single survey. [source](https://www.sca.isr.umich.edu/) |
 | **UMich Consumer Sentiment (final)** | 2026-11 | sentiment 51.5; sentiment +3.5 chg; infl exp 1y 3.70; infl exp 1y -1.0 chg; infl exp 5y 3.30; infl exp 5y -0.20 chg | sentiment 48.0; sentiment -0.10 chg; infl exp 1y 4.70; infl exp 1y +0.10 chg; infl exp 5y 3.50; infl exp 5y +0.10 chg | unconfirmed |  | Final sentiment 51.5, up 3.5 from 48.0 in October and above the 51.0 preliminary. 1y inflation expectations fell to 3.7% from 4.7%; 5y eased to 3.3% from 3.5%, a less hawkish Fed anchoring signal. [source](https://www.sca.isr.umich.edu/) |
 | **German Ifo Business Climate** | 2026-11 | business climate 90.6; current assessment 89.4; expectations 91.9 |  | business climate 90.5; current assessment 89.5; expectations 92.0 | business_climate +0.1, current_assessment -0.1, expectations -0.1 | Ifo climate 90.6 vs 90.1 in October (revised), in line with consensus 90.5 to 90.6. Current 89.4 (88.8), expectations 91.9 (91.5), both a touch under consensus. Services and trade up, manufacturing down. Mild EUR support. [source](https://www.ifo.de/en/ifo-business-climate-index) |
 | **Conference Board Consumer Confidence** | 2026-11 | index 103.3; expectations 83.6; jobs plentiful minus hard 12.4 |  | unconfirmed |  | Conference Board index 103.3 vs 91.9 in Oct (revised, +11.4); Expectations 83.6, back above the 80 level. Jobs plentiful 30.8% minus hard 18.4% = 12.4 vs 5.3. No consensus found. One source, unconfirmed. [source](https://www.conference-board.org/topics/consumer-confidence) _(single-source, unconfirmed)_ |
@@ -139,10 +139,10 @@ This re-issue of the W49 edition adds the December UMich preliminary. November p
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-06 05:20 ET | 0.0 | ok |
-| Labor | 2026-12-06 05:20 ET | 0.0 | ok |
-| Growth & Activity | 2026-12-06 05:20 ET | 0.0 | ok |
-| Housing | 2026-12-06 05:20 ET | 0.0 | ok |
-| Sentiment & Surveys | 2026-12-06 05:20 ET | 0.0 | ok |
-| Central Banks & Policy | 2026-12-06 05:20 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2026-12-06 05:20 ET | 0.0 | ok |
+| Inflation | 2026-12-06 05:31 ET | 0.0 | ok |
+| Labor | 2026-12-06 05:31 ET | 0.0 | ok |
+| Growth & Activity | 2026-12-06 05:31 ET | 0.0 | ok |
+| Housing | 2026-12-06 05:31 ET | 0.0 | ok |
+| Sentiment & Surveys | 2026-12-06 05:31 ET | 0.0 | ok |
+| Central Banks & Policy | 2026-12-06 05:31 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2026-12-06 05:31 ET | 0.0 | ok |
