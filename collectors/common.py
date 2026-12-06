@@ -173,7 +173,10 @@ def umich_front(text=None):
     -> {month, vintage, sentiment, infl_exp_1y, infl_exp_5y} or None."""
     if text is None:
         text = http_get("https://www.sca.isr.umich.edu/", timeout=30)
-    t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text))
+    import html as _html
+    t = _html.unescape(re.sub(r"<[^>]+>", " ", text))
+    t = re.sub(r"[\u2010-\u2015\u2212\u00ad]", "-", t)          # non-breaking / en / soft hyphens
+    t = re.sub(r"\s+", " ", t.replace("\u00a0", " "))
     head = re.search(r"(Preliminary|Final) Results for ([A-Za-z]+) (\d{4})", t)
     if not head or head.group(2).lower() not in MONTH_NAMES:
         return None
@@ -183,8 +186,8 @@ def umich_front(text=None):
     return {"month": date(int(head.group(3)), MONTH_NAMES.index(head.group(2).lower()) + 1, 1),
             "vintage": "preliminary" if head.group(1) == "Preliminary" else "final",
             "sentiment": float(sent.group(1)),
-            "infl_exp_1y": _infl_from_sentence(t, r"(?:year-ahead|one-year|short-run) inflation expectations"),
-            "infl_exp_5y": _infl_from_sentence(t, r"(?:long-run|long-term|five-year) inflation expectations")}
+            "infl_exp_1y": _infl_from_sentence(t, r"(?:year[- ]ahead|one[- ]year|short[- ]run) inflation expectations"),
+            "infl_exp_5y": _infl_from_sentence(t, r"(?:long[- ]run|long[- ]term|five[- ]year) inflation expectations")}
 
 
 def fred_csv(series_id, text=None, years=4):
