@@ -144,6 +144,12 @@ CADENCE = {
 PRELIM = {
     "umich": ({"rule": "nth_weekday", "weekday": 4, "n": 2}, "10:00"),
 }
+# Extra dates the gate polls without the freshness check expecting a release
+# there: UMich's preliminary moves between the 1st and 2nd Friday (December
+# 2026: the 4th).
+POLL_ONLY = {
+    "umich": ({"rule": "nth_weekday", "weekday": 4, "n": 1}, "10:00"),
+}
 
 
 def default_time(rid, rep):
@@ -216,12 +222,19 @@ def build(now):
             if (rid, m0.isoformat()[:7]) in covered_reports_month:
                 continue
             d = due_date(rule, m0.year, m0.month)
-            events.append({"date": d.isoformat(), "time_et": t, "report": rid, "name": reports[rid]["name"],
-                           "source": "estimate"})
+            ev = {"date": d.isoformat(), "time_et": t, "report": rid, "name": reports[rid]["name"], "source": "estimate"}
+            if rid in PRELIM:
+                ev.update({"name": reports[rid]["name"] + " (final)", "vintage": "final"})
+            events.append(ev)
         for rid, (rule, t) in PRELIM.items():
             d = due_date(rule, m0.year, m0.month)
             events.append({"date": d.isoformat(), "time_et": t, "report": rid,
                            "name": reports[rid]["name"] + " (preliminary)", "source": "estimate", "vintage": "preliminary"})
+        for rid, (rule, t) in POLL_ONLY.items():
+            d = due_date(rule, m0.year, m0.month)
+            events.append({"date": d.isoformat(), "time_et": t, "report": rid,
+                           "name": reports[rid]["name"] + " (possible preliminary date)", "source": "estimate",
+                           "poll_only": True, "vintage": "preliminary"})
         for rid, rep in reports.items():
             if rep.get("type") == "web" and rep.get("due_rule"):
                 d = due_date(rep["due_rule"], m0.year, m0.month)

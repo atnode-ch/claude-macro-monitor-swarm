@@ -37,7 +37,7 @@ def decide(now, state=None, cal=None, force=False):
         return {"run": True, "reason": "manual dispatch", "due": []}
     if not state.get("collectors"):
         return {"run": True, "reason": "no state yet", "due": []}
-    st = F.status(now + timedelta(minutes=LEAD_MIN), state, cal)
+    st = F.status(now + timedelta(minutes=LEAD_MIN), state, cal, include_poll_only=True)
     due = [f"{i['report']} {i['date']} {i.get('time_et') or ''}".strip() for i in st["awaiting"]
            if i["hours_since_due"] <= POLL_HOURS]
     if due:

@@ -131,26 +131,45 @@ def fetch_series_map(rep, now):
     if rep["source"] == "bls":
         return C.bls_series(ids, now.year - 2, now.year)
     if rep["source"] == "umich":
-        return {i: umich_series(i) for i in ids}
+        return umich_map(rep)
     return {i: C.fred_csv(i) for i in ids}
 
 
 def umich_series(sid):
-    """'<table>:<col>' from the survey site, preliminary month included. The
-    record's `vintage` (see vintage_label) says whether a month is the
-    preliminary or the final; the final arrives as a revision."""
+    """'<table>:<col>' from the survey's data files. These hold finals only."""
     table, _, col = sid.partition(":")
     return C.umich_csv(table, int(col or 1))
 
 
-def vintage_label(rep, ref_d, now):
-    """'preliminary' until a report's final is due (reports with final_rule),
-    otherwise None. Monthly reports only."""
-    rule = rep.get("final_rule")
-    if not rule or rep.get("freq") != "monthly":
+def umich_map(rep, front=None):
+    """Data-file series (finals) plus the front page's newer month, which is
+    the preliminary reading until the final is posted. `_vintage` maps each
+    month to preliminary/final for the record's `vintage`. A front-page value
+    that can't be read is left out (that part then shows its own older date
+    in part_dates) rather than guessed."""
+    smap = {p["id"]: umich_series(p["id"]) for p in rep["parts"].values()}
+    smap["_vintage"] = {}
+    if front is None:
+        try:
+            front = C.umich_front()
+        except Exception:
+            front = None
+    first = smap[next(iter(rep["parts"].values()))["id"]]
+    if front and (not first or front["month"] > first[-1][0]):
+        for name, part in rep["parts"].items():
+            v = front.get(name)
+            if isinstance(v, (int, float)):
+                smap[part["id"]] = smap[part["id"]] + [(front["month"], v)]
+        smap["_vintage"][front["month"]] = front["vintage"]
+    return smap
+
+
+def vintage_label(rep, smap, ref_d):
+    """'preliminary' or 'final' for reports that publish both (UMich), else
+    None. Months from the data files are finals."""
+    if rep.get("source") != "umich":
         return None
-    due = due_date(rule, ref_d.year, ref_d.month)
-    return "preliminary" if (now.date(), now.hour) < (due, 10) else "final"
+    return (smap or {}).get("_vintage", {}).get(ref_d, "final")
 
 
 def fetch_boe_rate():
@@ -317,7 +336,7 @@ def collect_series(domain, rep, now, rstate, seed, smap=None):
     rec["context"] = series_context(rep, smap, ref_d)
     if part_dates:
         rec["part_dates"] = part_dates
-    vin = vintage_label(rep, ref_d, now)
+    vin = vintage_label(rep, smap, ref_d)
     if vin:
         rec["vintage"] = vin
     if seed:
@@ -353,12 +372,14 @@ def scan_revisions(domain, rep, smap, now, skip_ref=None, rstate=None):
         moved = _changed(rec.get("metrics"), metrics)
         filled = {k: v for k, v in metrics.items()
                   if v is not None and (rec.get("metrics") or {}).get(k) is None}
-        vin = vintage_label(rep, ref_d, now)
+        vin = vintage_label(rep, smap, ref_d)
         went_final = vin == "final" and rec.get("vintage") == "preliminary"
         if not (moved or filled or went_final):
             continue
         if (moved or went_final) and rstate is not None:
             rstate["last_detected"] = C.fmt_et(now)   # a new vintage arrived (freshness check)
+            if went_final:
+                rstate["last_detected_final"] = C.fmt_et(now)
         if moved:
             rec.setdefault("vintages", []).append({
                 "replaced_at": C.fmt_et(now), "vintage": rec.get("vintage"),
@@ -597,6 +618,8 @@ def run(domain_filter=None, seed=False, dry_run=False, now=None):
                         C.save_json(path, rec)
                     rstate["last_ref"] = rec["ref"]
                     rstate["last_detected"] = C.fmt_et(now)
+                    if rec.get("vintage"):
+                        rstate[f"last_detected_{rec['vintage']}"] = C.fmt_et(now)
                     if not seed:
                         _queue({
                             "domain": domain["id"], "report": rep["id"], "ref": rec["ref"],

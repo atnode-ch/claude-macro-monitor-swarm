@@ -35,11 +35,13 @@ def event_dt(e):
     return dt.replace(tzinfo=C.ET) if C.ET else dt
 
 
-def last_seen(rid, state):
+def last_seen(rid, state, vintage=None):
     """Latest detection of a report: state stamp, else the newest detected_at /
-    revised_at in its release files (states written before the stamp)."""
+    revised_at in its release files (states written before the stamp). With a
+    vintage (UMich publishes a preliminary and a final each month), only that
+    reading counts: last month's final is not this month's preliminary."""
     rs = (state.get("reports") or {}).get(rid, {})
-    seen = C.parse_et(rs.get("last_detected"))
+    seen = C.parse_et(rs.get(f"last_detected_{vintage}" if vintage else "last_detected"))
     if seen:
         return seen
     best = None
@@ -47,14 +49,18 @@ def last_seen(rid, state):
         rec = C.load_json(p) or {}
         if rec.get("status") == "baseline":
             continue
-        for k in ("detected_at", "revised_at"):
+        if vintage and vintage == "preliminary" and not (rec.get("vintage") == "preliminary" or rec.get("vintages")):
+            continue
+        if vintage == "final" and rec.get("vintage") != "final":
+            continue
+        for k in (("detected_at",) if vintage == "preliminary" else ("detected_at", "revised_at")):
             t = C.parse_et(rec.get(k))
             if t and (best is None or t > best):
                 best = t
     return best
 
 
-def status(now, state=None, cal=None):
+def status(now, state=None, cal=None, include_poll_only=False):
     """{'expected': n, 'arrived': [...], 'awaiting': [...], 'missing': [...]} for
     calendar events from LOOKBACK_DAYS ago up to now."""
     state = state if state is not None else C.load_json(C.DATA / "state.json", {"reports": {}})
@@ -69,16 +75,19 @@ def status(now, state=None, cal=None):
         rid = e.get("report")
         if rid not in idx or idx[rid][1].get("type") in SKIP_TYPES:
             continue
+        if e.get("poll_only") and not include_poll_only:
+            continue   # a possible date only: polled by the gate, never "missing"
         t = event_dt(e)
         if not (start <= t <= now):
             continue
         out["expected"] += 1
-        if rid not in seen_cache:
-            seen_cache[rid] = last_seen(rid, state)
-        seen = seen_cache[rid]
+        key = (rid, e.get("vintage"))
+        if key not in seen_cache:
+            seen_cache[key] = last_seen(rid, state, e.get("vintage"))
+        seen = seen_cache[key]
         src = e.get("source", "estimate")
         freq = idx[rid][1].get("freq")
-        early = (timedelta(days=EARLY_OK_DAYS.get(freq, EARLY_OK_DEFAULT)) if src == "estimate"
+        early = (timedelta(days=EARLY_OK_DAYS.get(freq, EARLY_OK_DEFAULT)) if src == "estimate" and not e.get("poll_only")
                  else timedelta(minutes=1))
         item = {"report": rid, "name": e.get("name", rid), "date": e["date"], "time_et": e.get("time_et"),
                 "source": src, "last_seen": C.fmt_et(seen) if seen else None}
