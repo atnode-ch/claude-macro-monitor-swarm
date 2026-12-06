@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-06 03:08 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-06 03:14 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -127,22 +127,22 @@ _Rendered 2026-12-06 03:08 ET from data/. Do not edit by hand; edit data/ or rer
 
 ## Macro Synthesis
 
-**2026-W49: Hot economy, softer jobs: payrolls -6k with 78k of downward revisions, against ISM above 55, Q3 GDP revised to 4.3% and core PCE at 3.3% y/y**
+**2026-W49: Hot economy, softer jobs: payrolls -6k after downward revisions, against ISM above 55, Q3 GDP at 4.3% and core PCE at 3.3% y/y**
 
-The week tested the hot-economy view from the labour side. November payrolls fell 6k, and revisions cut September to +3k and October to +144k, 78k lower in total, so the 3-month average is now +47k. ISM Services employment slipped to 48.9. Other labour data were mixed: unemployment fell to 4.0% and initial claims dropped to 181,000 in Thanksgiving week, but continuing claims rose 33k to 1.73M, while October JOLTS openings rose 214k to 7,739,000. Demand stayed firm, with ISM Manufacturing at 55.4 and ISM Services at 55.8 on new orders of 61.9, and BEA revised Q3 GDP up to 4.3% SAAR from 3.4%. Wage growth cooled to 0.2% m/m and 2.97% y/y, but core PCE is still 3.3% y/y. The market figures run to 2 December and do not show the reaction to Friday's payroll report; in that window the 2y rose 25bp and the 10y 22bp, and HY spreads narrowed 29bp. For the 9 December FOMC, all 93 economists in the Reuters poll taken before the payroll report expected a 25bp hike. Our view: the payroll data weaken the case for further hikes in 2027 more than the case for this one. November CPI comes the day after the decision.
+This is a re-issue of the W49 edition, rebuilt on data that now log revisions. November payrolls fell 6k, and BLS revised September to +3k and October to +144k, both lower than first reported, so the 3-month average is 47k. ISM Services employment slipped to 48.9. Other labour data were firmer: unemployment fell to 4.0%, initial claims fell to 181,000 in Thanksgiving week and October openings rose to 7,739k, while continuing claims rose to 1.73M. Demand is strong: ISM Manufacturing 55.4, ISM Services 55.8, and BEA revised Q3 GDP up to 4.3% SAAR. Core PCE is 3.3% y/y. Market figures run to 3 December and do not include the reaction to the payroll report. For next week's FOMC, the Reuters poll and older FedWatch pricing both point to a hike. Our call matches: the payroll data weaken the case for further hikes in 2027 more than the case for this one.
 
-**Regime watch:** The hot-economy regime still has more support than not, but its labour leg is now the weak point. Credit spreads reversed, which weakens last week's credit signal. Payrolls fell 6k with 78k of downward revisions, and continuing claims rose, while initial claims, unemployment and openings held. A labour turn becomes more likely if claims move toward 215,000, continuing claims pass 1.8M or December payrolls are negative again; with core CPI still at 0.3% m/m, that would be the dual-mandate dilemma. It becomes less likely if November core CPI prints 0.3% or more with claims near 180,000. Core CPI at 0.2% with a dovish FOMC statement would point toward a pause.
-**Week ahead:** Mon 2026-12-07 Chicago Fed CARTS retail nowcast; Tue 2026-12-08 Trade Balance; Wed 2026-12-09 FOMC decision; Thu 2026-12-10 CPI; Thu 2026-12-10 Initial Jobless Claims
-**Swarm health:** collectors ran on schedule with no errors. This did not confirm that every expected release arrived: the Q3 GDP second estimate and the December UMich preliminary were missing from this edition (see Corrections).
+**Regime watch:** The hot-economy regime still has more support than not, but its labour leg is now the weak point, and credit no longer supports a slowdown call. A labour turn becomes more likely if the 4-week claims average moves toward 215,000, continuing claims pass 1.8M or December payrolls are negative again. With core inflation still at +0.3% m/m on CPI, that would be the dual-mandate dilemma. The turn becomes less likely if December payrolls are positive and claims stay near current levels. November core CPI at the October pace or higher keeps further hikes in play after next week; core CPI at 0.2% with a dovish FOMC statement would point toward a pause in 2027. The house calls are not yet scored, so there is no track record to weigh.
+**Week ahead:** Mon 2026-12-07 Chicago Fed CARTS retail nowcast; Tue 2026-12-08 Trade Balance; Wed 2026-12-09 FOMC decision; Thu 2026-12-10 CPI; Thu 2026-12-10 Initial Jobless Claims; Fri 2026-12-11 UMich Consumer Sentiment (final)
+**Swarm health:** freshness verified against expected releases: 8 of 8 calendar releases since 2026-11-22 arrived, none missing; collectors ran with no errors
 
 ## Collector health
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-06 03:04 ET | 0.1 | ok |
-| Labor | 2026-12-06 03:04 ET | 0.1 | ok |
-| Growth & Activity | 2026-12-06 03:04 ET | 0.1 | ok |
-| Housing | 2026-12-06 03:04 ET | 0.1 | ok |
-| Sentiment & Surveys | 2026-12-06 03:04 ET | 0.1 | ok |
-| Central Banks & Policy | 2026-12-06 03:04 ET | 0.1 | ok |
-| Financial Conditions & Markets | 2026-12-06 03:04 ET | 0.1 | ok |
+| Inflation | 2026-12-06 03:04 ET | 0.2 | ok |
+| Labor | 2026-12-06 03:04 ET | 0.2 | ok |
+| Growth & Activity | 2026-12-06 03:04 ET | 0.2 | ok |
+| Housing | 2026-12-06 03:04 ET | 0.2 | ok |
+| Sentiment & Surveys | 2026-12-06 03:04 ET | 0.2 | ok |
+| Central Banks & Policy | 2026-12-06 03:04 ET | 0.2 | ok |
+| Financial Conditions & Markets | 2026-12-06 03:04 ET | 0.2 | ok |

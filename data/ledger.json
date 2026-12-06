@@ -11,6 +11,63 @@
       "market_bp": 25,
       "why": "",
       "outcome": null
+    },
+    {
+      "week": "2026-W49",
+      "kind": "policy",
+      "key": "ecb:2026-12-17",
+      "made_at": "2026-12-06 03:14 ET",
+      "bank": "ecb",
+      "meeting": "2026-12-17",
+      "house_bp": 25,
+      "market_bp": null,
+      "why": "No pricing record. HICP at 4.0% and a Q3 GDP beat keep a hike live; pricing unconfirmed.",
+      "outcome": null
+    },
+    {
+      "week": "2026-W49",
+      "kind": "policy",
+      "key": "boe:2026-12-17",
+      "made_at": "2026-12-06 03:14 ET",
+      "bank": "boe",
+      "meeting": "2026-12-17",
+      "house_bp": 0,
+      "market_bp": null,
+      "why": "No pricing record. Hiked in November and regular pay is cooling, so a hold is our base case; pricing unconfirmed.",
+      "outcome": null
+    },
+    {
+      "week": "2026-W49",
+      "kind": "metric",
+      "key": "core-cpi-nov",
+      "made_at": "2026-12-06 03:14 ET",
+      "statement": "November core CPI prints 0.3% m/m or more",
+      "ref": "inflation/cpi/2026-11:core.chg_pct",
+      "op": ">=",
+      "value": 0.25,
+      "outcome": null
+    },
+    {
+      "week": "2026-W49",
+      "kind": "metric",
+      "key": "nfp-dec-positive",
+      "made_at": "2026-12-06 03:14 ET",
+      "statement": "December payrolls are positive (no second negative print)",
+      "ref": "labor/nfp/2026-12:payrolls_k.diff",
+      "op": ">",
+      "value": 0,
+      "outcome": null
+    },
+    {
+      "week": "2026-W49",
+      "kind": "metric",
+      "key": "claims-4wk-dec5",
+      "made_at": "2026-12-06 03:14 ET",
+      "statement": "4-week claims average stays below 215,000 in the week to 5 December",
+      "ref": "labor/claims/2026-12-05:initial_4wk.level",
+      "op": "<",
+      "value": 215000,
+      "outcome": null
     }
   ]
 }
