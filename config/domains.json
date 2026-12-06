@@ -152,7 +152,8 @@
             "continuing": {
               "id": "CCSA",
               "transforms": [
-                "level"
+                "level",
+                "diff"
               ]
             }
           },

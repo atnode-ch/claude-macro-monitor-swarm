@@ -82,31 +82,42 @@ def part_metrics(part, main, yoy_series, at, freq):
         elif t == "yoy_pct":
             ys = yoy_series or main
             c2 = _value_at(ys, cur[0])
+            if c2 and c2[0] != cur[0]:
+                c2 = None  # y/y series not posted for this period yet: no mixed-period ratio
             ya = _year_ago(ys, cur[0], freq)
             out[t] = _r((c2[1] / ya[1] - 1.0) * 100.0) if c2 and ya and ya[1] else None
     return out
 
 
-def compute_series_report(rep, series_map):
-    """-> (ref_date, metrics, prior_metrics). Reference date = latest date of
-    the first part's main series."""
+def compute_series_report(rep, series_map, at=None):
+    """-> (ref_date, metrics, prior_metrics, part_dates). Reference date =
+    latest date of the first part's main series (or `at`, to recompute an
+    older period). Each part's prior is that part's own previous
+    observation: weekly continuing claims run a week behind initial claims,
+    and pairing both weeks with the same continuing value hid its change.
+    part_dates lists parts whose observation date differs from the ref."""
     parts = rep["parts"]
     first = next(iter(parts.values()))
     main_first = series_map[first["id"]]
     if not main_first:
         raise RuntimeError(f"no data for {first['id']}")
-    ref = main_first[-1][0]
-    prev = _prev(main_first, ref)
-    metrics, prior = {}, {}
+    ref = at or main_first[-1][0]
+    metrics, prior, part_dates = {}, {}, {}
     for name, part in parts.items():
         main = series_map.get(part["id"], [])
         yoy = series_map.get(part.get("yoy_id")) if part.get("yoy_id") else None
-        for k, v in part_metrics(part, main, yoy, ref, rep["freq"]).items():
+        cur = _value_at(main, ref)
+        if cur is None:
+            continue
+        if cur[0] != ref:
+            part_dates[name] = cur[0].isoformat()
+        for k, v in part_metrics(part, main, yoy, cur[0], rep["freq"]).items():
             metrics[f"{name}.{k}"] = v
+        prev = _prev(main, cur[0])
         if prev:
             for k, v in part_metrics(part, main, yoy, prev[0], rep["freq"]).items():
                 prior[f"{name}.{k}"] = v
-    return ref, metrics, prior
+    return ref, metrics, prior, part_dates
 
 
 # ---------- fetchers ----------
@@ -120,20 +131,26 @@ def fetch_series_map(rep, now):
     if rep["source"] == "bls":
         return C.bls_series(ids, now.year - 2, now.year)
     if rep["source"] == "umich":
-        return {i: umich_final(i, rep, now) for i in ids}
+        return {i: umich_series(i) for i in ids}
     return {i: C.fred_csv(i) for i in ids}
 
 
-def umich_final(sid, rep, now):
-    """'<table>:<col>' from the survey site. The current month only counts once
-    its final is due, so a preliminary posting is never logged as the final."""
+def umich_series(sid):
+    """'<table>:<col>' from the survey site, preliminary month included. The
+    record's `vintage` (see vintage_label) says whether a month is the
+    preliminary or the final; the final arrives as a revision."""
     table, _, col = sid.partition(":")
-    s = C.umich_csv(table, int(col or 1))
-    if s and s[-1][0].year == now.year and s[-1][0].month == now.month:
-        due = due_date(rep["final_rule"], now.year, now.month)
-        if (now.date(), now.hour) < (due, 10):
-            s = s[:-1]
-    return s
+    return C.umich_csv(table, int(col or 1))
+
+
+def vintage_label(rep, ref_d, now):
+    """'preliminary' until a report's final is due (reports with final_rule),
+    otherwise None. Monthly reports only."""
+    rule = rep.get("final_rule")
+    if not rule or rep.get("freq") != "monthly":
+        return None
+    due = due_date(rule, ref_d.year, ref_d.month)
+    return "preliminary" if (now.date(), now.hour) < (due, 10) else "final"
 
 
 def fetch_boe_rate():
@@ -213,17 +230,124 @@ def _new_release(domain, rep, ref, now, **kw):
 
 # ---------- per-type collection ----------
 
-def collect_series(domain, rep, now, rstate, seed):
-    smap = fetch_series_map(rep, now)
-    ref_d, metrics, prior = compute_series_report(rep, smap)
+CONTEXT_PERIODS = {"monthly": 36, "quarterly": 16, "weekly": 104}
+
+
+def series_context(rep, smap, ref_d):
+    """Longer history than the analyst's last-3-release window, from the
+    series already downloaded: 3-period average and the last period that was
+    as low / as high as now. 'first negative print' claims came from the
+    analyst seeing only 3 logged releases."""
+    n = CONTEXT_PERIODS.get(rep["freq"], 36)
+    first = next(iter(rep["parts"].values()))
+    dates = [d for d, _ in smap.get(first["id"], []) if d <= ref_d][-(n + 1):]
+    if len(dates) < 2:
+        return None
+    hist = {}
+    for d in dates:
+        _, m, _, _ = compute_series_report(rep, smap, at=d)
+        for k, v in m.items():
+            if isinstance(v, (int, float)):
+                hist.setdefault(k, []).append((d, v))
+    out = {"window_from": dates[0].isoformat(), "periods": len(dates) - 1, "metrics": {}}
+    for k, pts in hist.items():
+        if not pts or pts[-1][0] != ref_d:
+            continue
+        cur = pts[-1][1]
+        earlier = pts[:-1]
+        low = next((d for d, v in reversed(earlier) if v <= cur), None)
+        high = next((d for d, v in reversed(earlier) if v >= cur), None)
+        last3 = [v for _, v in pts[-3:]]
+        out["metrics"][k] = {
+            "avg_3": _r(sum(last3) / len(last3)),
+            "last_as_low": low.isoformat() if low else f"lowest since at least {dates[0].isoformat()}",
+            "last_as_high": high.isoformat() if high else f"highest since at least {dates[0].isoformat()}",
+        }
+    return out
+
+
+REVISION_LOOKBACK = 3   # logged periods re-checked on every run
+EPS = 1e-6
+
+
+def _changed(old, new):
+    """{key: (old, new)} for metrics whose value moved. A value appearing where
+    there was none (a late y/y input) is a fill, not a revision."""
+    out = {}
+    for k, v in (new or {}).items():
+        o = (old or {}).get(k)
+        if isinstance(v, (int, float)) and isinstance(o, (int, float)) and abs(v - o) > EPS:
+            out[k] = (o, v)
+    return out
+
+
+def collect_series(domain, rep, now, rstate, seed, smap=None):
+    smap = smap if smap is not None else fetch_series_map(rep, now)
+    ref_d, metrics, prior, part_dates = compute_series_report(rep, smap)
     ref = C.ref_period(ref_d, rep["freq"])
     last = rstate.get("last_ref")
     if last is not None and ref <= last:
         return None
     rec = _new_release(domain, rep, ref, now, metrics=metrics, prior=prior)
+    rec["context"] = series_context(rep, smap, ref_d)
+    if part_dates:
+        rec["part_dates"] = part_dates
+    vin = vintage_label(rep, ref_d, now)
+    if vin:
+        rec["vintage"] = vin
     if seed:
         rec["status"] = "baseline"
     return rec
+
+
+def scan_revisions(domain, rep, smap, now, skip_ref=None):
+    """Recompute the last REVISION_LOOKBACK logged periods from the current
+    vintage. Changed figures replace the stored ones; the replaced values are
+    kept in rec['vintages']. Returns [{ref, key, old, new, latest}], where
+    latest marks the newest logged period (a GDP second estimate, a UMich
+    final). Fills (None -> value) and a preliminary turning final are
+    written silently."""
+    base = C.DATA / "releases" / domain["id"] / rep["id"]
+    files = sorted(base.glob("*.json"))
+    if not files:
+        return []
+    newest = files[-1].stem
+    out = []
+    for path in files[-REVISION_LOOKBACK:]:
+        ref = path.stem
+        if ref == skip_ref:
+            continue
+        rec = C.load_json(path)
+        try:
+            ref_d = C.ref_date(ref, rep["freq"])
+            _, metrics, prior, part_dates = compute_series_report(rep, smap, at=ref_d)
+        except Exception:
+            continue
+        if not metrics:
+            continue
+        moved = _changed(rec.get("metrics"), metrics)
+        filled = {k: v for k, v in metrics.items()
+                  if v is not None and (rec.get("metrics") or {}).get(k) is None}
+        vin = vintage_label(rep, ref_d, now)
+        went_final = vin == "final" and rec.get("vintage") == "preliminary"
+        if not (moved or filled or went_final):
+            continue
+        if moved:
+            rec.setdefault("vintages", []).append({
+                "replaced_at": C.fmt_et(now), "vintage": rec.get("vintage"),
+                "metrics": {k: o for k, (o, _) in moved.items()}})
+            rec["revised_at"] = C.fmt_et(now)
+            for k, (o, n) in moved.items():
+                out.append({"ref": ref, "key": k, "old": o, "new": n, "latest": ref == newest})
+        rec["metrics"] = {**(rec.get("metrics") or {}), **moved_new(moved), **filled}
+        if vin:
+            rec["vintage"] = vin
+        C.save_json(path, rec)
+    return out
+
+
+def moved_new(moved):
+    return {k: n for k, (_, n) in moved.items()}
 
 
 def collect_decision(domain, rep, now, rstate, seed, cal_data):
@@ -381,7 +505,7 @@ def run(domain_filter=None, seed=False, dry_run=False, now=None):
     state = load_state()
     pending = load_pending()
     cal_data = C.load_json(CALENDAR, {})
-    summary = {"run_at": C.fmt_et(now), "new": [], "errors": [], "seed": seed}
+    summary = {"run_at": C.fmt_et(now), "new": [], "revisions": [], "errors": [], "seed": seed}
 
     for domain in C.domains_config():
         if domain_filter and domain["id"] != domain_filter:
@@ -393,8 +517,14 @@ def run(domain_filter=None, seed=False, dry_run=False, now=None):
             rstate = state["reports"].setdefault(rep["id"], {})
             try:
                 t = rep["type"]
+                revisions = []
                 if t == "series":
-                    rec = collect_series(domain, rep, now, rstate, seed)
+                    smap = fetch_series_map(rep, now)
+                    rec = collect_series(domain, rep, now, rstate, seed, smap)
+                    if not seed and not dry_run:
+                        revisions = scan_revisions(domain, rep, smap, now)
+                        if revisions:
+                            summary["revisions"].append({"report": rep["id"], "changes": revisions})
                 elif t == "decision":
                     rec = collect_decision(domain, rep, now, rstate, seed, cal_data)
                 elif t == "web":
@@ -406,7 +536,25 @@ def run(domain_filter=None, seed=False, dry_run=False, now=None):
                 rstate["last_checked"] = C.fmt_et(now)
                 rstate.pop("error", None)
                 if rec is None:
+                    # a revised latest period (GDP second estimate, UMich final) goes back
+                    # to the analyst; older periods' revisions ride on the next release
+                    latest = sorted({c["ref"] for c in revisions if c["latest"]})
+                    for ref in latest:
+                        path = release_path(domain["id"], rep["id"], ref)
+                        old = C.load_json(path)
+                        if old.get("status") == "baseline":
+                            continue
+                        old["revision"] = [c for c in revisions if c["ref"] == ref]
+                        C.save_json(path, old)
+                        if _queue(pending, {
+                            "domain": domain["id"], "report": rep["id"], "ref": ref, "kind": "revision",
+                            "path": str(path.relative_to(C.ROOT)), "needs_fetch": False,
+                            "tier": old.get("tier", rep.get("tier", 3)), "detected_at": C.fmt_et(now),
+                        }):
+                            summary["new"].append({"report": rep["id"], "ref": ref, "status": "revision"})
                     continue
+                if revisions:
+                    rec["revisions"] = revisions
                 path = release_path(domain["id"], rep["id"], rec["ref"])
                 if not dry_run:
                     # a seeded web report has no figures yet: keep only the dedup baseline

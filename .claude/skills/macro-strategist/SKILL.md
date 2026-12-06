@@ -44,9 +44,13 @@ Write `data/inbox/synthesis-draft.json`:
   "regime_watch": "what would confirm or deny a regime change",
   "week_ahead": [{"report": "<report id from next_week_calendar>", "why": "<= 20 words"}],
   "kpis": [{"label": "Core PCE y/y", "ref": "inflation/pce/2026-08:core.yoy_pct", "unit": "%"}],
-  "slack_summary": "3 lines max: regime headline, the week's key prints, what to watch next week"
+  "slack_summary": "3 lines max: regime headline, the week's key prints, what to watch next week",
+  "policy_view": [{"bank": "fed", "meeting": "<date from policy_expectations>", "house_bp": 25, "why": "required when house_bp differs from what the market prices"}],
+  "house_figures": [{"figure": "215k", "why": "claims level that would signal a labour turn"}]
 }
 ```
+
+**Figures are placeholders.** Write every figure from data as `{{<domain>/<report>/<ref>:<metric_key>}}` (for example `{{labor/nfp/2026-11:payrolls_k.diff}}`), or `{{markets:<series>}}` for a level and `{{markets:<series>.chg_5d}}` for the week's move. Add `|abs` to drop the sign ("payrolls fell {{labor/nfp/2026-11:payrolls_k.diff|abs}}"). Code fills in the value with its unit. A raw figure in the text fails the check unless it is the 2% target or listed in `house_figures` (your own thresholds or estimates; they are published as such).
 
 Rules:
 - 7 scorecard rows, one per domain. 4 to 6 KPIs, chosen by you, values filled by code from `ref`.
@@ -56,6 +60,12 @@ Rules:
 - "New this week" means a release whose `ref` is the period that came out this week. A record detected this week for an older period (a source that lags its own release) is not this week's news: say which period it is, or leave it out of the alignment.
 - Market moves: state `markets_as_of` in the Financial conditions section ("week to 23 Oct") and use `chg_5d` as that week's change. If `markets_issues` is non-empty, don't quote a lagging series' level or change as current; name the gap instead.
 - Quote CPI, PPI and PCE changes at one decimal, as the agencies publish them (core CPI 0.3% m/m, not 0.34%).
+- **Market pricing vs house view.** For every meeting in `policy_expectations`, add a `policy_view` row. The prose states what the market prices first, then the house call. If the house call differs, write "our call differs from market pricing" and why. If a meeting has no record, say pricing is unconfirmed; never describe a base case as what markets expect.
+- **Data cutoff.** Market figures end at `markets_as_of`. If a major release came after that date, the executive summary must say the market reaction to it isn't in the figures yet. Code also prints the cutoff under the summary.
+- **Sequence matters.** Check `next_week_calendar`: a release that comes after a meeting (CPI the day after the FOMC) informs the next meeting, not this one.
+- **Revisions and context.** Use each release's `revisions` (payroll revisions, GDP estimates) and the analyst's reads; a revised period is the current figure. "First", "lowest since" and similar need the analyst's `series_context`, not the few logged releases.
+- **Weigh, don't count.** Weigh indicators by importance, timeliness and reliability, not by how many point one way. Phrase regime calls as probabilities ("weakens the case"), not verdicts.
+- The Fed's target is 2% headline PCE over the longer run; core PCE is the underlying gauge. Don't call core PCE the target.
 - Policy decisions: `rate.change_bp` > 0 is a hike, < 0 a cut. Say which, and frame the next meeting around what is actually live (another hike, a pause, a cut).
 
 ## 3. Finalize and fact-check
@@ -64,7 +74,7 @@ Rules:
 python -m tools.synthesis finalize data/inbox/synthesis-draft.json
 ```
 
-If `audit.issues` is non-empty: fix the draft (drop or correct the flagged figure, date or reference) and finalize again. At most 2 rounds; anything left stays listed on the public fact-check page. Then delete the draft file.
+If `audit.issues` is non-empty: fix the draft (replace raw figures with placeholders, declare genuine house figures, add missing `policy_view` rows, correct flagged dates or references) and finalize again. At most 2 rounds; anything left stays listed on the public fact-check page. Then delete the draft file.
 
 ## 4. Publish
 

@@ -13,6 +13,7 @@ A macro-monitoring swarm: 7 domain collectors (code), a domain-analyst subagent 
 - **Never type a figure that a collector owns.** For API-backed reports the numbers in `data/releases/**` are the truth. The LLM writes only: consensus (with its source), the read, the stance, qualitative fields, and figures for `web` reports that have no API.
 - **Write data only through the tools.** Analysts write `data/inbox/<report>-<ref>.json`; `python -m tools.pending apply` merges it. The strategist writes a draft JSON; `python -m tools.synthesis finalize` saves it. Never hand-edit `data/releases/**`, `data/state.json` or `blackboard/BLACKBOARD.md` (it is rendered).
 - **Ground every claim** in `data/` or `data/calendar.json`. If a domain is stale or empty, say so. Never backfill from memory. Mark anything you could not confirm as `unconfirmed`.
+- **Figures in the weekly report are placeholders** (`{{domain/report/ref:metric}}`) filled by code; the only raw figures allowed are the 2% target and the strategist's declared `house_figures`.
 - **The strategist does not browse.** Fan-in reasons over logged data only. Web access is for analysts (consensus, web-only reports) and for ad-hoc questions.
 - **Dates come from `data/calendar.json`**, never from memory. Don't attach a weekday to a date you didn't take from there.
 - **Stay in lane.** Classify an indicator by what it measures, not by who publishes it (Chicago Fed: NFCI is markets, CARTS is growth). A new indicator that only previews a tracked series is logged as a preview; alert only on divergence or multi-source confirmation.
@@ -32,6 +33,7 @@ python -m collectors.calendar                  # refresh release calendar
 python -m collectors.engine [--seed] [--domain X] [--dry-run]
 python -m tools.pending list|brief|apply|alerts
 python -m tools.synthesis digest|audit|finalize
+python -m tools.expectations due|brief|apply|show   # market pricing for upcoming CB meetings
 python -m tools.render_blackboard
 python -m tools.build_site
 python -m tools.publish_pages               # mirror docs/<slug>/ into the pages repo and commit

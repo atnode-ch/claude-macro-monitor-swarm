@@ -1,0 +1,16 @@
+{
+  "bank": "fed",
+  "meeting": "2026-12-09",
+  "as_of": "2026-12-02",
+  "market": null,
+  "survey": {
+    "median_bp": 25,
+    "share_pct": 100,
+    "source": "Reuters poll of 93 economists, 30 Nov to 2 Dec"
+  },
+  "sources": [
+    "https://virginiabusiness.com/fed-to-raise-interest-rates-this-month-and-again-early-next-year/"
+  ],
+  "note": "Poll predates the 4 Dec payroll report. Market-implied probability not logged yet. 52 of 93 expect another hike after December.",
+  "recorded_at": "2026-12-06 08:30 ET"
+}
