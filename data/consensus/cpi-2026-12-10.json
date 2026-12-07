@@ -1,0 +1,16 @@
+{
+  "report": "cpi",
+  "release_date": "2026-12-10",
+  "ref": "2026-11",
+  "consensus": {
+    "core.chg_pct": 0.2,
+    "headline.chg_pct": 0.0
+  },
+  "consensus_source": "Trading Economics week-ahead, 2026-12-04 (economists expect; poll provider not named). A Hungarian OTP preview cites -0.1% m/m for headline, unconfirmed",
+  "sources": [
+    "https://tradingeconomics.com/articles/12042026175734.htm",
+    "https://www.otpbank.hu/globalmarkets/hu/hir/elemzes/heti-naptar-20261204"
+  ],
+  "not_found": false,
+  "recorded_at": "2026-12-07 11:10 ET"
+}

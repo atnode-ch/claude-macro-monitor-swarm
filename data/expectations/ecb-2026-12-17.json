@@ -1,0 +1,17 @@
+{
+  "bank": "ecb",
+  "meeting": "2026-12-17",
+  "as_of": "2026-11-12",
+  "market": null,
+  "survey": {
+    "median_bp": 25,
+    "share_pct": 100,
+    "source": "Reuters poll, 2026-11-12 (71 economists, fielded Nov 10-12)"
+  },
+  "sources": [
+    "https://www.fxstreet.com/news/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202",
+    "https://www.irishtimes.com/business/2026/11/15/markets-still-pricing-in-two-more-ecb-rate-hikes/"
+  ],
+  "note": "All 71 economists expect a 25bp hike to 2.75%; 25 see another in Q1 2027. No numeric market probability found; Irish Times (Nov 15) says markets price at least two more hikes.",
+  "recorded_at": "2026-12-07 11:10 ET"
+}

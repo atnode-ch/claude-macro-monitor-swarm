@@ -11,8 +11,8 @@
   "sources": [
     "https://virginiabusiness.com/fed-to-raise-interest-rates-this-month-and-again-early-next-year/"
   ],
-  "note": "No FedWatch reading after the 4 Dec payrolls found; last seen 76.8% for a 25bp hike on 6 Nov (stale, omitted). Poll: 52 of 93 see another hike after December.",
-  "recorded_at": "2026-12-06 05:32 ET",
+  "note": "No dated CME FedWatch reading after the 4 Dec payrolls found. Kalshi snapshots (undated) show about 91-94% for a 25bp hike, omitted. Poll: 52 of 93 see another hike after December.",
+  "recorded_at": "2026-12-07 11:10 ET",
   "history": [
     {
       "as_of": "2026-12-02",
@@ -30,6 +30,15 @@
         "probability_pct": 76.8,
         "source": "CME FedWatch, 2026-11-06 (after October payrolls; stale, predates the 4 Dec report)"
       },
+      "survey": {
+        "median_bp": 25,
+        "share_pct": 100,
+        "source": "Reuters poll of 93 economists, 30 Nov to 2 Dec"
+      }
+    },
+    {
+      "as_of": "2026-12-02",
+      "market": null,
       "survey": {
         "median_bp": 25,
         "share_pct": 100,
