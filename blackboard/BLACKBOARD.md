@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-07 11:10 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-07 17:08 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -139,10 +139,10 @@ This re-issue of the W49 edition adds the December UMich preliminary. November p
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-06 06:10 ET | 29.0 | ok |
-| Labor | 2026-12-06 06:10 ET | 29.0 | ok |
-| Growth & Activity | 2026-12-06 06:10 ET | 29.0 | ok |
-| Housing | 2026-12-06 06:10 ET | 29.0 | ok |
-| Sentiment & Surveys | 2026-12-06 06:10 ET | 29.0 | ok |
-| Central Banks & Policy | 2026-12-06 06:10 ET | 29.0 | ok |
-| Financial Conditions & Markets | 2026-12-06 06:10 ET | 29.0 | ok |
+| Inflation | 2026-12-06 06:10 ET | 35.0 | ok |
+| Labor | 2026-12-06 06:10 ET | 35.0 | ok |
+| Growth & Activity | 2026-12-06 06:10 ET | 35.0 | ok |
+| Housing | 2026-12-06 06:10 ET | 35.0 | ok |
+| Sentiment & Surveys | 2026-12-06 06:10 ET | 35.0 | ok |
+| Central Banks & Policy | 2026-12-06 06:10 ET | 35.0 | ok |
+| Financial Conditions & Markets | 2026-12-06 06:10 ET | 35.0 | ok |
