@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 20:46 ET",
+  "generated_at": "2026-12-08 01:04 ET",
   "cb_meetings": {
     "fed": [
       "2021-01-27",
@@ -521,6 +521,15 @@
       "name": "Existing Home Sales",
       "source": "estimate",
       "weekday": "Thu"
+    },
+    {
+      "date": "2027-01-22",
+      "time_et": "10:00",
+      "report": "umich",
+      "name": "UMich Consumer Sentiment (final)",
+      "source": "estimate",
+      "vintage": "final",
+      "weekday": "Fri"
     }
   ],
   "errors": []
