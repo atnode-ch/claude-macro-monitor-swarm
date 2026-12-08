@@ -118,7 +118,7 @@
       "unit": "pts",
       "chg_1d": 3.2,
       "chg_5d": -2.1,
-      "level_5d_ago": 23.81,
+      "level_5d_ago": 23.76,
       "base_date": "2026-11-27"
     },
     "usd_broad": {
@@ -133,5 +133,5 @@
     }
   },
   "issues": [],
-  "updated_at": "2026-12-08 01:04 ET"
+  "updated_at": "2026-12-08 18:26 ET"
 }

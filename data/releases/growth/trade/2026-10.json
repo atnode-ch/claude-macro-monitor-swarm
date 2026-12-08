@@ -1,0 +1,76 @@
+{
+  "domain": "growth",
+  "report": "trade",
+  "name": "Trade Balance",
+  "ref": "2026-10",
+  "tier": 3,
+  "detected_at": "2026-12-08 18:26 ET",
+  "source": "fred",
+  "source_url": "https://www.census.gov/foreign-trade/Press-Release/current_press_release/index.html",
+  "metrics": {
+    "balance_bn.level": -120.267,
+    "balance_bn.diff": -15.732
+  },
+  "prior": {
+    "balance_bn.level": -104.535,
+    "balance_bn.diff": 0.806
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2023-10-01",
+    "periods": 36,
+    "metrics": {
+      "balance_bn.level": {
+        "avg_3": -110.048,
+        "pct_rank": 6,
+        "min": -132.983,
+        "max": -37.376,
+        "last_as_low": "2025-03-01",
+        "last_as_high": "2026-09-01"
+      },
+      "balance_bn.diff": {
+        "avg_3": -10.48,
+        "pct_rank": 22,
+        "min": -27.855,
+        "max": 72.642,
+        "last_as_low": "2026-08-01",
+        "last_as_high": "2026-09-01"
+      }
+    }
+  },
+  "revisions": [
+    {
+      "ref": "2026-08",
+      "key": "balance_bn.level",
+      "old": -105.737,
+      "new": -105.341,
+      "latest": false
+    },
+    {
+      "ref": "2026-08",
+      "key": "balance_bn.diff",
+      "old": -12.911,
+      "new": -16.514,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "balance_bn.level",
+      "old": -105.047,
+      "new": -104.535,
+      "latest": true
+    },
+    {
+      "ref": "2026-09",
+      "key": "balance_bn.diff",
+      "old": 0.69,
+      "new": 0.806,
+      "latest": true
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 01:04 ET",
+  "generated_at": "2026-12-08 18:26 ET",
   "cb_meetings": {
     "fed": [
       "2021-01-27",
@@ -134,6 +134,15 @@
       "weekday": "Tue"
     },
     {
+      "date": "2026-12-01",
+      "time_et": "10:00",
+      "report": "jolts",
+      "name": "JOLTS",
+      "source": "official",
+      "summary": "Job Openings and Labor Turnover Survey",
+      "weekday": "Tue"
+    },
+    {
       "date": "2026-12-03",
       "time_et": "08:30",
       "report": "claims",
@@ -154,7 +163,8 @@
       "time_et": "08:30",
       "report": "nfp",
       "name": "Non-Farm Payrolls",
-      "source": "estimate",
+      "source": "official",
+      "summary": "Employment Situation",
       "weekday": "Fri"
     },
     {
@@ -166,14 +176,6 @@
       "poll_only": true,
       "vintage": "preliminary",
       "weekday": "Fri"
-    },
-    {
-      "date": "2026-12-07",
-      "time_et": "10:00",
-      "report": "jolts",
-      "name": "JOLTS",
-      "source": "estimate",
-      "weekday": "Mon"
     },
     {
       "date": "2026-12-07",

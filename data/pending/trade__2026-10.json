@@ -1,0 +1,9 @@
+{
+  "domain": "growth",
+  "report": "trade",
+  "ref": "2026-10",
+  "path": "data/releases/growth/trade/2026-10.json",
+  "needs_fetch": false,
+  "tier": 3,
+  "detected_at": "2026-12-08 18:26 ET"
+}
