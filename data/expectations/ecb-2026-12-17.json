@@ -14,14 +14,28 @@
   },
   "sources": [
     "https://www.marketpulse.com/markets/hawkish-ecb-minutes-reinforce-expectations-of-a-december-rate-hike/",
-    "https://www.fxstreet.com/news/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202"
+    "https://www.fxstreet.com/news/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202",
+    "https://www.fxstreet.com/news/european-central-bank-december-rate-hike-remains-highly-likely-rabobank-202612021528"
   ],
-  "note": "Hawkish October minutes lifted the OIS-implied odds of a 25bp hike to 2.75% to 94.4% (Nov 27); about 59bp of tightening priced by Oct 2027. All 71 economists polled expect the hike.",
-  "recorded_at": "2026-12-07 17:07 ET",
+  "note": "No newer probability found. OIS odds of a 25bp hike to 2.75% were 94.4% on Nov 27; Rabobank (Dec 2) still called it highly likely after softer November inflation. All 71 economists expect it.",
+  "recorded_at": "2026-12-08 11:08 ET",
   "history": [
     {
       "as_of": "2026-11-12",
       "market": null,
+      "survey": {
+        "median_bp": 25,
+        "share_pct": 100,
+        "source": "Reuters poll, 2026-11-12 (71 economists, fielded Nov 10-12)"
+      }
+    },
+    {
+      "as_of": "2026-11-27",
+      "market": {
+        "move_bp": 25,
+        "probability_pct": 94.4,
+        "source": "OIS-implied probability via Bloomberg WIRP, reported by MarketPulse, 2026-11-27"
+      },
       "survey": {
         "median_bp": 25,
         "share_pct": 100,

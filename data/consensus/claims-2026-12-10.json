@@ -2,9 +2,21 @@
   "report": "claims",
   "release_date": "2026-12-10",
   "ref": "2026-12-05",
-  "consensus": null,
-  "consensus_source": null,
-  "sources": [],
-  "not_found": true,
-  "recorded_at": "2026-12-07 11:10 ET"
+  "consensus": {
+    "initial.level": 190000
+  },
+  "consensus_source": "Dow Jones/WSJ economist survey (6 economists), Data Week Ahead, 2026-12-04",
+  "sources": [
+    "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
+  ],
+  "not_found": false,
+  "recorded_at": "2026-12-08 11:08 ET",
+  "history": [
+    {
+      "ref": "2026-12-05",
+      "consensus": null,
+      "consensus_source": null,
+      "recorded_at": "2026-12-07 11:10 ET"
+    }
+  ]
 }

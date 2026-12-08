@@ -5,7 +5,7 @@
   "market": {
     "move_bp": 25,
     "probability_pct": 94.6,
-    "source": "CME FedWatch, 2026-12-04 (CME video title and summary; page itself not fetched)"
+    "source": "CME FedWatch, 2026-12-04 (CME video title and summary; no newer figure found on 2026-12-08)"
   },
   "survey": {
     "median_bp": 25,
@@ -14,10 +14,11 @@
   },
   "sources": [
     "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html",
-    "https://virginiabusiness.com/fed-to-raise-interest-rates-this-month-and-again-early-next-year/"
+    "https://virginiabusiness.com/fed-to-raise-interest-rates-this-month-and-again-early-next-year/",
+    "https://www.kitco.com/news/off-the-wire/2026-12-02/fed-raise-interest-rates-month-and-again-early-next-year"
   ],
-  "note": "FedWatch hike odds 94.6% on 4 Dec, up from 76.8% on 6 Nov; about 5.4% priced for 50bp. November CPI is due the day after the decision.",
-  "recorded_at": "2026-12-07 17:07 ET",
+  "note": "FedWatch hike odds 94.6% on 4 Dec, up from 76.8% on 6 Nov. All 93 economists expect 25bp; 52 of 93 see another hike by end of March. November CPI is due the day after.",
+  "recorded_at": "2026-12-08 11:08 ET",
   "history": [
     {
       "as_of": "2026-12-02",
@@ -53,6 +54,19 @@
     {
       "as_of": "2026-12-02",
       "market": null,
+      "survey": {
+        "median_bp": 25,
+        "share_pct": 100,
+        "source": "Reuters poll of 93 economists, 30 Nov to 2 Dec"
+      }
+    },
+    {
+      "as_of": "2026-12-04",
+      "market": {
+        "move_bp": 25,
+        "probability_pct": 94.6,
+        "source": "CME FedWatch, 2026-12-04 (CME video title and summary; page itself not fetched)"
+      },
       "survey": {
         "median_bp": 25,
         "share_pct": 100,
