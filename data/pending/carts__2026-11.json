@@ -1,9 +1,0 @@
-{
-  "domain": "growth",
-  "report": "carts",
-  "ref": "2026-11",
-  "path": "data/releases/growth/carts/2026-11.json",
-  "needs_fetch": true,
-  "tier": 3,
-  "detected_at": "2026-12-07 20:46 ET"
-}

@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-07 20:46 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-07 20:47 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -38,14 +38,14 @@ _Rendered 2026-12-07 20:46 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Chicago Fed CARTS retail nowcast** | 2026-11 | _awaiting fetch_ |  |  |  | _pending analysis_ [source](https://www.chicagofed.org/research/data/carts/current-data) _(single-source, unconfirmed)_ |
+| **Chicago Fed CARTS retail nowcast** | 2026-11 | ex auto nominal mom 0.50 |  | unconfirmed |  | CARTS Nov ex-auto nominal +0.5% m/m preliminary (FRED CARTSPRELIM), unconfirmed, one source; Oct was 0.8% prelim, 1.0% final. Real m/m unconfirmed (FRED showed 1.2%, above nominal, so not used). A slower retail print than Oct; watch Census control group. [source](https://www.chicagofed.org/research/data/carts/current-data) |
 | **ISM Services PMI** | 2026-11 | pmi 55.8; new orders 61.9; prices paid 68.5; employment 48.9 |  | unconfirmed |  | ISM Services PMI 55.8 (54.5 in Oct), new orders 61.9 (55.9), prices 68.5 (73.0), employment 48.9 (51.4). Orders point to firm demand and easing prices, but employment slipped into contraction. No confirmed consensus. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
 | **ISM Manufacturing PMI** | 2026-11 | pmi 55.4; new orders 56.9; prices paid 70.2; employment 54.2 |  | unconfirmed |  | ISM mfg PMI 55.4 vs 55.5 in Oct, 11th month above 50. New orders 56.9 (55.5), employment 54.2 (52.4) point to firm GDP and payrolls. Prices paid 70.2 (75.2) eased but still rising. No consensus found. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
 | **Durable Goods** | 2026-10 | orders +0.2% m/m; core capex orders +1.2% m/m | orders +2.0% m/m; core capex orders +0.8% m/m | unconfirmed |  | Oct durable orders revised to +0.2% m/m (from 0.22% unrounded, 0.24% now) after +2.0%. Core capex orders revised up to +1.2% from 1.18%, after +0.8%. Revisions are small and keep business investment firming into Q4. No poll consensus found. [source](https://www.census.gov/manufacturing/m3/index.html) |
 | **Retail Sales** | 2026-10 | headline +0.2% m/m; headline 6.8% y/y; ex auto +0.2% m/m | headline +0.8% m/m; headline 6.6% y/y; ex auto +0.8% m/m | unconfirmed |  | Headline +0.21% m/m (prior +0.83%), ex-auto +0.21% (prior +0.82%): sharp slowdown, no consensus found. YoY 6.82% (prior 6.57%) still firm. Slower consumption input to Q4 GDP; CARTS +1.0% ex-auto pointed higher, so it diverged. [source](https://www.census.gov/retail/index.html) |
 | **Industrial Production** | 2026-10 | ip -0.4% m/m; ip 1.7% y/y; capacity util 76.8 | ip +0.7% m/m; ip 2.1% y/y; capacity util 76.8 | unconfirmed |  | Oct IP revised to -0.4% m/m (still a decline; prior month +0.7%), y/y cut to 1.7% from 2.15%, capacity utilization raised to 76.761 from 76.36. Level is revised up, the monthly drop is unchanged. Still soft versus ISM surveys. [source](https://www.federalreserve.gov/releases/g17/current/) |
 
-**Current stance:** Growth: Q3 GDP revised up to 4.3% SAAR from 3.4% advance (consensus 3.5%), vs Q2 2.2%; consumer spending revised to 4.2%. Demand strong. ISM services Nov 55.8 (Oct 54.5): new orders 61.9, prices paid 68.5 (73.0), but employment 48.9 is a payrolls risk. ISM manufacturing Nov 55.4, orders 56.9, employment 54.2. Oct IP fell 0.43% m/m, a soft hard-data gap vs surveys. Watch third estimate, IP, CARTS, retail control group, core capex, payrolls. _(updated 2026-12-06 03:07 ET)_
+**Current stance:** Growth: Q3 GDP revised up to 4.3% SAAR from 3.4% advance (consensus 3.5%), vs Q2 2.2%; consumer spending revised to 4.2%. Demand strong. ISM services Nov 55.8 (Oct 54.5): new orders 61.9, prices paid 68.5 (73.0), but employment 48.9 is a payrolls risk. ISM manufacturing Nov 55.4. Oct IP fell 0.43% m/m, a soft hard-data gap vs surveys. CARTS Nov nominal +0.5% (unconfirmed) points to cooler retail after Oct. Watch IP, retail control group, core capex, payrolls. _(updated 2026-12-07 20:47 ET)_
 
 ## Housing
 

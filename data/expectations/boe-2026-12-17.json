@@ -1,23 +1,23 @@
 {
   "bank": "boe",
   "meeting": "2026-12-17",
-  "as_of": "2026-11-13",
+  "as_of": "2026-12-07",
   "market": {
     "move_bp": 25,
-    "probability_pct": 80,
-    "source": "Finimize, undated post-5 Nov 2026 (Breeden comments): 'better than an 80% chance' of 4.25% on 17 Dec; unconfirmed, no SONIA/OIS source found"
+    "probability_pct": 85.8,
+    "source": "LSEG data cited by Reuters via Euronext, 2026-12-07: 85.8% chance of a BoE hike in December"
   },
   "survey": {
     "median_bp": 0,
     "share_pct": 98.5,
-    "source": "Reuters poll via MPA Magazine, 2026-11-13: 64 of 65 economists expect a hold on 17 Dec, hike in Feb 2027"
+    "source": "Reuters poll via MPA Magazine, 2026-11-13: 64 of 65 economists expect a hold on 17 Dec, hike in Feb 2027 (older than the market reading; UBS has since moved its hike call to Dec)"
   },
   "sources": [
-    "https://www.mpamag.com/uk/mortgage-industry/market-trends/heres-when-experts-think-the-boe-will-hike-rates-next/597402",
-    "https://finimize.com/content/bank-of-england-kept-the-door-open-to-another-rate-hike"
+    "https://live.euronext.com/en/financial-news/ubs-sees-bank-england-raising-rates-december-market-pressure-builds",
+    "https://www.mpamag.com/uk/mortgage-industry/market-trends/heres-when-experts-think-the-boe-will-hike-rates-next/597402"
   ],
-  "note": "Markets lean to a Dec hike (>80%, undated, secondary) while 64 of 65 Reuters-polled economists expect a hold. Breeden: further hike 'in play but not assured'. Both sources are secondary.",
-  "recorded_at": "2026-12-07 17:08 ET",
+  "note": "Market pricing for a Dec hike firmed to 85.8% (LSEG, 7 Dec); Breeden 1 Dec: hike 'in play but not assured'. UBS now calls Dec hike. Economist poll is from 13 Nov and may be stale.",
+  "recorded_at": "2026-12-07 20:47 ET",
   "history": [
     {
       "as_of": "2026-10-23",
@@ -26,6 +26,19 @@
         "median_bp": 0,
         "share_pct": null,
         "source": "BoE Market Participants Survey, fielded 21-23 Oct 2026, published 6 Nov 2026 (pre-dates the 5 Nov hike): mean probability Bank Rate 4.00% after 17 Dec 71.9%, 4.25% 19.5%, 3.75% 7.5%"
+      }
+    },
+    {
+      "as_of": "2026-11-13",
+      "market": {
+        "move_bp": 25,
+        "probability_pct": 80,
+        "source": "Finimize, undated post-5 Nov 2026 (Breeden comments): 'better than an 80% chance' of 4.25% on 17 Dec; unconfirmed, no SONIA/OIS source found"
+      },
+      "survey": {
+        "median_bp": 0,
+        "share_pct": 98.5,
+        "source": "Reuters poll via MPA Magazine, 2026-11-13: 64 of 65 economists expect a hold on 17 Dec, hike in Feb 2027"
       }
     }
   ]
