@@ -1,5 +1,12 @@
 {
-  "items": [],
+  "items": [
+    {
+      "report": "trade",
+      "ref": "2026-10",
+      "path": "data/releases/growth/trade/2026-10.json",
+      "alert": false
+    }
+  ],
   "freshness_alerted": [
     "trade:2026-12-08"
   ]

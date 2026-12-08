@@ -17,10 +17,10 @@
   },
   "verified": true,
   "consensus": null,
-  "consensus_source": null,
+  "consensus_source": "No full goods-and-services consensus found (only goods-only polls)",
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "October trade deficit widened 15.7bn to 120.3bn from 104.5bn (September revised from 105.0bn). Widest since 2025-03 (6th percentile of 3 years). Net exports drag on Q4 GDP after strong Q3. No consensus found.",
+  "status": "analysed",
   "context": {
     "window_from": "2023-10-01",
     "periods": 36,
@@ -72,5 +72,15 @@
       "new": 0.806,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-08 18:27 ET"
 }

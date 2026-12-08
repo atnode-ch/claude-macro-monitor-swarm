@@ -18,7 +18,7 @@
     "https://www.kitco.com/news/off-the-wire/2026-12-02/fed-raise-interest-rates-month-and-again-early-next-year"
   ],
   "note": "FedWatch hike odds 94.6% on 4 Dec, up from 76.8% on 6 Nov. All 93 economists expect 25bp; 52 of 93 see another hike by end of March. November CPI is due the day after.",
-  "recorded_at": "2026-12-08 17:07 ET",
+  "recorded_at": "2026-12-08 18:27 ET",
   "history": [
     {
       "as_of": "2026-12-02",
@@ -66,6 +66,19 @@
         "move_bp": 25,
         "probability_pct": 94.6,
         "source": "CME FedWatch, 2026-12-04 (CME video title and summary; page itself not fetched)"
+      },
+      "survey": {
+        "median_bp": 25,
+        "share_pct": 100,
+        "source": "Reuters poll of 93 economists, 30 Nov to 2 Dec"
+      }
+    },
+    {
+      "as_of": "2026-12-04",
+      "market": {
+        "move_bp": 25,
+        "probability_pct": 94.6,
+        "source": "CME FedWatch, 2026-12-04 (CME video title and summary; no newer figure found on 2026-12-08)"
       },
       "survey": {
         "median_bp": 25,
