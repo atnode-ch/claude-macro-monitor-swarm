@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-07 17:08 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-07 20:46 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -38,12 +38,12 @@ _Rendered 2026-12-07 17:08 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **Chicago Fed CARTS retail nowcast** | 2026-11 | _awaiting fetch_ |  |  |  | _pending analysis_ [source](https://www.chicagofed.org/research/data/carts/current-data) _(single-source, unconfirmed)_ |
 | **ISM Services PMI** | 2026-11 | pmi 55.8; new orders 61.9; prices paid 68.5; employment 48.9 |  | unconfirmed |  | ISM Services PMI 55.8 (54.5 in Oct), new orders 61.9 (55.9), prices 68.5 (73.0), employment 48.9 (51.4). Orders point to firm demand and easing prices, but employment slipped into contraction. No confirmed consensus. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
 | **ISM Manufacturing PMI** | 2026-11 | pmi 55.4; new orders 56.9; prices paid 70.2; employment 54.2 |  | unconfirmed |  | ISM mfg PMI 55.4 vs 55.5 in Oct, 11th month above 50. New orders 56.9 (55.5), employment 54.2 (52.4) point to firm GDP and payrolls. Prices paid 70.2 (75.2) eased but still rising. No consensus found. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
 | **Durable Goods** | 2026-10 | orders +0.2% m/m; core capex orders +1.2% m/m | orders +2.0% m/m; core capex orders +0.8% m/m | unconfirmed |  | Oct durable orders revised to +0.2% m/m (from 0.22% unrounded, 0.24% now) after +2.0%. Core capex orders revised up to +1.2% from 1.18%, after +0.8%. Revisions are small and keep business investment firming into Q4. No poll consensus found. [source](https://www.census.gov/manufacturing/m3/index.html) |
 | **Retail Sales** | 2026-10 | headline +0.2% m/m; headline 6.8% y/y; ex auto +0.2% m/m | headline +0.8% m/m; headline 6.6% y/y; ex auto +0.8% m/m | unconfirmed |  | Headline +0.21% m/m (prior +0.83%), ex-auto +0.21% (prior +0.82%): sharp slowdown, no consensus found. YoY 6.82% (prior 6.57%) still firm. Slower consumption input to Q4 GDP; CARTS +1.0% ex-auto pointed higher, so it diverged. [source](https://www.census.gov/retail/index.html) |
 | **Industrial Production** | 2026-10 | ip -0.4% m/m; ip 1.7% y/y; capacity util 76.8 | ip +0.7% m/m; ip 2.1% y/y; capacity util 76.8 | unconfirmed |  | Oct IP revised to -0.4% m/m (still a decline; prior month +0.7%), y/y cut to 1.7% from 2.15%, capacity utilization raised to 76.761 from 76.36. Level is revised up, the monthly drop is unchanged. Still soft versus ISM surveys. [source](https://www.federalreserve.gov/releases/g17/current/) |
-| **ISM Services PMI** | 2026-10 | pmi 54.5; new orders 55.9; prices paid 73.0; employment 51.4 |  | unconfirmed |  | ISM Services PMI 54.5 (54.9 in Sep), new orders 55.9 (59.8), employment 51.4 (50.1), prices 73.0 (74.0). Still expansion; orders cooled 3.9 pts, hiring improved, prices stay hot. No confirmed consensus. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
 
 **Current stance:** Growth: Q3 GDP revised up to 4.3% SAAR from 3.4% advance (consensus 3.5%), vs Q2 2.2%; consumer spending revised to 4.2%. Demand strong. ISM services Nov 55.8 (Oct 54.5): new orders 61.9, prices paid 68.5 (73.0), but employment 48.9 is a payrolls risk. ISM manufacturing Nov 55.4, orders 56.9, employment 54.2. Oct IP fell 0.43% m/m, a soft hard-data gap vs surveys. Watch third estimate, IP, CARTS, retail control group, core capex, payrolls. _(updated 2026-12-06 03:07 ET)_
 
@@ -107,23 +107,23 @@ _Rendered 2026-12-07 17:08 ET from data/. Do not edit by hand; edit data/ or rer
 
 **Current stance:** Financial conditions remain loose. The W47-W48 credit stress eased in W49: HY OAS fell to 3.51 from 3.72 and VIX to 19.26 from 26.36, while the 2y rose 21bp to 4.84 and 10y2y narrowed to 0.22. Last logged NFCI was -0.407 (tightening gradually, no zero cross). Multi-signal tightening is not aligned this week. CME FedWatch path unconfirmed (no current reading found). Would firm on HY back above 4.00 or NFCI toward zero; would fade if HY holds near 3.5. _(updated 2026-12-03 11:09 ET)_
 
-**Latest market levels** (as of 2026-12-03):
+**Latest market levels** (as of 2026-12-04):
 
 | Series | Level | 1d | 5d | Unit |
 |---|---|---|---|---|
-| ust_10y | 5.08 | +1 | +23 | bp |
-| ust_2y | 4.86 | +0 | +25 | bp |
-| ust_3m | 4.34 | +1 | +0 | bp |
-| curve_10y2y | 0.22 | +1 | -2 | bp |
-| curve_10y3m | 0.74 | +0 | +23 | bp |
-| hy_oas | 3.48 | +0 | -29 | bp |
-| ig_oas | 0.93 | -1 | -6 | bp |
-| be_5y5y | 2.11 | -2 | +0 | bp |
-| be_10y | 2.13 | -3 | +1 | bp |
-| real_10y | 2.95 | +4 | +22 | bp |
-| sofr | 3.93 | -6 | -2 | bp |
-| vix | 18.46 | +0 | -8 | pts |
-| usd_broad | 123.99 | -0 | +0 | pts |
+| ust_10y | 5.01 | -7 | +7 | bp |
+| ust_2y | 4.79 | -7 | +10 | bp |
+| ust_3m | 4.34 | +0 | -1 | bp |
+| curve_10y2y | 0.22 | +0 | -3 | bp |
+| curve_10y3m | 0.67 | -7 | +8 | bp |
+| hy_oas | 3.55 | +7 | -13 | bp |
+| ig_oas | 0.94 | +1 | -3 | bp |
+| be_5y5y | 2.10 | -1 | -4 | bp |
+| be_10y | 2.11 | -2 | -4 | bp |
+| real_10y | 2.90 | -5 | +11 | bp |
+| sofr | 3.91 | -2 | -7 | bp |
+| vix | 21.67 | +3 | -2 | pts |
+| usd_broad | 124.59 | -0 | +1 | pts |
 
 ## Macro Synthesis
 
@@ -139,10 +139,10 @@ This re-issue of the W49 edition adds the December UMich preliminary. November p
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-06 06:10 ET | 35.0 | ok |
-| Labor | 2026-12-06 06:10 ET | 35.0 | ok |
-| Growth & Activity | 2026-12-06 06:10 ET | 35.0 | ok |
-| Housing | 2026-12-06 06:10 ET | 35.0 | ok |
-| Sentiment & Surveys | 2026-12-06 06:10 ET | 35.0 | ok |
-| Central Banks & Policy | 2026-12-06 06:10 ET | 35.0 | ok |
-| Financial Conditions & Markets | 2026-12-06 06:10 ET | 35.0 | ok |
+| Inflation | 2026-12-07 20:46 ET | 0.0 | ok |
+| Labor | 2026-12-07 20:46 ET | 0.0 | ok |
+| Growth & Activity | 2026-12-07 20:46 ET | 0.0 | ok |
+| Housing | 2026-12-07 20:46 ET | 0.0 | ok |
+| Sentiment & Surveys | 2026-12-07 20:46 ET | 0.0 | ok |
+| Central Banks & Policy | 2026-12-07 20:46 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2026-12-07 20:46 ET | 0.0 | ok |

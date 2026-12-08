@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 06:10 ET",
+  "generated_at": "2026-12-07 20:46 ET",
   "cb_meetings": {
     "fed": [
       "2021-01-27",
@@ -134,15 +134,6 @@
       "weekday": "Tue"
     },
     {
-      "date": "2026-12-01",
-      "time_et": "10:00",
-      "report": "jolts",
-      "name": "JOLTS",
-      "source": "official",
-      "summary": "Job Openings and Labor Turnover Survey",
-      "weekday": "Tue"
-    },
-    {
       "date": "2026-12-03",
       "time_et": "08:30",
       "report": "claims",
@@ -163,8 +154,7 @@
       "time_et": "08:30",
       "report": "nfp",
       "name": "Non-Farm Payrolls",
-      "source": "official",
-      "summary": "Employment Situation",
+      "source": "estimate",
       "weekday": "Fri"
     },
     {
@@ -176,6 +166,14 @@
       "poll_only": true,
       "vintage": "preliminary",
       "weekday": "Fri"
+    },
+    {
+      "date": "2026-12-07",
+      "time_et": "10:00",
+      "report": "jolts",
+      "name": "JOLTS",
+      "source": "estimate",
+      "weekday": "Mon"
     },
     {
       "date": "2026-12-07",
@@ -507,6 +505,22 @@
       "name": "UK Labour Market (ONS)",
       "source": "estimate",
       "weekday": "Tue"
+    },
+    {
+      "date": "2027-01-21",
+      "time_et": "08:30",
+      "report": "claims",
+      "name": "Initial Jobless Claims",
+      "source": "estimate",
+      "weekday": "Thu"
+    },
+    {
+      "date": "2027-01-21",
+      "time_et": "10:00",
+      "report": "existing_home",
+      "name": "Existing Home Sales",
+      "source": "estimate",
+      "weekday": "Thu"
     }
   ],
   "errors": []
