@@ -18,14 +18,15 @@
     "dir": "docs",
     "slug": "macro-monitor"
   },
-  "slack": {
-    "channel_id": "YOUR_SLACK_CHANNEL_ID",
-    "channel_name": "#your-channel"
+  "chat": {
+    "_doc": "Google Chat space for alerts and the weekly summary, posted with the Google Chat connector (send_message).",
+    "conversation_id": "spaces/YOUR_SPACE_ID",
+    "space_name": "Your Space"
   },
   "timezone": "America/New_York",
   "routines": {
-    "release": {"name": "macro-release", "model": "sonnet"},
-    "strategist": {"name": "macro-strategist", "model": "opus"}
+    "release": {"name": "macro-release", "model": "sonnet", "label": "[Macro] Release check – weekdays 2x"},
+    "strategist": {"name": "macro-strategist", "model": "opus", "label": "[Macro] Strategist briefing – Fri"}
   },
   "secrets": {
     "_doc": "Names only. All are optional: BLS and FRED CSV work keyless. FRED_API_KEY adds the official FRED release calendar; BLS_API_KEY raises the BLS rate limit.",

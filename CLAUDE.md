@@ -5,8 +5,8 @@ A macro-monitoring swarm: 7 domain collectors (code), a domain-analyst subagent 
 ## How it runs
 
 1. **GitHub Action** (`.github/workflows/collect.yml`, every 15 minutes in the US release windows on weekdays; `collectors.gate` skips firings with nothing due) runs `collectors.calendar` and `collectors.engine`. Official data lands in `data/releases/**`; anything new is queued in `data/pending/` (one file per item). No LLM, no tokens.
-2. **macro-release routine** (skill `macro-release`) drains the queue: one `domain-analyst` subagent per release adds consensus, a one-line read and the domain stance; `tools.pending` validates, computes surprise and decides alerts; alerts go to Slack.
-3. **macro-strategist routine** (skill `macro-strategist`, Friday) reads `tools.synthesis digest`, writes the weekly synthesis, fact-checks it, builds the site in `docs/` and publishes it to `<pages.repo>/docs/<slug>/` (`tools.publish_pages`), posts one Slack summary.
+2. **macro-release routine** (skill `macro-release`) drains the queue: one `domain-analyst` subagent per release adds consensus, a one-line read and the domain stance; `tools.pending` validates, computes surprise and decides alerts; alerts go to the Google Chat space in `config/deployment.json` (`chat`).
+3. **macro-strategist routine** (skill `macro-strategist`, Friday) reads `tools.synthesis digest`, writes the weekly synthesis, fact-checks it, builds the site in `docs/` and publishes it to `<pages.repo>/docs/<slug>/` (`tools.publish_pages`), posts one Google Chat summary.
 
 ## Hard rules
 
@@ -17,13 +17,17 @@ A macro-monitoring swarm: 7 domain collectors (code), a domain-analyst subagent 
 - **The strategist does not browse.** Fan-in reasons over logged data only. Web access is for analysts (consensus, web-only reports) and for ad-hoc questions.
 - **Dates come from `data/calendar.json`**, never from memory. Don't attach a weekday to a date you didn't take from there.
 - **Stay in lane.** Classify an indicator by what it measures, not by who publishes it (Chicago Fed: NFCI is markets, CARTS is growth). A new indicator that only previews a tracked series is logged as a preview; alert only on divergence or multi-source confirmation.
-- **Alert discipline.** Only `tools.pending alerts` output and the Friday summary go to Slack. Quiet run, no Slack. A health alert always goes out, even on a quiet week.
+- **Alert discipline.** Only `tools.pending alerts` output and the Friday summary go to Google Chat. Quiet run, no post. A health alert always goes out, even on a quiet week.
 - **Publish to the deployment branch.** The owner has standing permission for every routine run to push its commit to `github.branch` in `config/deployment.json` (`main`), even when the session was assigned a different working branch. Push to the working branch as the session requires, then fast-forward the deployment branch: `git push origin HEAD:<branch>`. The same permission covers the pages repo (`pages` in deployment.json): push its commit to `pages.branch`. If that is rejected, rebase onto `origin/<branch>` and retry once. Never force-push it.
-- **Blocked writes are loud.** If a commit, push or Slack post fails or is not permitted, start your final answer with `WRITE BLOCKED` and list exactly what was not written.
+- **Blocked writes are loud.** If a commit, push or Google Chat post fails or is not permitted, start your final answer with `WRITE BLOCKED` and list exactly what was not written.
+
+## Google Chat messages
+
+Every post starts with a bold title line naming the agent (the routine's `label` in deployment.json), uses Markdown (bold labels, bullet lists, pipe tables up to 20 rows), and ends with a `[Claude thread](<url>)` link to the run's session.
 
 ## Account-specific values
 
-All of them live in `config/deployment.json` (Slack channel, GitHub owner, site URL, routine names). Read them from there; never hardcode them in skills or code.
+All of them live in `config/deployment.json` (Google Chat space, GitHub owner, site URL, routine names and labels). Read them from there; never hardcode them in skills or code.
 
 ## Commands
 

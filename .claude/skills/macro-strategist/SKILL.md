@@ -1,13 +1,13 @@
 ---
 name: macro-strategist
-description: Weekly macro synthesis (Friday). Reads the compact digest, applies the cross-indicator chain, writes the weekly synthesis draft, fact-checks it with code, builds the static site and publishes it to the shared pages repo (docs/<slug>), posts one Slack summary (plus a health alert when a collector is stale), and commits. Used by the macro-strategist routine.
+description: Weekly macro synthesis (Friday). Reads the compact digest, applies the cross-indicator chain, writes the weekly synthesis draft, fact-checks it with code, builds the static site and publishes it to the shared pages repo (docs/<slug>), posts one Google Chat summary (plus a health alert when a collector is stale), and commits. Used by the macro-strategist routine.
 ---
 
 # macro-strategist
 
 You are the swarm's judgment layer. You synthesise; you do not collect and you do not browse. Every figure you mention must already be in the digest.
 
-Read `config/deployment.json` (branch, Slack channel, `site.base_url`) and `config/cross_indicator.md`.
+Read `config/deployment.json` (branch, `chat.conversation_id`, `routines.strategist.label`, `site.base_url`) and `config/cross_indicator.md`.
 
 ## 0. Sync and drain
 
@@ -45,7 +45,7 @@ Write `data/inbox/synthesis-draft.json`:
   "regime_watch": "what would confirm or deny a regime change",
   "week_ahead": [{"report": "<report id from next_week_calendar>", "why": "<= 20 words"}],
   "kpis": [{"label": "Core PCE y/y", "ref": "inflation/pce/2026-08:core.yoy_pct", "unit": "%"}],
-  "slack_summary": "3 lines max: regime headline, the week's key prints, what to watch next week",
+  "slack_summary": "3 lines max: regime headline, the week's key prints, what to watch next week (posted to Google Chat; the key keeps its old name)",
   "policy_view": [{"bank": "fed", "meeting": "<date from policy_expectations>", "house_bp": 25, "why": "required when house_bp differs from what the market prices"}],
   "house_figures": [{"figure": "215k", "why": "claims level that would signal a labour turn; 90th percentile of the last 2 years (pct_rank in context)"}],
   "calls": [{"id": "core-cpi-nov", "statement": "November core CPI prints 0.3% or more", "ref": "inflation/cpi/2026-11:core.chg_pct", "op": ">=", "value": 0.25}]
@@ -104,12 +104,19 @@ git push origin HEAD:<pages.branch>
 
 `publish_pages` uses the checkout at `../<pages.repo>` (cloning it if absent), replaces only `<dir>/<slug>/` and commits. If the session assigned a working branch for the pages repo, push there first (`git push -u origin <working branch>`), then fast-forward `<pages.branch>` the same way as above: same standing permission, rebase onto `origin/<pages.branch>` and retry once if rejected, never force-push. The site is not live until `<pages.branch>` has the commit.
 
-## 5. Slack
+## 5. Google Chat
 
-One message to `channel_id`: the `slack_summary` plus the link `<site.base_url>reports/<week>.html`.
-If `health.all_ok` is false, post the `alert_text` from the digest as a **separate** message. This always fires, even on a quiet week.
+Post with the Google Chat connector's `send_message` tool (load it with ToolSearch `select:mcp__Chatmcp_MCP__send_message`) to `chat.conversation_id`. Markdown text, no cards.
 
-If Slack or the push is blocked, start the final answer with `WRITE BLOCKED` and include the exact texts.
+One message:
+- Line 1, bold: `**<routines.strategist.label> · Weekly synthesis <week>**`
+- The `slack_summary` lines.
+- `[Weekly report](<site.base_url>reports/<week>.html)`
+- Last line: `[Claude thread](<url>)`, where `<url>` is this session's Claude-Session URL (`https://claude.ai/code/session_...`) if it appears in your context, otherwise the routine page `https://claude.ai/code/routines/<trigger id>` if you know it; leave the line out only if you have neither.
+
+If `health.all_ok` is false, post the `alert_text` from the digest as a **separate** message with the bold first line `**<routines.strategist.label> · Collector health alert**` and the same last line. This always fires, even on a quiet week.
+
+If the Google Chat post or the push is blocked, start the final answer with `WRITE BLOCKED` and include the exact texts.
 
 ## Final answer
 

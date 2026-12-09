@@ -6,17 +6,17 @@ Ported from a Hyperagent swarm. Why it's built this way: [MIGRATION.md](MIGRATIO
 
 ```
 GitHub Action (weekdays, free)        Claude routines
-collectors -> data/releases/**  ───▶  macro-release (sonnet): analyst per release -> Slack alerts
-           -> data/pending/           macro-strategist (opus, Fri): synthesis -> site -> pages repo -> Slack
+collectors -> data/releases/**  ───▶  macro-release (sonnet): analyst per release -> Google Chat alerts
+           -> data/pending/           macro-strategist (opus, Fri): synthesis -> site -> pages repo -> Google Chat
 ```
 
 ## Set it up in any Claude Code account
 
 1. **Fork or copy** this repo into your GitHub account or org.
-2. **Configure:** copy `config/deployment.example.json` to `config/deployment.json` and fill in GitHub owner/repo/branch, Pages URL, Slack channel ID. That file holds every account-specific value; nothing else needs editing.
+2. **Configure:** copy `config/deployment.example.json` to `config/deployment.json` and fill in GitHub owner/repo/branch, Pages URL, Google Chat space ID. That file holds every account-specific value; nothing else needs editing.
 3. **GitHub:** enable Actions with read/write workflow permissions (Settings > Actions > General) In the pages repo named by `pages`, enable Pages from `docs/` on `pages.branch` (Settings > Pages); the site goes to `docs/<pages.slug>/` there.
 4. **Secrets (all optional):** `ROUTINE_FIRE_URL` + `ROUTINE_FIRE_TOKEN` let the Action start the release routine as soon as a release is collected (otherwise it waits for 11:07/17:07 ET). `FRED_API_KEY` adds the official FRED release calendar; `BLS_API_KEY` is unused by default. Data sources work without keys. Add them as Actions secrets.
-5. **Claude:** open the repo in Claude Code on the web (claude.ai/code) with an environment that can reach the internet, attach the **Slack** connector, then run:
+5. **Claude:** open the repo in Claude Code on the web (claude.ai/code) with an environment that can reach the internet, attach the **Google Chat** connector, then run:
 
    ```
    /swarm-setup
@@ -47,8 +47,8 @@ The values come from `pages` and `site.base_url` in `config/deployment.json` (`o
 | When | What | Cost |
 |---|---|---|
 | Weekdays every 15 min, 12:07-16:52 and 18:07-19:52 UTC, plus 21:17 UTC | `collect` Action: `collectors.gate` stops in seconds unless a calendar release is due or the last run is 4h old; otherwise calendar + collectors, commit data, fire the release routine | free |
-| Weekdays 11:07 and 17:07 ET (and when the Action fires it) | `macro-release` routine: exits early if nothing is pending; otherwise one Sonnet analyst per release, consensus for the next 3 days' releases, market pricing before CB meetings, Slack alerts (incl. missing releases) | small |
-| Friday 17:47 ET | `macro-strategist` routine (Opus): synthesis, fact-check, site, one Slack post | one session |
+| Weekdays 11:07 and 17:07 ET (and when the Action fires it) | `macro-release` routine: exits early if nothing is pending; otherwise one Sonnet analyst per release, consensus for the next 3 days' releases, market pricing before CB meetings, Google Chat alerts (incl. missing releases) | small |
+| Friday 17:47 ET | `macro-strategist` routine (Opus): synthesis, fact-check, site, one Google Chat post | one session |
 
 ## Layout
 

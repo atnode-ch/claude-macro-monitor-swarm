@@ -1,11 +1,11 @@
 ---
 name: macro-release
-description: Drain the macro release queue. For each newly collected release, run a domain-analyst subagent, validate and merge its output, re-render the blackboard, post the alerts that pass the gate to Slack, and commit. Used by the macro-release routine; safe to run by hand.
+description: Drain the macro release queue. For each newly collected release, run a domain-analyst subagent, validate and merge its output, re-render the blackboard, post the alerts that pass the gate to Google Chat, and commit. Used by the macro-release routine; safe to run by hand.
 ---
 
 # macro-release
 
-Read `config/deployment.json` first: `github.branch`, `slack.channel_id`.
+Read `config/deployment.json` first: `github.branch`, `chat.conversation_id`, `routines.release.label`.
 
 ## 0. Sync
 
@@ -17,7 +17,7 @@ python -m tools.consensus due
 python -m tools.pending health
 ```
 
-If all four `count`s are 0: answer `Quiet: nothing pending.` and stop. No commit, no Slack. This is the common case and must stay cheap. If only `tools.pending health` has a count, skip to step 4 (alerts) and step 5 (commit the outbox).
+If all four `count`s are 0: answer `Quiet: nothing pending.` and stop. No commit, no Chat post. This is the common case and must stay cheap. If only `tools.pending health` has a count, skip to step 4 (alerts) and step 5 (commit the outbox).
 
 Items with `kind: revision` are periods the agency revised after we analysed them (GDP second estimate, UMich final). They go through the same steps; the brief tells the analyst what changed.
 
@@ -39,7 +39,7 @@ For each item from `python -m tools.expectations due` (meetings in the next 10 d
 python -m tools.expectations brief <bank> <meeting>
 ```
 
-Spawn the `domain-analyst` subagent with that packet (prefix: "Context packet:"). It writes `data/inbox/expectations-<bank>-<meeting>.json`. Merge with `python -m tools.expectations apply <file>`; on `ok: false`, send the errors back once. No Slack for these.
+Spawn the `domain-analyst` subagent with that packet (prefix: "Context packet:"). It writes `data/inbox/expectations-<bank>-<meeting>.json`. Merge with `python -m tools.expectations apply <file>`; on `ok: false`, send the errors back once. No Chat post for these.
 
 ## 1c. Consensus before release day
 
@@ -49,7 +49,7 @@ For each item from `python -m tools.consensus due` (calendar releases in the nex
 python -m tools.consensus brief <report> <release_date>
 ```
 
-Spawn the `domain-analyst` with that packet. It writes `data/inbox/consensus-<report>-<release_date>.json`; merge with `python -m tools.consensus apply <file>` (send errors back once). A `not_found` result is saved and retried after 20 hours. No Slack. When the release arrives, its brief carries `preloaded_consensus`, so the release analyst doesn't have to search on the day.
+Spawn the `domain-analyst` with that packet. It writes `data/inbox/consensus-<report>-<release_date>.json`; merge with `python -m tools.consensus apply <file>` (send errors back once). A `not_found` result is saved and retried after 20 hours. No Chat post. When the release arrives, its brief carries `preloaded_consensus`, so the release analyst doesn't have to search on the day.
 
 ## 2. Merge
 
@@ -75,7 +75,7 @@ python -m tools.render_blackboard
 python -m tools.pending alerts
 ```
 
-`messages` also carries a one-off "Missing release" line for any calendar release that is overdue and not ingested (the freshness check), even when nothing else is pending. Post each entry of `messages` as its own message to `channel_id` with the Slack connector's send-message tool. Text verbatim. If the Slack connector isn't attached or the post fails, don't retry in a loop: keep the outbox (skip step 5's `--clear`) and report `WRITE BLOCKED` with the exact texts.
+`messages` also carries a one-off "Missing release" line for any calendar release that is overdue and not ingested (the freshness check), even when nothing else is pending. Post each entry of `messages` as its own message to `conversation_id` with the Google Chat connector's `send_message` tool (load it with ToolSearch `select:mcp__Chatmcp_MCP__send_message`; Markdown text, no cards). Each entry already starts with a bold title line naming this agent (`routines.release.label`) and the release. Post the text verbatim, then add one last line `[Claude thread](<url>)`, where `<url>` is this session's Claude-Session URL (`https://claude.ai/code/session_...`) if it appears in your context, otherwise the routine page `https://claude.ai/code/routines/<trigger id>` if you know it; leave the line out only if you have neither. If the Google Chat connector isn't attached or the post fails, don't retry in a loop: keep the outbox (skip step 5's `--clear`) and report `WRITE BLOCKED` with the exact texts.
 
 When all posts succeeded:
 

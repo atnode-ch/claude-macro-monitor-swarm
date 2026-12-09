@@ -18,14 +18,15 @@
     "dir": "docs",
     "slug": "macro-monitor"
   },
-  "slack": {
-    "channel_id": "C0B8B76L7NH",
-    "channel_name": "#hyper-asset-monitoring"
+  "chat": {
+    "_doc": "Google Chat space for alerts and the weekly summary, posted with the Google Chat connector (send_message).",
+    "conversation_id": "spaces/AAQAPEb7-M8",
+    "space_name": "F-Agent"
   },
   "timezone": "America/New_York",
   "routines": {
-    "release": {"name": "macro-release", "model": "sonnet"},
-    "strategist": {"name": "macro-strategist", "model": "opus"}
+    "release": {"name": "macro-release", "model": "sonnet", "label": "[Macro] Release check – weekdays 2x"},
+    "strategist": {"name": "macro-strategist", "model": "opus", "label": "[Macro] Strategist briefing – Fri"}
   },
   "secrets": {
     "optional": ["FRED_API_KEY", "BLS_API_KEY"]

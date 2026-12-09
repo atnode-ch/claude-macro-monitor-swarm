@@ -168,7 +168,8 @@ def cmd_apply(path):
 def alert_text(rec):
     _, rep = C.report_index()[rec["report"]]
     freq = rep.get("freq", "monthly")
-    head = f"*{rec['name']}* ({rec['ref']})"
+    label = C.deployment().get("routines", {}).get("release", {}).get("label", "Macro release")
+    head = f"**{label} · {rec['name']} ({rec['ref']})**"
     lines = [f"{head}: {store.fmt_metrics(rec.get('metrics'), freq, limit=4)}"]
     if rec.get("consensus"):
         cons = "; ".join(store.fmt_metric(k, v, freq) for k, v in rec["consensus"].items())
@@ -188,14 +189,14 @@ def alert_text(rec):
     if rec.get("read"):
         lines.append(rec["read"])
     if rec.get("source_url"):
-        lines.append(f"<{rec['source_url']}|source>")
+        lines.append(f"[Source]({rec['source_url']})")
     if not rec.get("verified", True):
         lines.append("_Figures from a single web source: unconfirmed._")
     return "\n".join(lines)
 
 
 def _missing_release_alert(ob):
-    """One Slack line per expected release that never arrived (freshness
+    """One alert line per expected release that never arrived (freshness
     check), sent once per release. W49's missing GDP estimate went unnoticed
     for 9 days."""
     from collectors import freshness
@@ -206,7 +207,8 @@ def _missing_release_alert(ob):
         return None, []
     lines = [f"{m['name']} was due {m['date']} {m.get('time_et') or ''} ({m['source']} date) and has not been ingested; "
              f"last seen {m['last_seen'] or 'never'}." for m in new]
-    return "*Missing release*\n" + "\n".join(lines), [f"{m['report']}:{m['date']}" for m in new]
+    label = C.deployment().get("routines", {}).get("release", {}).get("label", "Macro release")
+    return f"**{label} · Missing release**\n" + "\n".join(lines), [f"{m['report']}:{m['date']}" for m in new]
 
 
 def cmd_alerts(clear=False):
@@ -219,7 +221,7 @@ def cmd_alerts(clear=False):
     if miss_text:
         texts.append(miss_text)
     dep = C.deployment()
-    print(json.dumps({"channel_id": dep["slack"]["channel_id"], "messages": texts,
+    print(json.dumps({"conversation_id": dep["chat"]["conversation_id"], "messages": texts,
                       "applied": len(ob["items"])}, indent=2, ensure_ascii=False))
     if clear:
         keep = (ob.get("freshness_alerted", []) + miss_keys)[-200:]

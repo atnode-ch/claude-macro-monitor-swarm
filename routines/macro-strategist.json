@@ -6,7 +6,7 @@
   "cron": "CRON_TZ=America/New_York 47 17 * * 5",
   "fires_into": "new_session",
   "connectors": [
-    "Slack"
+    "Google Chat"
   ],
   "prompt": "Run the macro-strategist skill in this repository for this week. Follow CLAUDE.md.",
   "why_this_schedule": "Friday 17:47 ET: after the last collector run (16:15 ET) and the 17:07 release drain.",
