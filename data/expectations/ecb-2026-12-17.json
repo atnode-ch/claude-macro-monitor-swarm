@@ -14,15 +14,27 @@
   },
   "sources": [
     "https://www.marketpulse.com/markets/hawkish-ecb-minutes-reinforce-expectations-of-a-december-rate-hike/",
-    "https://www.fxstreet.com/news/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202",
-    "https://investinglive.com/central-banks/ecb-hike-probably-necessary-in-december-with-inflation-at-3-7-says-moulin"
+    "https://www.fxstreet.com/news/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202"
   ],
-  "note": "No newer probability or poll found on Dec 9. OIS 94.4% for a 25bp hike on Nov 27; Moulin said a December hike is probably necessary. 46 of 71 economists see 2.75% as the peak.",
-  "recorded_at": "2026-12-09 11:08 ET",
+  "note": "No newer probability or poll found on Dec 9. OIS 94.4% for a 25bp hike on Nov 27 after hawkish October minutes; 46 of 71 economists see 2.75% as the peak.",
+  "recorded_at": "2026-12-09 17:07 ET",
   "history": [
     {
       "as_of": "2026-11-12",
       "market": null,
+      "survey": {
+        "median_bp": 25,
+        "share_pct": 100,
+        "source": "Reuters poll, 2026-11-12 (71 economists, fielded Nov 10-12)"
+      }
+    },
+    {
+      "as_of": "2026-11-27",
+      "market": {
+        "move_bp": 25,
+        "probability_pct": 94.4,
+        "source": "OIS-implied probability via Bloomberg WIRP, reported by MarketPulse, 2026-11-27"
+      },
       "survey": {
         "median_bp": 25,
         "share_pct": 100,
