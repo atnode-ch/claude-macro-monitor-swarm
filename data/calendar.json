@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 21:49 ET",
+  "generated_at": "2026-12-10 04:47 ET",
   "cb_meetings": {
     "fed": [
       "2021-01-27",
@@ -99,24 +99,6 @@
     ]
   },
   "events": [
-    {
-      "date": "2026-11-25",
-      "time_et": "08:30",
-      "report": "gdp",
-      "name": "GDP (real, SAAR)",
-      "source": "official",
-      "summary": "GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-      "weekday": "Wed"
-    },
-    {
-      "date": "2026-11-25",
-      "time_et": "08:30",
-      "report": "pce",
-      "name": "PCE price index",
-      "source": "official",
-      "summary": "Personal Income and Outlays, October 2026",
-      "weekday": "Wed"
-    },
     {
       "date": "2026-11-26",
       "time_et": "08:30",
