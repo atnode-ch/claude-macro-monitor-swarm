@@ -19,8 +19,8 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "Existing home sales fell 6.2% to 3.49M SAAR from a revised 3.72M (Oct was 3.75M), the lowest in the 12-month history logged here. No consensus found. Closings lag the 7.4% mortgage rate rise; affordability stress and a residential investment drag, negative for builders and REITs.",
+  "status": "analysed",
   "context": {
     "window_from": "2025-11-01",
     "periods": 12,
@@ -58,5 +58,15 @@
       "new": -6.297,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-09 21:50 ET"
 }

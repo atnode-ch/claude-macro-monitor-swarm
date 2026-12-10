@@ -5,6 +5,18 @@
       "ref": "2026-10",
       "path": "data/releases/growth/trade/2026-10.json",
       "alert": false
+    },
+    {
+      "report": "nfci",
+      "ref": "2026-12-04",
+      "path": "data/releases/markets/nfci/2026-12-04.json",
+      "alert": false
+    },
+    {
+      "report": "existing_home",
+      "ref": "2026-11",
+      "path": "data/releases/housing/existing_home/2026-11.json",
+      "alert": false
     }
   ],
   "freshness_alerted": [

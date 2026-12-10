@@ -23,8 +23,8 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "NFCI -0.422 (prior -0.423), up 0.001, a pause after the earlier weekly rises. ANFCI -0.455. Still loose, no zero cross, no consensus exists. Prior weeks were revised down 0.006 to 0.016 in level. Immaterial alone.",
+  "status": "analysed",
   "context": {
     "window_from": "2024-12-06",
     "periods": 104,
@@ -141,5 +141,17 @@
       "new": 0.002,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.chicagofed.org/research/data/nfci/current-data"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-09 21:50 ET"
 }

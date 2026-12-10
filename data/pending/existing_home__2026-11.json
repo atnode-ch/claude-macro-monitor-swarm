@@ -1,9 +1,0 @@
-{
-  "domain": "housing",
-  "report": "existing_home",
-  "ref": "2026-11",
-  "path": "data/releases/housing/existing_home/2026-11.json",
-  "needs_fetch": false,
-  "tier": 3,
-  "detected_at": "2026-12-09 21:49 ET"
-}
