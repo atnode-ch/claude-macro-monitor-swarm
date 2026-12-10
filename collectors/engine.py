@@ -428,8 +428,10 @@ def collect_decision(domain, rep, now, rstate, seed, cal_data):
         s = C.fred_csv(rep["rate_id"])
         after = _value_at(s, md + timedelta(days=1)) or _value_at(s, md)
         before = _value_at(s, md - timedelta(days=1))
-        if after and after[0] < md:
-            after = None  # series not updated past the meeting yet; retry next run
+        if after and after[0] <= md:
+            # FRED carries the old target on the meeting day itself; the new one is
+            # dated the day after. Wait for an observation past the meeting.
+            after = None
         if after is None:
             return None
         metrics["rate.level"] = after[1]
