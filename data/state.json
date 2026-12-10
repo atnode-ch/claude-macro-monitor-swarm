@@ -106,26 +106,25 @@
       "last_ref": "2026-11"
     },
     "fomc": {
-      "last_checked": "2026-12-09 21:49 ET",
-      "last_ref": "2026-12-09",
-      "last_detected": "2026-12-09 21:49 ET"
+      "last_checked": "2026-12-10 00:46 ET",
+      "last_ref": "2026-10-28"
     },
     "ecb": {
-      "last_checked": "2026-12-09 21:49 ET",
+      "last_checked": "2026-12-10 00:46 ET",
       "last_ref": "2026-10-29"
     },
     "boe": {
       "last_rate": 4.0,
-      "last_checked": "2026-12-09 21:49 ET",
+      "last_checked": "2026-12-10 00:46 ET",
       "last_ref": "2026-11-05"
     },
     "ez_hicp": {
-      "last_checked": "2026-12-09 21:49 ET",
+      "last_checked": "2026-12-10 00:46 ET",
       "last_ref": "2026-10",
       "last_detected": "2026-12-06 03:04 ET"
     },
     "ez_gdp": {
-      "last_checked": "2026-12-09 21:49 ET",
+      "last_checked": "2026-12-10 00:46 ET",
       "last_ref": "2026-Q3",
       "last_detected": "2026-12-06 03:04 ET"
     },
@@ -165,8 +164,8 @@
       "last_success": "2026-12-09 21:49 ET"
     },
     "policy": {
-      "last_run": "2026-12-09 21:49 ET",
-      "last_success": "2026-12-09 21:49 ET"
+      "last_run": "2026-12-10 00:46 ET",
+      "last_success": "2026-12-10 00:46 ET"
     },
     "markets": {
       "last_run": "2026-12-09 21:49 ET",

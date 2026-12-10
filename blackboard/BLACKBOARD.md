@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-09 21:50 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-10 00:46 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -83,14 +83,14 @@ _Rendered 2026-12-09 21:50 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **FOMC decision** | 2026-12-09 | rate 4.00%; rate +0bp; rate lower 3.75% | rate 4.00% | unconfirmed |  | Fed held at 3.75-4.00% (0bp change) per the collector, unchanged from 2026-10-28. Vote, tone and SEP median could not be confirmed: the statement page fetch contradicted the collector (reported a hike, 12-0), so it was discarded. No consensus found. [source](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
 | **Eurozone HICP** | 2026-10 | headline +0.5% m/m; headline 4.0% y/y | headline +0.6% m/m; headline 3.8% y/y | headline 4.0% y/y | headline.yoy_pct +0 | HICP yoy 4.01% vs 4.0% consensus (unconfirmed, in line) and 3.76% prior; m/m 0.45% vs 0.62% prior. Energy-led, core flash 2.5% unchanged. Keeps a December ECB hike live: hawkish EUR and bunds, pressure on equities. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 | **Eurozone GDP** | 2026-Q3 | real gdp +0.4% q/q; real gdp 1.3% y/y | real gdp +0.6% q/q; real gdp 1.2% y/y | real gdp +0.2% q/q; real gdp 1.1% y/y | real_gdp.chg_pct +0.2, real_gdp.yoy_pct +0.2 | Euro-area Q3 GDP +0.41% q/q vs 0.2% consensus, slower than 0.65% prior; y/y 1.28% vs 1.1% expected, up from 1.19%. Resilient growth gives the ECB room to hike if HICP stays high; mildly EUR supportive. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 | **BoE decision** | 2026-11-05 | rate 4.00%; rate +25bp | rate 3.75% | unconfirmed |  | BoE hiked 25bp to 4.0% from 3.75%, 8-1 with Mann wanting 50bp. Guidance conditional, not on a pre-set path. Hawkish for GBP and gilts. Vote from BoE page only, unconfirmed by a second source. [source](https://www.bankofengland.co.uk/monetary-policy) |
 | **ECB decision** | 2026-10-29 | rate 2.50%; rate +0bp | rate 2.50% | rate 2.50%; rate +0bp | rate.level +0, rate.change_bp +0 | ECB held the deposit rate at 2.50% (0bp), in line with the Reuters poll hold call. 64 of 73 economists in that poll expect a 25bp hike in December; guidance wording unconfirmed. Hold with hike bias is EUR-supportive. [source](https://www.ecb.europa.eu/press/govcdec/html/index.en.html) |
 | **FOMC decision** | 2026-10-28 | rate 4.00%; rate +0bp; rate lower 3.75% | rate 4.00% | rate +0bp | rate.change_bp +0 | Fed held at 3.75-4.00% (0bp), in line with consensus, but 2 of 12 voters dissented for a 25bp hike. Statement says inflation remains elevated. Hawkish hold: supports USD and yields, a risk for equities and gold. No SEP at this meeting. [source](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
+| **Eurozone HICP** | 2026-09 | headline +0.6% m/m; headline 3.8% y/y | headline +0.4% m/m; headline 3.2% y/y | headline 3.6% y/y | headline.yoy_pct +0.2 | HICP yoy 3.75% vs 3.6% consensus (unconfirmed) and 3.23% prior, a 3-year high led by energy. Core 2.5% was in line. Hawkish for ECB path and EUR, bunds; adds pressure on equities. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 
-**Current stance:** Policy stance is hawkish-leaning. The Fed held at 3.75-4.00% on 2026-12-09 (collector data); vote, tone and SEP unconfirmed. In October it held 10-2 with both dissenters favouring a hike. The ECB held at 2.50% on 2026-10-29; tone and vote unconfirmed. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1, unconfirmed by a second source. Euro-area HICP at 4.01% yoy and Q3 GDP of 0.41% q/q keep a December ECB hike in play. Softer inflation or lower energy would ease the view. _(updated 2026-12-09 21:50 ET)_
+**Current stance:** Policy stance is hawkish-leaning. The Fed held at 3.75-4.00% on 2026-10-28 with a 10-2 vote, both dissenters favouring a hike. The ECB held at 2.50% on 2026-10-29; tone and vote unconfirmed. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1, vote unconfirmed by a second source. October euro-area HICP at 4.01% yoy (in line, energy-led, core flash 2.5%) and Q3 GDP of 0.41% q/q keep a December ECB hike in play. Softer inflation or lower energy would ease the view. _(updated 2026-11-18 17:08 ET)_
 
 ## Financial Conditions & Markets
 
@@ -139,10 +139,10 @@ This re-issue of the W49 edition adds the December UMich preliminary. November p
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-09 21:49 ET | 0.0 | ok |
-| Labor | 2026-12-09 21:49 ET | 0.0 | ok |
-| Growth & Activity | 2026-12-09 21:49 ET | 0.0 | ok |
-| Housing | 2026-12-09 21:49 ET | 0.0 | ok |
-| Sentiment & Surveys | 2026-12-09 21:49 ET | 0.0 | ok |
-| Central Banks & Policy | 2026-12-09 21:49 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2026-12-09 21:49 ET | 0.0 | ok |
+| Inflation | 2026-12-09 21:49 ET | 3.0 | ok |
+| Labor | 2026-12-09 21:49 ET | 3.0 | ok |
+| Growth & Activity | 2026-12-09 21:49 ET | 3.0 | ok |
+| Housing | 2026-12-09 21:49 ET | 3.0 | ok |
+| Sentiment & Surveys | 2026-12-09 21:49 ET | 3.0 | ok |
+| Central Banks & Policy | 2026-12-09 21:49 ET | 3.0 | ok |
+| Financial Conditions & Markets | 2026-12-09 21:49 ET | 3.0 | ok |

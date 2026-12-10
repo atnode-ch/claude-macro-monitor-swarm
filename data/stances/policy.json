@@ -1,13 +1,7 @@
 {
   "domain": "policy",
-  "stance": "Policy stance is hawkish-leaning. The Fed held at 3.75-4.00% on 2026-12-09 (collector data); vote, tone and SEP unconfirmed. In October it held 10-2 with both dissenters favouring a hike. The ECB held at 2.50% on 2026-10-29; tone and vote unconfirmed. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1, unconfirmed by a second source. Euro-area HICP at 4.01% yoy and Q3 GDP of 0.41% q/q keep a December ECB hike in play. Softer inflation or lower energy would ease the view.",
-  "updated_at": "2026-12-09 21:50 ET",
-  "from": "fomc 2026-12-09",
-  "history": [
-    {
-      "stance": "Policy stance is hawkish-leaning. The Fed held at 3.75-4.00% on 2026-10-28 with a 10-2 vote, both dissenters favouring a hike. The ECB held at 2.50% on 2026-10-29; tone and vote unconfirmed. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1, vote unconfirmed by a second source. October euro-area HICP at 4.01% yoy (in line, energy-led, core flash 2.5%) and Q3 GDP of 0.41% q/q keep a December ECB hike in play. Softer inflation or lower energy would ease the view.",
-      "updated_at": "2026-11-18 17:08 ET",
-      "from": "ez_hicp 2026-10"
-    }
-  ]
+  "stance": "Policy stance is hawkish-leaning. The Fed held at 3.75-4.00% on 2026-10-28 with a 10-2 vote, both dissenters favouring a hike. The ECB held at 2.50% on 2026-10-29; tone and vote unconfirmed. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1, vote unconfirmed by a second source. October euro-area HICP at 4.01% yoy (in line, energy-led, core flash 2.5%) and Q3 GDP of 0.41% q/q keep a December ECB hike in play. Softer inflation or lower energy would ease the view.",
+  "updated_at": "2026-11-18 17:08 ET",
+  "from": "ez_hicp 2026-10",
+  "history": []
 }
