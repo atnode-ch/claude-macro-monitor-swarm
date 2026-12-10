@@ -1,6 +1,8 @@
 {
   "items": [],
   "freshness_alerted": [
-    "trade:2026-12-08"
+    "trade:2026-12-08",
+    "fomc:2026-12-09",
+    "cpi:2026-12-10"
   ]
 }
