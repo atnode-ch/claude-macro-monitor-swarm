@@ -1,0 +1,9 @@
+{
+  "domain": "markets",
+  "report": "nfci",
+  "ref": "2026-12-04",
+  "path": "data/releases/markets/nfci/2026-12-04.json",
+  "needs_fetch": false,
+  "tier": 3,
+  "detected_at": "2026-12-09 21:49 ET"
+}

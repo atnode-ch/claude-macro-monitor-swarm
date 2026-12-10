@@ -1,0 +1,62 @@
+{
+  "domain": "housing",
+  "report": "existing_home",
+  "name": "Existing Home Sales",
+  "ref": "2026-11",
+  "tier": 3,
+  "detected_at": "2026-12-09 21:49 ET",
+  "source": "fred",
+  "source_url": "https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales",
+  "metrics": {
+    "sales_m.level": 3.49,
+    "sales_m.chg_pct": -6.183
+  },
+  "prior": {
+    "sales_m.level": 3.72,
+    "sales_m.chg_pct": -6.297
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2025-11-01",
+    "periods": 12,
+    "metrics": {
+      "sales_m.level": {
+        "avg_3": 3.727,
+        "pct_rank": 0,
+        "min": 3.49,
+        "max": 4.27,
+        "last_as_low": "lowest since at least 2025-11-01",
+        "last_as_high": "2026-10-01"
+      },
+      "sales_m.chg_pct": {
+        "avg_3": -3.821,
+        "pct_rank": 9,
+        "min": -6.297,
+        "max": 4.401,
+        "last_as_low": "2026-10-01",
+        "last_as_high": "2026-09-01"
+      }
+    }
+  },
+  "revisions": [
+    {
+      "ref": "2026-10",
+      "key": "sales_m.level",
+      "old": 3.75,
+      "new": 3.72,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "sales_m.chg_pct",
+      "old": -5.542,
+      "new": -6.297,
+      "latest": true
+    }
+  ]
+}

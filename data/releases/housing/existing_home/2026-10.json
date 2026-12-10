@@ -8,8 +8,8 @@
   "source": "fred",
   "source_url": "https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales",
   "metrics": {
-    "sales_m.level": 3.75,
-    "sales_m.chg_pct": -5.542
+    "sales_m.level": 3.72,
+    "sales_m.chg_pct": -6.297
   },
   "prior": {
     "sales_m.level": 3.97,
@@ -30,5 +30,16 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-11-12 17:09 ET"
+  "analysed_at": "2026-11-12 17:09 ET",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-09 21:49 ET",
+      "vintage": null,
+      "metrics": {
+        "sales_m.level": 3.75,
+        "sales_m.chg_pct": -5.542
+      }
+    }
+  ],
+  "revised_at": "2026-12-09 21:49 ET"
 }

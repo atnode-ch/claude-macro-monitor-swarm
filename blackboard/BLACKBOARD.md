@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-09 17:07 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-09 21:49 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -53,12 +53,12 @@ _Rendered 2026-12-09 17:07 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **Existing Home Sales** | 2026-11 | sales 3.49m; sales -6.2% m/m | sales 3.72m; sales -6.3% m/m |  |  | _pending analysis_ [source](https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales) |
 | **New Home Sales** | 2026-10 | sales 701k; sales +14.2% m/m | sales 614k; sales -9.7% m/m | unconfirmed |  | New home sales rose 14.2% to 701k SAAR in October from a revised 614k (September first printed 676k). No consensus found. Contract signings rebounded, but the gain is off a downward-revised base and the level is only 3.7% above the first September print. [source](https://www.census.gov/construction/nrs/index.html) |
 | **Housing Starts & Building Permits** | 2026-10 | starts 1,309k; starts +9.9% m/m; permits 1,297k; permits -7.2% m/m | starts 1,191k; starts -7.0% m/m; permits 1,398k; permits -0.4% m/m | unconfirmed |  | October permits revised up to 1,297k from 1,295k, a 7.2% drop from 1,398k (was -7.4%). Starts unchanged at 1,309k, up 9.9%. The revision is minor; permits still lead starts lower. No consensus found. [source](https://www.census.gov/construction/nrc/index.html) |
-| **Existing Home Sales** | 2026-10 | sales 3.75m; sales -5.5% m/m | sales 3.97m; sales +1.0% m/m | unconfirmed |  | Existing home sales fell 5.5% to 3.75M SAAR from a revised 3.97M. No consensus found. Closings lag, so this reflects the Aug/Sep rate rise to near 7.4%. Confirms affordability stress and a residential investment drag; negative for builders and REITs. [source](https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales) |
+| **Existing Home Sales** | 2026-10 | sales 3.72m; sales -6.3% m/m | sales 3.97m; sales +1.0% m/m | unconfirmed |  | Existing home sales fell 5.5% to 3.75M SAAR from a revised 3.97M. No consensus found. Closings lag, so this reflects the Aug/Sep rate rise to near 7.4%. Confirms affordability stress and a residential investment drag; negative for builders and REITs. [source](https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales) |
 | **New Home Sales** | 2026-09 | sales 614k; sales -9.7% m/m | sales 680k; sales +5.1% m/m | unconfirmed |  | New home sales were 676k SAAR in September, down 0.6% from 680k after +5.1% in the prior period. No consensus found. A flat print at this level on a leading contract series does not confirm further deterioration but shows no recovery. [source](https://www.census.gov/construction/nrs/index.html) |
 | **Housing Starts & Building Permits** | 2026-09 | starts 1,191k; starts -7.0% m/m; permits 1,398k; permits -0.4% m/m | starts 1,288k; starts -5.9% m/m; permits 1,403k; permits -2.1% m/m | unconfirmed |  | September starts fell 5.2% to 1,221k SAAR, a second straight drop (prior -5.9%). Permits slipped 0.2% to 1,400k, so the leading series is steady. No consensus found. Weak starts signal a residential investment drag in Q3 GDP. [source](https://www.census.gov/construction/nrc/index.html) |
-| **Existing Home Sales** | 2026-09 | sales 3.97m; sales +1.0% m/m | sales 3.93m; sales -3.2% m/m | sales 3.95m | sales_m.level +0.04 | Existing home sales rose 1.5% to 3.99M SAAR, about 0.04M above the 3.95M consensus. Closings lag, and 30-year rates near 7.4% point to weaker Oct and Nov prints. Mild support for builders and REITs, limited GDP lift. [source](https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales) |
 
 **Current stance:** Housing is weak at a low level, with a tentative stabilisation signal. New home sales rose 14.2% to 701k SAAR in October, but from a September revised down to 614k from 676k. October starts rebounded 9.9% to 1,309k, while permits fell 7.2% to 1,297k (revised from 1,295k), below the 1,350k warning level, so the starts bounce is likely to fade. Existing sales were 3.75M with mortgage rates near 7.4%. Residential investment stays a GDP drag. Another print above 700k would ease the concern; view is provisional. _(updated 2026-12-06 03:07 ET)_
 
@@ -83,12 +83,12 @@ _Rendered 2026-12-09 17:07 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **FOMC decision** | 2026-12-09 | rate 4.00%; rate +0bp; rate lower 3.75% | rate 4.00% |  |  | _pending analysis_ [source](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
 | **Eurozone HICP** | 2026-10 | headline +0.5% m/m; headline 4.0% y/y | headline +0.6% m/m; headline 3.8% y/y | headline 4.0% y/y | headline.yoy_pct +0 | HICP yoy 4.01% vs 4.0% consensus (unconfirmed, in line) and 3.76% prior; m/m 0.45% vs 0.62% prior. Energy-led, core flash 2.5% unchanged. Keeps a December ECB hike live: hawkish EUR and bunds, pressure on equities. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 | **Eurozone GDP** | 2026-Q3 | real gdp +0.4% q/q; real gdp 1.3% y/y | real gdp +0.6% q/q; real gdp 1.2% y/y | real gdp +0.2% q/q; real gdp 1.1% y/y | real_gdp.chg_pct +0.2, real_gdp.yoy_pct +0.2 | Euro-area Q3 GDP +0.41% q/q vs 0.2% consensus, slower than 0.65% prior; y/y 1.28% vs 1.1% expected, up from 1.19%. Resilient growth gives the ECB room to hike if HICP stays high; mildly EUR supportive. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 | **BoE decision** | 2026-11-05 | rate 4.00%; rate +25bp | rate 3.75% | unconfirmed |  | BoE hiked 25bp to 4.0% from 3.75%, 8-1 with Mann wanting 50bp. Guidance conditional, not on a pre-set path. Hawkish for GBP and gilts. Vote from BoE page only, unconfirmed by a second source. [source](https://www.bankofengland.co.uk/monetary-policy) |
 | **ECB decision** | 2026-10-29 | rate 2.50%; rate +0bp | rate 2.50% | rate 2.50%; rate +0bp | rate.level +0, rate.change_bp +0 | ECB held the deposit rate at 2.50% (0bp), in line with the Reuters poll hold call. 64 of 73 economists in that poll expect a 25bp hike in December; guidance wording unconfirmed. Hold with hike bias is EUR-supportive. [source](https://www.ecb.europa.eu/press/govcdec/html/index.en.html) |
 | **FOMC decision** | 2026-10-28 | rate 4.00%; rate +0bp; rate lower 3.75% | rate 4.00% | rate +0bp | rate.change_bp +0 | Fed held at 3.75-4.00% (0bp), in line with consensus, but 2 of 12 voters dissented for a 25bp hike. Statement says inflation remains elevated. Hawkish hold: supports USD and yields, a risk for equities and gold. No SEP at this meeting. [source](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
-| **Eurozone HICP** | 2026-09 | headline +0.6% m/m; headline 3.8% y/y | headline +0.4% m/m; headline 3.2% y/y | headline 3.6% y/y | headline.yoy_pct +0.2 | HICP yoy 3.75% vs 3.6% consensus (unconfirmed) and 3.23% prior, a 3-year high led by energy. Core 2.5% was in line. Hawkish for ECB path and EUR, bunds; adds pressure on equities. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 
 **Current stance:** Policy stance is hawkish-leaning. The Fed held at 3.75-4.00% on 2026-10-28 with a 10-2 vote, both dissenters favouring a hike. The ECB held at 2.50% on 2026-10-29; tone and vote unconfirmed. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1, vote unconfirmed by a second source. October euro-area HICP at 4.01% yoy (in line, energy-led, core flash 2.5%) and Q3 GDP of 0.41% q/q keep a December ECB hike in play. Softer inflation or lower energy would ease the view. _(updated 2026-11-18 17:08 ET)_
 
@@ -98,31 +98,31 @@ _Rendered 2026-12-09 17:07 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **Chicago Fed NFCI** | 2026-12-04 | nfci -0.42; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg | nfci -0.42; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg |  |  | _pending analysis_ [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W49 | ust_2y +21bp over 5d (level 4.84) |  | unconfirmed |  | 2y +21bp to 4.84 (W48 4.63), above the 18bp trigger; 10y 5.06 (+15bp). HY OAS 3.51 (-21bp from 3.72), VIX 19.26 (26.36): credit stress unwinds as yields rise. 10y2y 0.22 (0.28). FedWatch path unconfirmed. [source](https://fred.stlouisfed.org/) |
-| **Chicago Fed NFCI** | 2026-11-27 | nfci -0.41; nfci +0.01 chg; anfci -0.43; anfci +0.01 chg | nfci -0.42; nfci +0.01 chg; anfci -0.44; anfci +0.01 chg | unconfirmed |  | NFCI -0.407 (prior -0.420, revised from -0.444 logged), up 0.013. ANFCI -0.428. Still loose, no zero cross, no consensus exists. Third weekly rise in four; tightening continues but is immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
+| **Chicago Fed NFCI** | 2026-11-27 | nfci -0.42; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg | nfci -0.42; nfci +0.01 chg; anfci -0.44; anfci +0.01 chg | unconfirmed |  | NFCI -0.407 (prior -0.420, revised from -0.444 logged), up 0.013. ANFCI -0.428. Still loose, no zero cross, no consensus exists. Third weekly rise in four; tightening continues but is immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W48 | hy_oas +29bp over 5d (level 3.72) |  | unconfirmed |  | HY OAS 3.72 (+29bp over 5d, W47 3.52), above the 25bp threshold; VIX 26.36 (28.44). 2y 4.63 (-13bp), 10y 4.91 (-13bp), 10y2y flat at 0.28, 10y3m 0.55 (0.70). Credit stress persists as yields fall. [source](https://fred.stlouisfed.org/) |
-| **Chicago Fed NFCI** | 2026-11-20 | nfci -0.42; nfci +0.01 chg; anfci -0.44; anfci +0.01 chg | nfci -0.45; nfci +0.01 chg; anfci -0.45; anfci +0.00 chg | unconfirmed |  | NFCI -0.444 (prior -0.450, revised from -0.478 logged), up 0.006. ANFCI -0.443. Still loose, no zero cross, no consensus exists. Mild tightening begins to echo the W47 HY and VIX move; immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
+| **Chicago Fed NFCI** | 2026-11-20 | nfci -0.43; nfci +0.01 chg; anfci -0.46; anfci +0.00 chg | nfci -0.45; nfci +0.01 chg; anfci -0.45; anfci +0.00 chg | unconfirmed |  | NFCI -0.444 (prior -0.450, revised from -0.478 logged), up 0.006. ANFCI -0.443. Still loose, no zero cross, no consensus exists. Mild tightening begins to echo the W47 HY and VIX move; immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W47 | hy_oas +32bp over 5d (level 3.52) |  | unconfirmed |  | HY OAS +32bp to 3.52 (W46 3.20), above the 25bp threshold, and VIX 18.7 to 28.44. 2y -10bp to 4.76, 10y -6bp to 5.04, 10y2y 0.28 (0.24). Credit stress now joins the rates move; NFCI still needed. [source](https://fred.stlouisfed.org/) |
-| **Chicago Fed NFCI** | 2026-11-13 | nfci -0.43; nfci +0.01 chg; anfci -0.46; anfci +0.01 chg | nfci -0.47; nfci -0.00 chg; anfci -0.49; anfci -0.01 chg | unconfirmed |  | NFCI -0.478 (prior -0.473), down 0.005, a small easing after the earlier run of weekly rises. ANFCI -0.502. Well below zero, no zero cross, no consensus exists. Immaterial alone; no HY or curve data in this print. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 
 **Current stance:** Financial conditions remain loose. The W47-W48 credit stress eased in W49: HY OAS fell to 3.51 from 3.72 and VIX to 19.26 from 26.36, while the 2y rose 21bp to 4.84 and 10y2y narrowed to 0.22. Last logged NFCI was -0.407 (tightening gradually, no zero cross). Multi-signal tightening is not aligned this week. CME FedWatch path unconfirmed (no current reading found). Would firm on HY back above 4.00 or NFCI toward zero; would fade if HY holds near 3.5. _(updated 2026-12-03 11:09 ET)_
 
-**Latest market levels** (as of 2026-12-04):
+**Latest market levels** (as of 2026-12-08):
 
 | Series | Level | 1d | 5d | Unit |
 |---|---|---|---|---|
-| ust_10y | 5.01 | -7 | +7 | bp |
-| ust_2y | 4.79 | -7 | +10 | bp |
-| ust_3m | 4.34 | +0 | -1 | bp |
-| curve_10y2y | 0.22 | +0 | -3 | bp |
-| curve_10y3m | 0.67 | -7 | +8 | bp |
-| hy_oas | 3.55 | +7 | -13 | bp |
-| ig_oas | 0.94 | +1 | -3 | bp |
-| be_5y5y | 2.10 | -1 | -4 | bp |
-| be_10y | 2.11 | -2 | -4 | bp |
-| real_10y | 2.90 | -5 | +11 | bp |
-| sofr | 3.91 | -2 | -7 | bp |
-| vix | 21.67 | +3 | -2 | pts |
+| ust_10y | 5.01 | +0 | -5 | bp |
+| ust_2y | 4.83 | +4 | -1 | bp |
+| ust_3m | 4.37 | +0 | +5 | bp |
+| curve_10y2y | 0.18 | -4 | -4 | bp |
+| curve_10y3m | 0.64 | +0 | -10 | bp |
+| hy_oas | 3.60 | -3 | +9 | bp |
+| ig_oas | 0.95 | -1 | +0 | bp |
+| be_5y5y | 2.13 | +0 | -3 | bp |
+| be_10y | 2.13 | +1 | -5 | bp |
+| real_10y | 2.88 | -1 | +0 | bp |
+| sofr | 3.91 | +0 | -11 | bp |
+| vix | 21.83 | -1 | +3 | pts |
 | usd_broad | 124.59 | -0 | +1 | pts |
 
 ## Macro Synthesis
@@ -139,10 +139,10 @@ This re-issue of the W49 edition adds the December UMich preliminary. November p
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-08 22:38 ET | 18.5 | ok |
-| Labor | 2026-12-08 22:38 ET | 18.5 | ok |
-| Growth & Activity | 2026-12-08 22:38 ET | 18.5 | ok |
-| Housing | 2026-12-08 22:38 ET | 18.5 | ok |
-| Sentiment & Surveys | 2026-12-08 22:38 ET | 18.5 | ok |
-| Central Banks & Policy | 2026-12-08 22:38 ET | 18.5 | ok |
-| Financial Conditions & Markets | 2026-12-08 22:38 ET | 18.5 | ok |
+| Inflation | 2026-12-09 21:49 ET | 0.0 | ok |
+| Labor | 2026-12-09 21:49 ET | 0.0 | ok |
+| Growth & Activity | 2026-12-09 21:49 ET | 0.0 | ok |
+| Housing | 2026-12-09 21:49 ET | 0.0 | ok |
+| Sentiment & Surveys | 2026-12-09 21:49 ET | 0.0 | ok |
+| Central Banks & Policy | 2026-12-09 21:49 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2026-12-09 21:49 ET | 0.0 | ok |
