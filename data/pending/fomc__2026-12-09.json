@@ -1,9 +1,0 @@
-{
-  "domain": "policy",
-  "report": "fomc",
-  "ref": "2026-12-09",
-  "path": "data/releases/policy/fomc/2026-12-09.json",
-  "needs_fetch": true,
-  "tier": 1,
-  "detected_at": "2026-12-09 21:49 ET"
-}
