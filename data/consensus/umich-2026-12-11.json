@@ -3,16 +3,22 @@
   "release_date": "2026-12-11",
   "ref": "2026-12",
   "consensus": null,
-  "consensus_source": "No poll found for the 2026-12-11 release as of 2026-12-09 (one search; results were prior years only).",
+  "consensus_source": "No poll found for the 2026-12-11 release as of 2026-12-10 (two searches). Results covered only the 55.7 preliminary (published 2026-12-04, vs 53.0 expected) and prior years.",
   "sources": [],
   "not_found": true,
-  "recorded_at": "2026-12-09 11:08 ET",
+  "recorded_at": "2026-12-10 11:08 ET",
   "history": [
     {
       "ref": "2026-12",
       "consensus": null,
       "consensus_source": "No poll found for the 2026-12-11 release. The December preliminary (55.7) was already published 2026-12-04.",
       "recorded_at": "2026-12-08 11:08 ET"
+    },
+    {
+      "ref": "2026-12",
+      "consensus": null,
+      "consensus_source": "No poll found for the 2026-12-11 release as of 2026-12-09 (one search; results were prior years only).",
+      "recorded_at": "2026-12-09 11:08 ET"
     }
   ]
 }
