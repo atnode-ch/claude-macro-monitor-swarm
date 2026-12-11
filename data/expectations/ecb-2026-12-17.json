@@ -1,7 +1,7 @@
 {
   "bank": "ecb",
   "meeting": "2026-12-17",
-  "as_of": "2026-11-27",
+  "as_of": "2026-12-09",
   "market": {
     "move_bp": 25,
     "probability_pct": 94.4,
@@ -10,18 +10,31 @@
   "survey": {
     "median_bp": 25,
     "share_pct": 100,
-    "source": "Reuters poll, 2026-11-12 (71 economists, fielded Nov 10-12)"
+    "source": "Reuters poll, 2026-12-09 (73 economists, fielded Dec 7-9)"
   },
   "sources": [
     "https://www.marketpulse.com/markets/hawkish-ecb-minutes-reinforce-expectations-of-a-december-rate-hike/",
-    "https://www.fxstreet.com/news/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202"
+    "https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403"
   ],
-  "note": "No newer OIS reading or poll found on Dec 10. Nov 24 Nordea comment (FXStreet) called the December hike almost fully priced. Pricing unchanged from the 2026-11-27 record.",
-  "recorded_at": "2026-12-10 11:08 ET",
+  "note": "Reuters poll Dec 9: all 73 expect hike to 2.75%; 38 of 73 now see another 25bp to 3.00% by end-March 2027. OIS reading is from Nov 27, no newer found.",
+  "recorded_at": "2026-12-11 00:51 ET",
   "history": [
     {
       "as_of": "2026-11-12",
       "market": null,
+      "survey": {
+        "median_bp": 25,
+        "share_pct": 100,
+        "source": "Reuters poll, 2026-11-12 (71 economists, fielded Nov 10-12)"
+      }
+    },
+    {
+      "as_of": "2026-11-27",
+      "market": {
+        "move_bp": 25,
+        "probability_pct": 94.4,
+        "source": "OIS-implied probability via Bloomberg WIRP, reported by MarketPulse, 2026-11-27"
+      },
       "survey": {
         "median_bp": 25,
         "share_pct": 100,

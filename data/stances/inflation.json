@@ -1,6 +1,13 @@
 {
   "domain": "inflation",
-  "stance": "Inflation is hot, with monthly momentum easing at the margin. October core PCE rose 0.29% m/m (prior 0.33%) but y/y rose to 3.26% from 3.14%, 1.26pp above the 2% target. Headline PCE 3.85% y/y. October CPI core was 0.30% m/m and PPI core 0.33%, so the pipeline is consistent. Cuts stay pushed back. A softer view needs core m/m near 0.2% to 0.25% across CPI, PPI and PCE. October consensus figures are unconfirmed.",
-  "updated_at": "2026-11-26 11:09 ET",
-  "from": "pce 2026-10"
+  "stance": "Inflation is hot but monthly momentum is easing. November CPI core rose 0.2% m/m (Oct 0.3%), in line with consensus; headline -0.1% m/m, y/y 3.7%, core y/y 2.9%. October core PCE was 0.29% m/m, 3.26% y/y, 1.26pp above the 2% target (headline PCE). Core m/m near 0.2% across CPI, PPI and PCE would support a softer view; one in-line CPI is not enough. Consensus figures are from a non-named poll and unconfirmed.",
+  "updated_at": "2026-12-11 00:51 ET",
+  "from": "cpi 2026-11",
+  "history": [
+    {
+      "stance": "Inflation is hot, with monthly momentum easing at the margin. October core PCE rose 0.29% m/m (prior 0.33%) but y/y rose to 3.26% from 3.14%, 1.26pp above the 2% target. Headline PCE 3.85% y/y. October CPI core was 0.30% m/m and PPI core 0.33%, so the pipeline is consistent. Cuts stay pushed back. A softer view needs core m/m near 0.2% to 0.25% across CPI, PPI and PCE. October consensus figures are unconfirmed.",
+      "updated_at": "2026-11-26 11:09 ET",
+      "from": "pce 2026-10"
+    }
+  ]
 }

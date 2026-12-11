@@ -22,11 +22,15 @@
     "continuing.diff": 26000.0
   },
   "verified": true,
-  "consensus": null,
-  "consensus_source": null,
-  "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "consensus": {
+    "initial.level": 190000
+  },
+  "consensus_source": "Dow Jones/WSJ economist survey (6 economists), Data Week Ahead, 2026-12-04",
+  "surprise": {
+    "initial.level": 3000.0
+  },
+  "read": "Initial claims 193k, +12k from 181k, 3k above the 190k consensus. 4-week average 191.75k is the lowest in the 2024-12 window. Continuing 1.661M (week to 11-28), prior revised down to 1.661M from 1.73M. No turn signal.",
+  "status": "analysed",
   "context": {
     "window_from": "2024-12-07",
     "periods": 104,
@@ -105,5 +109,15 @@
       "new": -51000.0,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": []
+  },
+  "analysed_at": "2026-12-11 00:51 ET"
 }

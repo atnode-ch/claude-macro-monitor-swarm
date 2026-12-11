@@ -20,11 +20,17 @@
     "core.yoy_pct": null
   },
   "verified": true,
-  "consensus": null,
-  "consensus_source": null,
-  "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "consensus": {
+    "core.chg_pct": 0.2,
+    "headline.chg_pct": 0.0
+  },
+  "consensus_source": "Trading Economics week-ahead, 2026-12-04 (economists expect; poll provider not named). A Hungarian OTP preview cites -0.1% m/m for headline, unconfirmed",
+  "surprise": {
+    "core.chg_pct": 0.0,
+    "headline.chg_pct": -0.1
+  },
+  "read": "Core CPI 0.2% m/m, in line with 0.2% consensus and down from 0.3% in Oct; headline -0.1% vs 0.0% consensus. Y/y: headline 3.7%, core 2.9% (Sep core 2.6%). Mildly dovish on momentum, but core y/y is still rising.",
+  "status": "analysed",
   "context": {
     "window_from": "2023-10-01",
     "periods": 36,
@@ -62,5 +68,18 @@
         "last_as_high": "2025-09-01"
       }
     }
-  }
+  },
+  "fields": null,
+  "sources": [
+    "https://tradingeconomics.com/articles/12042026175734.htm",
+    "https://www.otpbank.hu/globalmarkets/hu/hir/elemzes/heti-naptar-20261204"
+  ],
+  "alert": {
+    "alert": true,
+    "material": false,
+    "reasons": [
+      "tier-1 release"
+    ]
+  },
+  "analysed_at": "2026-12-11 00:51 ET"
 }
