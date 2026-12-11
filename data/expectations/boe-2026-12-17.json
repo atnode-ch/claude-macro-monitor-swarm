@@ -10,15 +10,13 @@
   "survey": {
     "median_bp": 0,
     "share_pct": 98.5,
-    "source": "Reuters poll via MPA Magazine, 2026-11-13: 64 of 65 economists expect a hold on 17 Dec, hike in Feb 2027 (investinglive, 2026-12-07, still says almost every economist expects a hold)"
+    "source": "Reuters poll via MPA Magazine, 2026-11-13: 64 of 65 economists expect a hold on 17 Dec"
   },
   "sources": [
-    "https://live.euronext.com/en/financial-news/ubs-sees-bank-england-raising-rates-december-market-pressure-builds",
-    "https://www.mpamag.com/uk/mortgage-industry/market-trends/heres-when-experts-think-the-boe-will-hike-rates-next/597402",
     "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/"
   ],
-  "note": "No newer dated pricing than 7 Dec found on 11 Dec. Markets price a Dec hike (85.8%, LSEG); Reuters poll (13 Nov) expects a hold and a Feb 2027 hike. Poll may be stale.",
-  "recorded_at": "2026-12-11 11:09 ET",
+  "note": "No pricing newer than 2026-12-07 found. Markets still price a hike (about 80-86%) while the Reuters poll expects a hold, with the next hike in February.",
+  "recorded_at": "2026-12-11 17:08 ET",
   "history": [
     {
       "as_of": "2026-10-23",
@@ -53,6 +51,19 @@
         "median_bp": 0,
         "share_pct": 98.5,
         "source": "Reuters poll via MPA Magazine, 2026-11-13: 64 of 65 economists expect a hold on 17 Dec, hike in Feb 2027 (older than the market reading; UBS has since moved its hike call to Dec)"
+      }
+    },
+    {
+      "as_of": "2026-12-07",
+      "market": {
+        "move_bp": 25,
+        "probability_pct": 85.8,
+        "source": "LSEG data cited by Reuters via Euronext, 2026-12-07: 85.8% chance of a BoE hike in December"
+      },
+      "survey": {
+        "median_bp": 0,
+        "share_pct": 98.5,
+        "source": "Reuters poll via MPA Magazine, 2026-11-13: 64 of 65 economists expect a hold on 17 Dec, hike in Feb 2027 (investinglive, 2026-12-07, still says almost every economist expects a hold)"
       }
     },
     {
