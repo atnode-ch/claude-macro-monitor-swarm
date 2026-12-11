@@ -45,7 +45,11 @@
       "ref": "inflation/cpi/2026-11:core.chg_pct",
       "op": ">=",
       "value": 0.25,
-      "outcome": null
+      "outcome": {
+        "actual": 0.245,
+        "right": false,
+        "scored_at": "2026-12-11 17:47 ET"
+      }
     },
     {
       "week": "2026-W49",
@@ -67,6 +71,67 @@
       "ref": "labor/claims/2026-12-05:initial_4wk.level",
       "op": "<",
       "value": 215000,
+      "outcome": {
+        "actual": 191750.0,
+        "right": true,
+        "scored_at": "2026-12-11 17:47 ET"
+      }
+    },
+    {
+      "week": "2026-W50",
+      "kind": "policy",
+      "key": "ecb:2026-12-17",
+      "made_at": "2026-12-11 17:48 ET",
+      "bank": "ecb",
+      "meeting": "2026-12-17",
+      "house_bp": 25,
+      "market_bp": 25,
+      "why": "Same as market pricing and the survey: HICP well above target and growth resilient.",
+      "outcome": null
+    },
+    {
+      "week": "2026-W50",
+      "kind": "policy",
+      "key": "boe:2026-12-17",
+      "made_at": "2026-12-11 17:48 ET",
+      "bank": "boe",
+      "meeting": "2026-12-17",
+      "house_bp": 25,
+      "market_bp": 25,
+      "why": "Same as market pricing, which is more recent than the November poll; cooler UK pay is the risk.",
+      "outcome": null
+    },
+    {
+      "week": "2026-W50",
+      "kind": "metric",
+      "key": "core-ppi-nov",
+      "made_at": "2026-12-11 17:48 ET",
+      "statement": "November core PPI rises 0.3% m/m or more",
+      "ref": "inflation/ppi/2026-11:core.chg_pct",
+      "op": ">=",
+      "value": 0.25,
+      "outcome": null
+    },
+    {
+      "week": "2026-W50",
+      "kind": "metric",
+      "key": "claims-4wk-dec12",
+      "made_at": "2026-12-11 17:48 ET",
+      "statement": "4-week claims average stays below 215,000 in the week to 12 December",
+      "ref": "labor/claims/2026-12-12:initial_4wk.level",
+      "op": "<",
+      "value": 215000,
+      "outcome": null
+    },
+    {
+      "week": "2026-W50",
+      "kind": "metric",
+      "key": "retail-exauto-nov",
+      "made_at": "2026-12-11 17:48 ET",
+      "statement": "November retail sales ex-autos rise 0.3% m/m or more",
+      "ref": "growth/retail/2026-11:ex_auto.chg_pct",
+      "op": ">=",
+      "value": 0.25,
       "outcome": null
     }
   ]

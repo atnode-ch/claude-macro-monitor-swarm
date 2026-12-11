@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-11 17:08 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-11 17:48 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -127,22 +127,22 @@ _Rendered 2026-12-11 17:08 ET from data/. Do not edit by hand; edit data/ or rer
 
 ## Macro Synthesis
 
-**2026-W49: Hot economy, softer jobs: payrolls -6k after downward revisions, against ISM above 55, Q3 GDP at 4.3% and core PCE at 3.3% y/y**
+**2026-W50: Hot economy, cooler core CPI: November core CPI eased to 0.2% m/m while claims stay low and ISM stays above 55; the FOMC outcome is not in the data**
 
-This re-issue of the W49 edition adds the December UMich preliminary. November payrolls fell 6k, and BLS revised September to +3k and October to +144k, so the 3-month average is 47k. ISM Services employment slipped to 48.9. Other labour data were firmer: unemployment fell to 4.0%, initial claims fell to 181,000 and October openings rose to 7,739k. Demand is strong: ISM Manufacturing 55.4, ISM Services 55.8 and Q3 GDP revised up to 4.3% SAAR. Consumer sentiment rose to 55.7 in the December preliminary, with 1y inflation expectations down to 3.5%. Core PCE is 3.3% y/y. Market figures run to 3 December and do not include the reaction to the payroll report or the UMich release. For next week's FOMC, the Reuters poll and older FedWatch pricing both point to a hike. Our call matches.
+November core CPI rose +0.2% m/m, in line with consensus and below October's pace; headline fell 0.1%. Core CPI is still 2.9% y/y and core PCE 3.3%, so one softer month does not change the inflation view. Labour data were quiet: initial claims were 193,000 and the 4-week average 191,750, far from a turn. The main gap is policy: the December FOMC decision was due this week but has not been ingested, so the Fed outcome is unconfirmed and the policy domain is not current. Market figures end on 9 December, before the CPI release, so the market reaction to CPI is not in the figures yet. Our November core CPI call was wrong: we expected 0.3% or more. Next week centres on the ECB and BoE decisions, both priced for hikes, plus November PPI and retail sales.
 
-**Regime watch:** The hot-economy regime still has more support than not, but its labour leg is now the weak point, and credit no longer supports a slowdown call. A labour turn becomes more likely if the 4-week claims average moves toward 215,000, continuing claims pass 1.8M or December payrolls are negative again. With core inflation still at +0.3% m/m on CPI, that would be the dual-mandate dilemma. The turn becomes less likely if December payrolls are positive and claims stay near current levels. The UMich rebound and lower 1y expectations lean slightly toward the soft-landing side but are one survey. November core CPI at the October pace or higher keeps further hikes in play after next week; core CPI at 0.2% with a dovish FOMC statement would point toward a pause in 2027. The house calls are not yet scored, so there is no track record to weigh.
-**Week ahead:** Mon 2026-12-07 Chicago Fed CARTS retail nowcast; Tue 2026-12-08 Trade Balance; Wed 2026-12-09 FOMC decision; Thu 2026-12-10 CPI; Thu 2026-12-10 Initial Jobless Claims; Fri 2026-12-11 UMich Consumer Sentiment
-**Swarm health:** freshness verified against expected releases: 8 of 8 calendar releases since 2026-11-22 arrived, none missing; collectors ran with no errors
+**Regime watch:** The hot-economy regime still has more support than not. Strong surveys and Q3 GDP sit against soft payrolls, weak housing and a wider trade deficit, but no two of the labour indicators point the same way, so this is not yet a turn. A softer inflation regime becomes more likely if November core PPI and core PCE also print near 0.2% m/m; a firm core PPI would weaken that case. A labour turn becomes more likely if the 4-week claims average moves toward 215,000 or continuing claims pass 1.8M. Strong November retail sales would confirm the CARTS preview and the demand leg. The house view has been right on one of the two scored calls: we overestimated November core CPI. The Fed leg cannot be assessed until the December FOMC decision is logged.
+**Week ahead:** Tue 2026-12-15 PPI; Wed 2026-12-16 Retail Sales; Thu 2026-12-17 BoE decision; Thu 2026-12-17 ECB decision; Thu 2026-12-17 Initial Jobless Claims; Thu 2026-12-17 Housing Starts & Building Permits
+**Swarm health:** HEALTH ALERT: FOMC decision expected 2026-12-09 14:00 (official) but not ingested; last seen 2026-10-28 14:41 ET. The macro picture is blind here until these collectors recover.
 
 ## Collector health
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-11 05:57 ET | 11.2 | ok |
-| Labor | 2026-12-11 05:57 ET | 11.2 | ok |
-| Growth & Activity | 2026-12-11 05:57 ET | 11.2 | ok |
-| Housing | 2026-12-11 05:57 ET | 11.2 | ok |
-| Sentiment & Surveys | 2026-12-11 05:57 ET | 11.2 | ok |
-| Central Banks & Policy | 2026-12-11 05:57 ET | 11.2 | ok |
-| Financial Conditions & Markets | 2026-12-11 05:57 ET | 11.2 | ok |
+| Inflation | 2026-12-11 05:57 ET | 11.9 | ok |
+| Labor | 2026-12-11 05:57 ET | 11.9 | ok |
+| Growth & Activity | 2026-12-11 05:57 ET | 11.9 | ok |
+| Housing | 2026-12-11 05:57 ET | 11.9 | ok |
+| Sentiment & Surveys | 2026-12-11 05:57 ET | 11.9 | ok |
+| Central Banks & Policy | 2026-12-11 05:57 ET | 11.9 | ok |
+| Financial Conditions & Markets | 2026-12-11 05:57 ET | 11.9 | ok |
