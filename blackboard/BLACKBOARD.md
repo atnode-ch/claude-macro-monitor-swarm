@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-10 11:08 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-11 00:51 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -8,12 +8,12 @@ _Rendered 2026-12-10 11:08 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **CPI** | 2026-11 | headline -0.1% m/m; headline 3.7% y/y; core +0.2% m/m; core 2.9% y/y | headline +0.3% m/m; core +0.3% m/m |  |  | _pending analysis_ [source](https://www.bls.gov/news.release/cpi.htm) |
 | **PCE price index** | 2026-10 | headline +0.3% m/m; headline 3.8% y/y; core +0.3% m/m; core 3.3% y/y | headline +0.5% m/m; headline 3.7% y/y; core +0.3% m/m; core 3.1% y/y | unconfirmed |  | Oct core PCE +0.29% m/m (prior 0.33%), 3.26% y/y (prior 3.14%); headline +0.32% m/m (0.50%), 3.85% y/y (3.67%). No consensus found. Core m/m eased, but y/y is 1.26pp above the 2% target and still rising. Cuts stay on hold. [source](https://www.bea.gov/data/income-saving/personal-income) |
 | **PPI** | 2026-10 | headline +0.3% m/m; headline 6.5% y/y; core +0.3% m/m; core 5.0% y/y | headline +1.4% m/m; headline 6.3% y/y; core +0.8% m/m; core 5.0% y/y | unconfirmed |  | Headline PPI +0.35% m/m vs 1.41% prior (revised), y/y 6.52% from 6.29%. Core +0.33% m/m vs 0.82%, y/y 5.04% from 5.02%. Monthly pace cooled sharply, but y/y stays high. No consensus found. Still supports a firm CPI pipeline. [source](https://www.bls.gov/news.release/ppi.htm) |
 | **CPI** | 2026-10 | headline +0.3% m/m; core +0.3% m/m | headline +0.6% m/m; headline 3.7% y/y; core +0.3% m/m; core 2.6% y/y | unconfirmed |  | Core +0.30% m/m vs +0.34% in Sep; headline +0.35% vs +0.65%. Cooler than the prior month but core is still above 0.2%. No poll consensus found (y/y not in feed), so no beat/miss call. Cuts stay on hold. [source](https://www.bls.gov/news.release/cpi.htm) |
 | **PCE price index** | 2026-09 | headline +0.5% m/m; headline 3.7% y/y; core +0.3% m/m; core 3.1% y/y | headline +0.3% m/m; headline 3.4% y/y; core +0.3% m/m; core 3.0% y/y | unconfirmed |  | Sept core PCE +0.32% m/m (Aug 0.26%), 3.12% y/y (Aug 3.03%); headline +0.49% m/m, 3.65% y/y (Aug 3.44%). No firm consensus found. Core is 1.1pp above the 2% target and rising; hawkish for yields, USD. [source](https://www.bea.gov/data/income-saving/personal-income) |
 | **PPI** | 2026-09 | headline +1.4% m/m; headline 6.3% y/y; core +0.8% m/m; core 5.0% y/y | headline +0.5% m/m; headline 5.6% y/y; core +0.2% m/m; core 4.8% y/y | headline +0.6% m/m | headline.chg_pct +0.7 | Headline PPI +1.3% m/m vs 0.6% consensus (unconfirmed), y/y 6.3% from 5.6%. Core +0.7% m/m, 5.0% y/y, up from 0.2%. Energy-led, but core also hot. Leads CPI 1 to 3 months: yields and USD up, cuts pushed back. [source](https://www.bls.gov/news.release/ppi.htm) |
-| **CPI** | 2026-09 | headline +0.6% m/m; headline 3.7% y/y; core +0.3% m/m; core 2.6% y/y | headline +0.4% m/m; headline 3.4% y/y; core +0.3% m/m; core 2.4% y/y | headline 3.6% y/y; core +0.2% m/m; core 2.4% y/y | headline.yoy_pct +0.1, core.chg_pct +0.12, core.yoy_pct +0.2 | Core +0.34% m/m vs 0.22% consensus (+0.12pp, material); core y/y 2.56% vs 2.4%, headline y/y 3.74% vs 3.6%. Hot print: yields and USD up, equities down, cuts pushed back. [source](https://www.bls.gov/news.release/cpi.htm) |
 
 **Current stance:** Inflation is hot, with monthly momentum easing at the margin. October core PCE rose 0.29% m/m (prior 0.33%) but y/y rose to 3.26% from 3.14%, 1.26pp above the 2% target. Headline PCE 3.85% y/y. October CPI core was 0.30% m/m and PPI core 0.33%, so the pipeline is consistent. Cuts stay pushed back. A softer view needs core m/m near 0.2% to 0.25% across CPI, PPI and PCE. October consensus figures are unconfirmed. _(updated 2026-11-26 11:09 ET)_
 
@@ -23,12 +23,12 @@ _Rendered 2026-12-10 11:08 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **Initial Jobless Claims** | 2026-12-05 | initial 193,000; initial +12,000 chg; initial 4wk 191,750; continuing 1,661,000; continuing -51,000 chg | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,712,000; continuing +26,000 chg |  |  | _pending analysis_ [source](https://www.dol.gov/ui/data.pdf) |
 | **Non-Farm Payrolls** | 2026-11 | payrolls -6k chg; unemployment rate 4.00%; unemployment rate -0.10pp chg; ahe +0.2% m/m; ahe 3.0% y/y | payrolls +144k chg; unemployment rate 4.10%; unemployment rate -0.10pp chg; ahe +0.4% m/m; ahe 3.2% y/y | unconfirmed |  | November payrolls -6k (prior +144k), unemployment 4.0% (from 4.1%), AHE +0.21% m/m (prior 0.37%), 2.97% y/y (prior 3.18%). No consensus found. Job loss with a falling jobless rate and cooler wages; soft for hiring, benign for inflation. [source](https://www.bls.gov/news.release/empsit.htm) |
-| **Initial Jobless Claims** | 2026-11-28 | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,730,000; continuing +44,000 chg | initial 191,000; initial -11,000 chg; initial 4wk 196,500; continuing 1,730,000 | unconfirmed |  | Initial claims 181k, -10k w/w from 191k (prior revised up from 189k); consensus not found. 4-week average 194k from 196.5k, continuing 1.73M, unchanged. Layoffs low and falling, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
+| **Initial Jobless Claims** | 2026-11-28 | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,661,000; continuing -51,000 chg | initial 191,000; initial -11,000 chg; initial 4wk 196,500; continuing 1,730,000 | unconfirmed |  | Initial claims 181k, -10k w/w from 191k (prior revised up from 189k); consensus not found. 4-week average 194k from 196.5k, continuing 1.73M, unchanged. Layoffs low and falling, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **ADP employment** | 2026-11 | private payrolls +76k chg | private payrolls +67k chg | unconfirmed |  | ADP November private payrolls +76k vs 67k prior in the packet (October first printed at 86k). No consensus found. ADP is an imperfect NFP proxy; modest gains fit low-hire, low-fire, and add no turn signal without claims or openings. [source](https://adpemploymentreport.com/) |
 | **JOLTS** | 2026-10 | openings 7,739k; openings +214k chg; quits rate 2.10% | openings 7,525k; openings +335k chg; quits rate 2.20% | unconfirmed |  | Openings rose 214k to 7,739k from 7,525k; quits rate eased to 2.1% from 2.2%. No consensus found. Rising openings argue against a labour-market turn; softer quits give no wage-pressure signal. Neutral to mildly hawkish for rates. [source](https://www.bls.gov/news.release/jolts.htm) |
-| **Initial Jobless Claims** | 2026-11-21 | initial 191,000; initial -11,000 chg; initial 4wk 196,500; continuing 1,730,000; continuing +44,000 chg | initial 202,000; initial +0.00 chg; initial 4wk 197,500; continuing 1,697,000 | unconfirmed |  | Initial claims 189k, -13k w/w from 202k (prior revised down from 203k); consensus not found. 4-week average 196k from 197.5k, continuing 1.697M, unchanged. Layoffs low, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
-| **Initial Jobless Claims** | 2026-11-14 | initial 202,000; initial +0.00 chg; initial 4wk 197,500; continuing 1,686,000; continuing -106,000 chg | initial 202,000; initial +11,000 chg; initial 4wk 195,750; continuing 1,763,000 | unconfirmed |  | Initial claims 203k, +1k w/w from 202k (prior revised up from 200k); consensus not found. 4-week average 197.75k (prior 195.75k), continuing 1.763M. Still low, drifting up slowly, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
+| **Initial Jobless Claims** | 2026-11-21 | initial 191,000; initial -11,000 chg; initial 4wk 196,500; continuing 1,712,000; continuing +26,000 chg | initial 202,000; initial +0.00 chg; initial 4wk 197,500; continuing 1,697,000 | unconfirmed |  | Initial claims 189k, -13k w/w from 202k (prior revised down from 203k); consensus not found. 4-week average 196k from 197.5k, continuing 1.697M, unchanged. Layoffs low, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 
 **Current stance:** Labour market is low-hire, low-fire in the US, with the tone softening. November payrolls -6k (prior +144k), unemployment 4.0% from 4.1%, AHE +0.21% m/m, 2.97% y/y, so wage pressure eased. ADP November +76k. Claims 181k, 4-week average 194k, continuing 1.73M (below the 1.8M trigger). JOLTS openings 7,739k, quits rate 2.1%. Only payrolls are soft, so no labour-market turn yet. Would change on 4-week claims above 215k, continuing claims above 1.8M, falling openings, a second negative payroll print, or AHE m/m above 0.3%. _(updated 2026-12-04 17:11 ET)_
 
@@ -107,22 +107,22 @@ _Rendered 2026-12-10 11:08 ET from data/. Do not edit by hand; edit data/ or rer
 
 **Current stance:** Financial conditions remain loose. The W47-W48 credit stress eased in W49: HY OAS fell to 3.51 from 3.72 and VIX to 19.26 from 26.36, while the 2y rose 21bp to 4.84 and 10y2y narrowed to 0.22. NFCI -0.422 (diff +0.001) shows tightening has stalled; no zero cross. Prior weeks were revised looser. CME FedWatch path unconfirmed. Would firm on HY back above 4.00 or NFCI toward zero; would fade if HY holds near 3.5. _(updated 2026-12-09 21:50 ET)_
 
-**Latest market levels** (as of 2026-12-08):
+**Latest market levels** (as of 2026-12-09):
 
 | Series | Level | 1d | 5d | Unit |
 |---|---|---|---|---|
-| ust_10y | 5.01 | +0 | -5 | bp |
-| ust_2y | 4.83 | +4 | -1 | bp |
-| ust_3m | 4.37 | +0 | +5 | bp |
-| curve_10y2y | 0.18 | -4 | -4 | bp |
-| curve_10y3m | 0.64 | +0 | -10 | bp |
-| hy_oas | 3.60 | -3 | +9 | bp |
-| ig_oas | 0.95 | -1 | +0 | bp |
-| be_5y5y | 2.13 | +0 | -3 | bp |
-| be_10y | 2.13 | +1 | -5 | bp |
-| real_10y | 2.88 | -1 | +0 | bp |
-| sofr | 3.91 | +0 | -11 | bp |
-| vix | 21.83 | -1 | +3 | pts |
+| ust_10y | 4.92 | -9 | -15 | bp |
+| ust_2y | 4.78 | -5 | -8 | bp |
+| ust_3m | 4.38 | +1 | +5 | bp |
+| curve_10y2y | 0.14 | -4 | -7 | bp |
+| curve_10y3m | 0.54 | -10 | -20 | bp |
+| hy_oas | 3.65 | +5 | +17 | bp |
+| ig_oas | 0.95 | +0 | +1 | bp |
+| be_5y5y | 2.08 | -5 | -5 | bp |
+| be_10y | 2.11 | -2 | -5 | bp |
+| real_10y | 2.81 | -7 | -10 | bp |
+| sofr | 3.91 | +0 | -8 | bp |
+| vix | 20.73 | -1 | +2 | pts |
 | usd_broad | 124.59 | -0 | +1 | pts |
 
 ## Macro Synthesis
@@ -139,10 +139,10 @@ This re-issue of the W49 edition adds the December UMich preliminary. November p
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-10 04:47 ET | 6.4 | ok |
-| Labor | 2026-12-10 04:47 ET | 6.4 | ok |
-| Growth & Activity | 2026-12-10 04:47 ET | 6.4 | ok |
-| Housing | 2026-12-10 04:47 ET | 6.4 | ok |
-| Sentiment & Surveys | 2026-12-10 04:47 ET | 6.4 | ok |
-| Central Banks & Policy | 2026-12-10 04:47 ET | 6.4 | ok |
-| Financial Conditions & Markets | 2026-12-10 04:47 ET | 6.4 | ok |
+| Inflation | 2026-12-11 00:43 ET | 0.1 | ok |
+| Labor | 2026-12-11 00:43 ET | 0.1 | ok |
+| Growth & Activity | 2026-12-11 00:43 ET | 0.1 | ok |
+| Housing | 2026-12-11 00:43 ET | 0.1 | ok |
+| Sentiment & Surveys | 2026-12-11 00:43 ET | 0.1 | ok |
+| Central Banks & Policy | 2026-12-11 00:43 ET | 0.1 | ok |
+| Financial Conditions & Markets | 2026-12-11 00:43 ET | 0.1 | ok |

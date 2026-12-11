@@ -11,8 +11,8 @@
     "initial.level": 181000.0,
     "initial.diff": -10000.0,
     "initial_4wk.level": 194000.0,
-    "continuing.level": 1730000.0,
-    "continuing.diff": 44000.0
+    "continuing.level": 1661000.0,
+    "continuing.diff": -51000.0
   },
   "prior": {
     "initial.level": 191000.0,
@@ -36,7 +36,15 @@
     ]
   },
   "analysed_at": "2026-12-03 11:09 ET",
-  "part_dates": {
-    "continuing": "2026-11-21"
-  }
+  "vintages": [
+    {
+      "replaced_at": "2026-12-11 00:43 ET",
+      "vintage": null,
+      "metrics": {
+        "continuing.level": 1730000.0,
+        "continuing.diff": 44000.0
+      }
+    }
+  ],
+  "revised_at": "2026-12-11 00:43 ET"
 }

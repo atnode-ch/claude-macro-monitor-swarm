@@ -1,0 +1,66 @@
+{
+  "domain": "inflation",
+  "report": "cpi",
+  "name": "CPI",
+  "ref": "2026-11",
+  "tier": 1,
+  "detected_at": "2026-12-11 00:43 ET",
+  "source": "fred",
+  "source_url": "https://www.bls.gov/news.release/cpi.htm",
+  "metrics": {
+    "headline.chg_pct": -0.083,
+    "headline.yoy_pct": 3.677,
+    "core.chg_pct": 0.245,
+    "core.yoy_pct": 2.888
+  },
+  "prior": {
+    "headline.chg_pct": 0.35,
+    "headline.yoy_pct": null,
+    "core.chg_pct": 0.296,
+    "core.yoy_pct": null
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2023-10-01",
+    "periods": 36,
+    "metrics": {
+      "headline.chg_pct": {
+        "avg_3": 0.305,
+        "pct_rank": 3,
+        "min": -0.422,
+        "max": 0.865,
+        "last_as_low": "2026-06-01",
+        "last_as_high": "2026-10-01"
+      },
+      "headline.yoy_pct": {
+        "avg_3": 3.604,
+        "pct_rank": 91,
+        "min": 2.311,
+        "max": 4.249,
+        "last_as_low": "2026-08-01",
+        "last_as_high": "2026-09-01"
+      },
+      "core.chg_pct": {
+        "avg_3": 0.292,
+        "pct_rank": 44,
+        "min": -0.017,
+        "max": 0.427,
+        "last_as_low": "2026-07-01",
+        "last_as_high": "2026-10-01"
+      },
+      "core.yoy_pct": {
+        "avg_3": 2.633,
+        "pct_rank": 40,
+        "min": 2.446,
+        "max": 4.031,
+        "last_as_low": "2026-09-01",
+        "last_as_high": "2025-09-01"
+      }
+    }
+  }
+}
