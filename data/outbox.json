@@ -1,5 +1,18 @@
 {
-  "items": [],
+  "items": [
+    {
+      "report": "market_levels",
+      "ref": "2026-W50",
+      "path": "data/releases/markets/market_levels/2026-W50.json",
+      "alert": true
+    },
+    {
+      "report": "ez_gdp",
+      "ref": "2026-Q3",
+      "path": "data/releases/policy/ez_gdp/2026-Q3.json",
+      "alert": true
+    }
+  ],
   "freshness_alerted": [
     "trade:2026-12-08",
     "fomc:2026-12-09",

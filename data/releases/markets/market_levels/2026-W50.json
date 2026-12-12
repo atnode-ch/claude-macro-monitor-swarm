@@ -27,11 +27,23 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "HY OAS 3.76 (+28bp over 5d; W49 3.51), above the 25bp threshold; VIX 26.23 (19.26). 10y 4.93 (-13bp), 2y 4.78 (-6bp, below 18bp trigger), 10y2y 0.15 (0.22). Credit stress returns as the curve flattens.",
+  "status": "analysed",
   "signals": [
     "hy_oas +28bp over 5d (level 3.76)"
   ],
   "fedwatch_check_needed": false,
-  "as_of": "2026-12-10"
+  "as_of": "2026-12-10",
+  "fields": null,
+  "sources": [
+    "https://fred.stlouisfed.org/"
+  ],
+  "alert": {
+    "alert": true,
+    "material": true,
+    "reasons": [
+      "market move: hy_oas +28bp over 5d (level 3.76)"
+    ]
+  },
+  "analysed_at": "2026-12-12 00:51 ET"
 }

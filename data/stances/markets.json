@@ -1,13 +1,18 @@
 {
   "domain": "markets",
-  "stance": "Financial conditions remain loose. The W47-W48 credit stress eased in W49: HY OAS fell to 3.51 from 3.72 and VIX to 19.26 from 26.36, while the 2y rose 21bp to 4.84 and 10y2y narrowed to 0.22. NFCI -0.422 (diff +0.001) shows tightening has stalled; no zero cross. Prior weeks were revised looser. CME FedWatch path unconfirmed. Would firm on HY back above 4.00 or NFCI toward zero; would fade if HY holds near 3.5.",
-  "updated_at": "2026-12-09 21:50 ET",
-  "from": "nfci 2026-12-04",
+  "stance": "Financial conditions remain loose but credit stress has returned for the third time in four weeks: HY OAS 3.76 (W49 3.51) and VIX 26.23 (19.26). The 10y fell 13bp to 4.93 and 10y2y narrowed to 0.15 from 0.22, while 5y5y breakeven is steady at 2.12. NFCI is not in this release, so the last reading (-0.422) stands, no zero cross. FedWatch not checked (2y move 6bp). Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5.",
+  "updated_at": "2026-12-12 00:51 ET",
+  "from": "market_levels 2026-W50",
   "history": [
     {
       "stance": "Financial conditions remain loose. The W47-W48 credit stress eased in W49: HY OAS fell to 3.51 from 3.72 and VIX to 19.26 from 26.36, while the 2y rose 21bp to 4.84 and 10y2y narrowed to 0.22. Last logged NFCI was -0.407 (tightening gradually, no zero cross). Multi-signal tightening is not aligned this week. CME FedWatch path unconfirmed (no current reading found). Would firm on HY back above 4.00 or NFCI toward zero; would fade if HY holds near 3.5.",
       "updated_at": "2026-12-03 11:09 ET",
       "from": "market_levels 2026-W49"
+    },
+    {
+      "stance": "Financial conditions remain loose. The W47-W48 credit stress eased in W49: HY OAS fell to 3.51 from 3.72 and VIX to 19.26 from 26.36, while the 2y rose 21bp to 4.84 and 10y2y narrowed to 0.22. NFCI -0.422 (diff +0.001) shows tightening has stalled; no zero cross. Prior weeks were revised looser. CME FedWatch path unconfirmed. Would firm on HY back above 4.00 or NFCI toward zero; would fade if HY holds near 3.5.",
+      "updated_at": "2026-12-09 21:50 ET",
+      "from": "nfci 2026-12-04"
     }
   ]
 }

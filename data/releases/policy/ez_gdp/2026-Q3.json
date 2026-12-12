@@ -25,12 +25,11 @@
     "real_gdp.chg_pct": 0.2,
     "real_gdp.yoy_pct": 0.2
   },
-  "read": "Euro-area Q3 GDP +0.41% q/q vs 0.2% consensus, slower than 0.65% prior; y/y 1.28% vs 1.1% expected, up from 1.19%. Resilient growth gives the ECB room to hike if HICP stays high; mildly EUR supportive.",
+  "read": "Euro-area Q3 GDP revised down to 0.385% q/q from 0.411% and y/y to 1.267% from 1.283% (both 0.4% and 1.3% as published). Still above the 0.2% and 1.1% consensus, so the growth backdrop for a December ECB hike is little changed.",
   "status": "analysed",
   "fields": null,
   "sources": [
-    "https://www.fxstreet.com/news/eurozone-gdp-expands-04-in-q3-beats-02-estimates-202610301002",
-    "https://tradingeconomics.com/euro-area/gdp-growth-annual/news/497643"
+    "https://ec.europa.eu/eurostat/web/euro-indicators"
   ],
   "alert": {
     "alert": true,
@@ -39,7 +38,7 @@
       "real_gdp.chg_pct surprise +0.2 (threshold 0.2)"
     ]
   },
-  "analysed_at": "2026-11-16 11:10 ET",
+  "analysed_at": "2026-12-12 00:51 ET",
   "vintages": [
     {
       "replaced_at": "2026-12-12 00:43 ET",
