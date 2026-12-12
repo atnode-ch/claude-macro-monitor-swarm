@@ -8,8 +8,8 @@
   "source": "fred",
   "source_url": "https://ec.europa.eu/eurostat/web/euro-indicators",
   "metrics": {
-    "real_gdp.chg_pct": 0.411,
-    "real_gdp.yoy_pct": 1.283
+    "real_gdp.chg_pct": 0.385,
+    "real_gdp.yoy_pct": 1.267
   },
   "prior": {
     "real_gdp.chg_pct": 0.646,
@@ -39,5 +39,32 @@
       "real_gdp.chg_pct surprise +0.2 (threshold 0.2)"
     ]
   },
-  "analysed_at": "2026-11-16 11:10 ET"
+  "analysed_at": "2026-11-16 11:10 ET",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-12 00:43 ET",
+      "vintage": null,
+      "metrics": {
+        "real_gdp.chg_pct": 0.411,
+        "real_gdp.yoy_pct": 1.283
+      }
+    }
+  ],
+  "revised_at": "2026-12-12 00:43 ET",
+  "revision": [
+    {
+      "ref": "2026-Q3",
+      "key": "real_gdp.chg_pct",
+      "old": 0.411,
+      "new": 0.385,
+      "latest": true
+    },
+    {
+      "ref": "2026-Q3",
+      "key": "real_gdp.yoy_pct",
+      "old": 1.283,
+      "new": 1.267,
+      "latest": true
+    }
+  ]
 }

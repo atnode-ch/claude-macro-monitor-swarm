@@ -1,0 +1,37 @@
+{
+  "domain": "markets",
+  "report": "market_levels",
+  "name": "Market levels (curve, spreads, breakevens, vol)",
+  "ref": "2026-W50",
+  "tier": 3,
+  "detected_at": "2026-12-12 00:43 ET",
+  "source": "fred",
+  "source_url": "https://fred.stlouisfed.org/",
+  "metrics": {
+    "ust_10y": 4.93,
+    "ust_2y": 4.78,
+    "ust_3m": 4.36,
+    "curve_10y2y": 0.15,
+    "curve_10y3m": 0.57,
+    "hy_oas": 3.76,
+    "ig_oas": 0.97,
+    "be_5y5y": 2.12,
+    "be_10y": 2.13,
+    "real_10y": 2.8,
+    "sofr": 4.15,
+    "vix": 26.23,
+    "usd_broad": 124.5892
+  },
+  "prior": {},
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "signals": [
+    "hy_oas +28bp over 5d (level 3.76)"
+  ],
+  "fedwatch_check_needed": false,
+  "as_of": "2026-12-10"
+}

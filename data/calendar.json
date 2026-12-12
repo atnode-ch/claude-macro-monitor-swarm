@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 05:57 ET",
+  "generated_at": "2026-12-12 00:42 ET",
   "cb_meetings": {
     "fed": [
       "2021-01-27",
@@ -522,6 +522,22 @@
       "name": "New Home Sales",
       "source": "estimate",
       "weekday": "Mon"
+    },
+    {
+      "date": "2027-01-26",
+      "time_et": "08:30",
+      "report": "durables",
+      "name": "Durable Goods",
+      "source": "estimate",
+      "weekday": "Tue"
+    },
+    {
+      "date": "2027-01-26",
+      "time_et": "10:00",
+      "report": "conf_board",
+      "name": "Conference Board Consumer Confidence",
+      "source": "estimate",
+      "weekday": "Tue"
     }
   ],
   "errors": []

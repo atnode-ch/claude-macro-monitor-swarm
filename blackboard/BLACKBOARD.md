@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-11 17:48 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-12 00:50 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -83,12 +83,12 @@ _Rendered 2026-12-11 17:48 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **FOMC decision** | 2026-12-09 | rate 4.25%; rate +25bp; rate lower 4.00% | rate 4.00% |  |  | _pending analysis_ [source](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
 | **Eurozone HICP** | 2026-10 | headline +0.5% m/m; headline 4.0% y/y | headline +0.6% m/m; headline 3.8% y/y | headline 4.0% y/y | headline.yoy_pct +0 | HICP yoy 4.01% vs 4.0% consensus (unconfirmed, in line) and 3.76% prior; m/m 0.45% vs 0.62% prior. Energy-led, core flash 2.5% unchanged. Keeps a December ECB hike live: hawkish EUR and bunds, pressure on equities. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 | **Eurozone GDP** | 2026-Q3 | real gdp +0.4% q/q; real gdp 1.3% y/y | real gdp +0.6% q/q; real gdp 1.2% y/y | real gdp +0.2% q/q; real gdp 1.1% y/y | real_gdp.chg_pct +0.2, real_gdp.yoy_pct +0.2 | Euro-area Q3 GDP +0.41% q/q vs 0.2% consensus, slower than 0.65% prior; y/y 1.28% vs 1.1% expected, up from 1.19%. Resilient growth gives the ECB room to hike if HICP stays high; mildly EUR supportive. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 | **BoE decision** | 2026-11-05 | rate 4.00%; rate +25bp | rate 3.75% | unconfirmed |  | BoE hiked 25bp to 4.0% from 3.75%, 8-1 with Mann wanting 50bp. Guidance conditional, not on a pre-set path. Hawkish for GBP and gilts. Vote from BoE page only, unconfirmed by a second source. [source](https://www.bankofengland.co.uk/monetary-policy) |
 | **ECB decision** | 2026-10-29 | rate 2.50%; rate +0bp | rate 2.50% | rate 2.50%; rate +0bp | rate.level +0, rate.change_bp +0 | ECB held the deposit rate at 2.50% (0bp), in line with the Reuters poll hold call. 64 of 73 economists in that poll expect a 25bp hike in December; guidance wording unconfirmed. Hold with hike bias is EUR-supportive. [source](https://www.ecb.europa.eu/press/govcdec/html/index.en.html) |
 | **FOMC decision** | 2026-10-28 | rate 4.00%; rate +0bp; rate lower 3.75% | rate 4.00% | rate +0bp | rate.change_bp +0 | Fed held at 3.75-4.00% (0bp), in line with consensus, but 2 of 12 voters dissented for a 25bp hike. Statement says inflation remains elevated. Hawkish hold: supports USD and yields, a risk for equities and gold. No SEP at this meeting. [source](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
-| **Eurozone HICP** | 2026-09 | headline +0.6% m/m; headline 3.8% y/y | headline +0.4% m/m; headline 3.2% y/y | headline 3.6% y/y | headline.yoy_pct +0.2 | HICP yoy 3.75% vs 3.6% consensus (unconfirmed) and 3.23% prior, a 3-year high led by energy. Core 2.5% was in line. Hawkish for ECB path and EUR, bunds; adds pressure on equities. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 
 **Current stance:** Policy stance is hawkish-leaning. The Fed held at 3.75-4.00% on 2026-10-28 with a 10-2 vote, both dissenters favouring a hike. The ECB held at 2.50% on 2026-10-29; tone and vote unconfirmed. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1, vote unconfirmed by a second source. October euro-area HICP at 4.01% yoy (in line, energy-led, core flash 2.5%) and Q3 GDP of 0.41% q/q keep a December ECB hike in play. Softer inflation or lower energy would ease the view. _(updated 2026-11-18 17:08 ET)_
 
@@ -98,31 +98,31 @@ _Rendered 2026-12-11 17:48 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **Market levels (curve, spreads, breakevens, vol)** | 2026-W50 | hy_oas +28bp over 5d (level 3.76) |  |  |  | _pending analysis_ [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-12-04 | nfci -0.42; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg | nfci -0.42; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg | unconfirmed |  | NFCI -0.422 (prior -0.423), up 0.001, a pause after the earlier weekly rises. ANFCI -0.455. Still loose, no zero cross, no consensus exists. Prior weeks were revised down 0.006 to 0.016 in level. Immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W49 | ust_2y +21bp over 5d (level 4.84) |  | unconfirmed |  | 2y +21bp to 4.84 (W48 4.63), above the 18bp trigger; 10y 5.06 (+15bp). HY OAS 3.51 (-21bp from 3.72), VIX 19.26 (26.36): credit stress unwinds as yields rise. 10y2y 0.22 (0.28). FedWatch path unconfirmed. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-11-27 | nfci -0.42; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg | nfci -0.42; nfci +0.01 chg; anfci -0.44; anfci +0.01 chg | unconfirmed |  | NFCI -0.407 (prior -0.420, revised from -0.444 logged), up 0.013. ANFCI -0.428. Still loose, no zero cross, no consensus exists. Third weekly rise in four; tightening continues but is immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W48 | hy_oas +29bp over 5d (level 3.72) |  | unconfirmed |  | HY OAS 3.72 (+29bp over 5d, W47 3.52), above the 25bp threshold; VIX 26.36 (28.44). 2y 4.63 (-13bp), 10y 4.91 (-13bp), 10y2y flat at 0.28, 10y3m 0.55 (0.70). Credit stress persists as yields fall. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-11-20 | nfci -0.43; nfci +0.01 chg; anfci -0.46; anfci +0.00 chg | nfci -0.45; nfci +0.01 chg; anfci -0.45; anfci +0.00 chg | unconfirmed |  | NFCI -0.444 (prior -0.450, revised from -0.478 logged), up 0.006. ANFCI -0.443. Still loose, no zero cross, no consensus exists. Mild tightening begins to echo the W47 HY and VIX move; immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
-| **Market levels (curve, spreads, breakevens, vol)** | 2026-W47 | hy_oas +32bp over 5d (level 3.52) |  | unconfirmed |  | HY OAS +32bp to 3.52 (W46 3.20), above the 25bp threshold, and VIX 18.7 to 28.44. 2y -10bp to 4.76, 10y -6bp to 5.04, 10y2y 0.28 (0.24). Credit stress now joins the rates move; NFCI still needed. [source](https://fred.stlouisfed.org/) |
 
 **Current stance:** Financial conditions remain loose. The W47-W48 credit stress eased in W49: HY OAS fell to 3.51 from 3.72 and VIX to 19.26 from 26.36, while the 2y rose 21bp to 4.84 and 10y2y narrowed to 0.22. NFCI -0.422 (diff +0.001) shows tightening has stalled; no zero cross. Prior weeks were revised looser. CME FedWatch path unconfirmed. Would firm on HY back above 4.00 or NFCI toward zero; would fade if HY holds near 3.5. _(updated 2026-12-09 21:50 ET)_
 
-**Latest market levels** (as of 2026-12-09):
+**Latest market levels** (as of 2026-12-10):
 
 | Series | Level | 1d | 5d | Unit |
 |---|---|---|---|---|
-| ust_10y | 4.92 | -9 | -15 | bp |
-| ust_2y | 4.78 | -5 | -8 | bp |
-| ust_3m | 4.38 | +1 | +5 | bp |
-| curve_10y2y | 0.14 | -4 | -7 | bp |
-| curve_10y3m | 0.54 | -10 | -20 | bp |
-| hy_oas | 3.65 | +5 | +17 | bp |
-| ig_oas | 0.95 | +0 | +1 | bp |
-| be_5y5y | 2.08 | -5 | -5 | bp |
-| be_10y | 2.11 | -2 | -5 | bp |
-| real_10y | 2.81 | -7 | -10 | bp |
-| sofr | 3.91 | +0 | -8 | bp |
-| vix | 20.73 | -1 | +2 | pts |
+| ust_10y | 4.93 | +1 | -15 | bp |
+| ust_2y | 4.78 | +0 | -8 | bp |
+| ust_3m | 4.36 | -2 | +2 | bp |
+| curve_10y2y | 0.15 | +1 | -7 | bp |
+| curve_10y3m | 0.57 | +3 | -17 | bp |
+| hy_oas | 3.76 | +11 | +28 | bp |
+| ig_oas | 0.97 | +2 | +4 | bp |
+| be_5y5y | 2.12 | +4 | +1 | bp |
+| be_10y | 2.13 | +2 | +0 | bp |
+| real_10y | 2.80 | -1 | -15 | bp |
+| sofr | 4.15 | +24 | +22 | bp |
+| vix | 26.23 | +6 | +8 | pts |
 | usd_broad | 124.59 | -0 | +1 | pts |
 
 ## Macro Synthesis
@@ -139,10 +139,10 @@ November core CPI rose +0.2% m/m, in line with consensus and below October's pac
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-11 05:57 ET | 11.9 | ok |
-| Labor | 2026-12-11 05:57 ET | 11.9 | ok |
-| Growth & Activity | 2026-12-11 05:57 ET | 11.9 | ok |
-| Housing | 2026-12-11 05:57 ET | 11.9 | ok |
-| Sentiment & Surveys | 2026-12-11 05:57 ET | 11.9 | ok |
-| Central Banks & Policy | 2026-12-11 05:57 ET | 11.9 | ok |
-| Financial Conditions & Markets | 2026-12-11 05:57 ET | 11.9 | ok |
+| Inflation | 2026-12-12 00:43 ET | 0.1 | ok |
+| Labor | 2026-12-12 00:43 ET | 0.1 | ok |
+| Growth & Activity | 2026-12-12 00:43 ET | 0.1 | ok |
+| Housing | 2026-12-12 00:43 ET | 0.1 | ok |
+| Sentiment & Surveys | 2026-12-12 00:43 ET | 0.1 | ok |
+| Central Banks & Policy | 2026-12-12 00:43 ET | 0.1 | ok |
+| Financial Conditions & Markets | 2026-12-12 00:43 ET | 0.1 | ok |

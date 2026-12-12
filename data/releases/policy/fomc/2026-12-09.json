@@ -1,0 +1,29 @@
+{
+  "domain": "policy",
+  "report": "fomc",
+  "name": "FOMC decision",
+  "ref": "2026-12-09",
+  "tier": 1,
+  "detected_at": "2026-12-12 00:43 ET",
+  "source": "fred",
+  "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "metrics": {
+    "rate.level": 4.25,
+    "rate.change_bp": 25.0,
+    "rate_lower.level": 4.0
+  },
+  "prior": {
+    "rate.level": 4.0
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "needs_fetch": [
+    "vote_split",
+    "guidance_tone",
+    "sep_median_2026"
+  ]
+}
