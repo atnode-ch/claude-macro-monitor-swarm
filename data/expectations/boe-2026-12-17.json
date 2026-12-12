@@ -1,22 +1,23 @@
 {
   "bank": "boe",
   "meeting": "2026-12-17",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-10",
   "market": {
     "move_bp": 25,
-    "probability_pct": 85.8,
-    "source": "LSEG data cited by Reuters via Euronext, 2026-12-07: 85.8% chance of a BoE hike in December"
+    "probability_pct": 90,
+    "source": "Reuters report via Global Banking & Finance, 2026-12-10: markets price a near 90% chance of a BoE hike this month (pricing source not named)"
   },
   "survey": {
     "median_bp": 0,
-    "share_pct": 98.5,
-    "source": "Reuters poll via MPA Magazine, 2026-11-13: 64 of 65 economists expect a hold on 17 Dec"
+    "share_pct": 53.6,
+    "source": "Reuters poll, 2026-12-08 to 12-10: 30 of 56 economists expect a hold at 4.00%, 26 expect a 25bp hike; 8 of 15 gilt primary dealers forecast a hike"
   },
   "sources": [
-    "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/"
+    "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/",
+    "https://en.coinotag.com/bank-of-england-december-hike-odds-fall-16-points-to-80"
   ],
-  "note": "No pricing newer than 2026-12-07 found. Markets still price a hike (about 80-86%) while the Reuters poll expects a hold, with the next hike in February.",
-  "recorded_at": "2026-12-11 17:08 ET",
+  "note": "Reuters poll shifted from 64 of 65 expecting a hold (Nov) to 30 of 56. Markets near 90% for a hike; Polymarket odds fell 16 points to 80% on 12-10 (not an OIS source). CPI due 12-16.",
+  "recorded_at": "2026-12-12 00:51 ET",
   "history": [
     {
       "as_of": "2026-10-23",
@@ -77,6 +78,19 @@
         "median_bp": 0,
         "share_pct": 98.5,
         "source": "Reuters poll via MPA Magazine, 2026-11-13: 64 of 65 economists expect a hold on 17 Dec, hike in Feb 2027 (investinglive, 2026-12-07, still says almost every economist expects a hold)"
+      }
+    },
+    {
+      "as_of": "2026-12-07",
+      "market": {
+        "move_bp": 25,
+        "probability_pct": 85.8,
+        "source": "LSEG data cited by Reuters via Euronext, 2026-12-07: 85.8% chance of a BoE hike in December"
+      },
+      "survey": {
+        "median_bp": 0,
+        "share_pct": 98.5,
+        "source": "Reuters poll via MPA Magazine, 2026-11-13: 64 of 65 economists expect a hold on 17 Dec"
       }
     }
   ]

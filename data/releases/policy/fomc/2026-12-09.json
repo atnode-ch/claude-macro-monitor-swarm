@@ -19,11 +19,32 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "Fed hiked 25bp to 4.00-4.25% on 2026-12-09, unanimous 12-0 (Oct: hold, 10-2 with two hike dissents). Hawkish: 'inflation remains elevated'; 2026 SEP median 4.1%, 2027 4.6%. Hike was priced (FedWatch ~93% on Dec 3). Supports USD and yields; equities, gold exposed.",
+  "status": "analysed",
   "needs_fetch": [
     "vote_split",
     "guidance_tone",
     "sep_median_2026"
-  ]
+  ],
+  "fields": {
+    "vote_split": "12-0",
+    "guidance_tone": "hawkish hike",
+    "sep_median_2026": "4.1%"
+  },
+  "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+    "https://www.centralbanking.com/node/7978186",
+    "https://www.ibtimes.co.uk/fed-interest-rates-inflation-increases-2027-1837517"
+  ],
+  "alert": {
+    "alert": true,
+    "material": true,
+    "reasons": [
+      "tier-1 release",
+      "policy rate moved +25bp",
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-12 00:51 ET"
 }
