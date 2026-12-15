@@ -5,7 +5,7 @@
   "market": {
     "move_bp": 25,
     "probability_pct": 90,
-    "source": "Reuters report via Global Banking & Finance, 2026-12-10: markets price a near 90% chance of a BoE hike this month (LSEG data)"
+    "source": "Reuters report via Global Banking & Finance, 2026-12-10: markets price a near 90% chance of a BoE hike this month (pricing source not named)"
   },
   "survey": {
     "median_bp": 0,
@@ -16,8 +16,8 @@
     "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/",
     "https://www.fxstreet.com/news//poll-boe-rates-hold-at-4-favored-by-economists-reuters-202612101604"
   ],
-  "note": "No newer pricing found as of 12-15. Market near 90% hike vs split Reuters poll (30 hold, 26 hike); 8 of 15 gilt dealers see a hike. UK CPI due 12-16.",
-  "recorded_at": "2026-12-15 11:09 ET",
+  "note": "Rechecked 12-15: nothing newer than 12-10 found, no post-labour-data pricing. Market near 90% hike vs split poll (30 hold, 26 hike); 8 of 15 gilt dealers see a hike.",
+  "recorded_at": "2026-12-15 17:09 ET",
   "history": [
     {
       "as_of": "2026-10-23",
@@ -138,6 +138,19 @@
         "move_bp": 25,
         "probability_pct": 90,
         "source": "Reuters report via Global Banking & Finance, 2026-12-10: markets price a near 90% chance of a BoE hike this month (pricing source not named)"
+      },
+      "survey": {
+        "median_bp": 0,
+        "share_pct": 53.6,
+        "source": "Reuters poll, 2026-12-08 to 12-10: 30 of 56 economists expect a hold at 4.00%, 26 expect a 25bp hike"
+      }
+    },
+    {
+      "as_of": "2026-12-10",
+      "market": {
+        "move_bp": 25,
+        "probability_pct": 90,
+        "source": "Reuters report via Global Banking & Finance, 2026-12-10: markets price a near 90% chance of a BoE hike this month (LSEG data)"
       },
       "survey": {
         "median_bp": 0,
