@@ -7,18 +7,34 @@
   "detected_at": "2026-12-15 04:57 ET",
   "source": "web",
   "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest",
-  "metrics": {},
+  "metrics": {
+    "unemployment_rate": 4.7,
+    "awe_regular_yoy": 3.4,
+    "payrolled_employees_chg_k": 1
+  },
   "prior": {},
   "verified": false,
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "Unconfirmed, one source (ONS): unemployment 4.7% (3M to Oct) vs 4.6% prior, regular pay 3.4% vs 3.5% prior, Nov payrolled change +1k flash. No consensus found. ONS flags HMRC pay data may understate growth by 0.2pt. Cooler pay eases BoE hike risk.",
+  "status": "analysed",
   "due_date": "2026-12-15",
   "needs_fetch": [
     "unemployment_rate",
     "awe_regular_yoy",
     "payrolled_employees_chg_k"
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-15 05:05 ET"
 }

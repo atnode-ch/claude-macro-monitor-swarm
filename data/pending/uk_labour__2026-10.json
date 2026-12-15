@@ -1,9 +1,0 @@
-{
-  "domain": "labor",
-  "report": "uk_labour",
-  "ref": "2026-10",
-  "path": "data/releases/labor/uk_labour/2026-10.json",
-  "needs_fetch": true,
-  "tier": 3,
-  "detected_at": "2026-12-15 04:57 ET"
-}
