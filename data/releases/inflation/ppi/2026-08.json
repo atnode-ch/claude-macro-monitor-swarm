@@ -8,10 +8,10 @@
   "source": "fred",
   "source_url": "https://www.bls.gov/news.release/ppi.htm",
   "metrics": {
-    "headline.chg_pct": 0.413,
-    "headline.yoy_pct": 5.491,
-    "core.chg_pct": 0.191,
-    "core.yoy_pct": 4.702
+    "headline.chg_pct": 0.405,
+    "headline.yoy_pct": 5.536,
+    "core.chg_pct": 0.177,
+    "core.yoy_pct": 4.743
   },
   "prior": {
     "headline.chg_pct": 0.075,
@@ -35,7 +35,17 @@
         "core.chg_pct": 0.162,
         "core.yoy_pct": 4.622
       }
+    },
+    {
+      "replaced_at": "2026-12-15 10:29 ET",
+      "vintage": null,
+      "metrics": {
+        "headline.chg_pct": 0.413,
+        "headline.yoy_pct": 5.491,
+        "core.chg_pct": 0.191,
+        "core.yoy_pct": 4.702
+      }
     }
   ],
-  "revised_at": "2026-12-06 03:04 ET"
+  "revised_at": "2026-12-15 10:29 ET"
 }
