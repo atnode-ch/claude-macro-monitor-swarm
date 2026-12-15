@@ -2,17 +2,28 @@
   "report": "ppi",
   "release_date": "2026-12-15",
   "ref": "2026-11",
-  "consensus": null,
-  "consensus_source": null,
-  "sources": [],
-  "not_found": true,
-  "recorded_at": "2026-12-14 11:09 ET",
+  "consensus": {
+    "core.chg_pct": 0.2,
+    "headline.chg_pct": -0.2
+  },
+  "consensus_source": "Unusual Whales week-ahead, 2026-12-13 (poll not named, single source)",
+  "sources": [
+    "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13"
+  ],
+  "not_found": false,
+  "recorded_at": "2026-12-15 10:38 ET",
   "history": [
     {
       "ref": "2026-11",
       "consensus": null,
       "consensus_source": null,
       "recorded_at": "2026-12-12 00:51 ET"
+    },
+    {
+      "ref": "2026-11",
+      "consensus": null,
+      "consensus_source": null,
+      "recorded_at": "2026-12-14 11:09 ET"
     }
   ]
 }

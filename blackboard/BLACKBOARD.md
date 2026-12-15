@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-15 10:37 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-15 10:38 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -8,14 +8,14 @@ _Rendered 2026-12-15 10:37 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **PPI** | 2026-11 | headline -0.1% m/m; headline 5.7% y/y; core +0.4% m/m; core 4.9% y/y | headline +0.1% m/m; headline 6.3% y/y; core -0.0% m/m; core 4.7% y/y |  |  | _pending analysis_ [source](https://www.bls.gov/news.release/ppi.htm) |
+| **PPI** | 2026-11 | headline -0.1% m/m; headline 5.7% y/y; core +0.4% m/m; core 4.9% y/y | headline +0.1% m/m; headline 6.3% y/y; core -0.0% m/m; core 4.7% y/y | core +0.2% m/m; headline -0.2% m/m | core.chg_pct +0.2, headline.chg_pct +0.1 | Headline PPI -0.1% m/m (Oct 0.1% revised), y/y 5.7% from 6.3%. Core +0.4% m/m after about 0.0% in Oct (revised from 0.3%), y/y 4.9% from 4.7%. No consensus found. Core y/y is near the top of 3 years; hot core argues against a softer CPI path. [source](https://www.bls.gov/news.release/ppi.htm) |
 | **CPI** | 2026-11 | headline -0.1% m/m; headline 3.7% y/y; core +0.2% m/m; core 2.9% y/y | headline +0.3% m/m; core +0.3% m/m | core +0.2% m/m; headline +0.0% m/m | core.chg_pct +0, headline.chg_pct -0.1 | Core CPI 0.2% m/m, in line with 0.2% consensus and down from 0.3% in Oct; headline -0.1% vs 0.0% consensus. Y/y: headline 3.7%, core 2.9% (Sep core 2.6%). Mildly dovish on momentum, but core y/y is still rising. [source](https://www.bls.gov/news.release/cpi.htm) |
 | **PCE price index** | 2026-10 | headline +0.3% m/m; headline 3.8% y/y; core +0.3% m/m; core 3.3% y/y | headline +0.5% m/m; headline 3.7% y/y; core +0.3% m/m; core 3.1% y/y | unconfirmed |  | Oct core PCE +0.29% m/m (prior 0.33%), 3.26% y/y (prior 3.14%); headline +0.32% m/m (0.50%), 3.85% y/y (3.67%). No consensus found. Core m/m eased, but y/y is 1.26pp above the 2% target and still rising. Cuts stay on hold. [source](https://www.bea.gov/data/income-saving/personal-income) |
 | **PPI** | 2026-10 | headline +0.1% m/m; headline 6.3% y/y; core -0.0% m/m; core 4.7% y/y | headline +1.4% m/m; headline 6.3% y/y; core +0.8% m/m; core 5.0% y/y | unconfirmed |  | Headline PPI +0.35% m/m vs 1.41% prior (revised), y/y 6.52% from 6.29%. Core +0.33% m/m vs 0.82%, y/y 5.04% from 5.02%. Monthly pace cooled sharply, but y/y stays high. No consensus found. Still supports a firm CPI pipeline. [source](https://www.bls.gov/news.release/ppi.htm) |
 | **CPI** | 2026-10 | headline +0.3% m/m; core +0.3% m/m | headline +0.6% m/m; headline 3.7% y/y; core +0.3% m/m; core 2.6% y/y | unconfirmed |  | Core +0.30% m/m vs +0.34% in Sep; headline +0.35% vs +0.65%. Cooler than the prior month but core is still above 0.2%. No poll consensus found (y/y not in feed), so no beat/miss call. Cuts stay on hold. [source](https://www.bls.gov/news.release/cpi.htm) |
 | **PCE price index** | 2026-09 | headline +0.5% m/m; headline 3.7% y/y; core +0.3% m/m; core 3.1% y/y | headline +0.3% m/m; headline 3.4% y/y; core +0.3% m/m; core 3.0% y/y | unconfirmed |  | Sept core PCE +0.32% m/m (Aug 0.26%), 3.12% y/y (Aug 3.03%); headline +0.49% m/m, 3.65% y/y (Aug 3.44%). No firm consensus found. Core is 1.1pp above the 2% target and rising; hawkish for yields, USD. [source](https://www.bea.gov/data/income-saving/personal-income) |
 
-**Current stance:** Inflation is hot but monthly momentum is easing. November CPI core rose 0.2% m/m (Oct 0.3%), in line with consensus; headline -0.1% m/m, y/y 3.7%, core y/y 2.9%. October core PCE was 0.29% m/m, 3.26% y/y, 1.26pp above the 2% target (headline PCE). Core m/m near 0.2% across CPI, PPI and PCE would support a softer view; one in-line CPI is not enough. Consensus figures are from a non-named poll and unconfirmed. _(updated 2026-12-11 00:51 ET)_
+**Current stance:** Inflation is hot but CPI momentum is easing. November CPI core rose 0.2% m/m (Oct 0.3%), in line; headline -0.1% m/m, y/y 3.7%, core y/y 2.9%. October core PCE 0.29% m/m, 3.26% y/y, 1.26pp above the 2% target (headline PCE). November PPI core rebounded to 0.4% m/m, y/y 4.9% (top 3% of 3 years) after a revised 0.0% in Oct, so the pipeline is not clearly cooling. Need core near 0.2% across CPI, PPI and PCE for a softer view. PPI consensus not found. _(updated 2026-12-15 10:38 ET)_
 
 ## Labor
 
@@ -139,10 +139,10 @@ November core CPI rose +0.2% m/m, in line with consensus and below October's pac
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-15 10:29 ET | 0.1 | ok |
-| Labor | 2026-12-15 10:29 ET | 0.1 | ok |
-| Growth & Activity | 2026-12-15 10:29 ET | 0.1 | ok |
-| Housing | 2026-12-15 10:29 ET | 0.1 | ok |
-| Sentiment & Surveys | 2026-12-15 10:29 ET | 0.1 | ok |
-| Central Banks & Policy | 2026-12-15 10:29 ET | 0.1 | ok |
-| Financial Conditions & Markets | 2026-12-15 10:29 ET | 0.1 | ok |
+| Inflation | 2026-12-15 10:29 ET | 0.2 | ok |
+| Labor | 2026-12-15 10:29 ET | 0.2 | ok |
+| Growth & Activity | 2026-12-15 10:29 ET | 0.2 | ok |
+| Housing | 2026-12-15 10:29 ET | 0.2 | ok |
+| Sentiment & Surveys | 2026-12-15 10:29 ET | 0.2 | ok |
+| Central Banks & Policy | 2026-12-15 10:29 ET | 0.2 | ok |
+| Financial Conditions & Markets | 2026-12-15 10:29 ET | 0.2 | ok |

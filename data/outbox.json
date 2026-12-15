@@ -1,12 +1,5 @@
 {
-  "items": [
-    {
-      "report": "uk_labour",
-      "ref": "2026-10",
-      "path": "data/releases/labor/uk_labour/2026-10.json",
-      "alert": false
-    }
-  ],
+  "items": [],
   "freshness_alerted": [
     "trade:2026-12-08",
     "fomc:2026-12-09",

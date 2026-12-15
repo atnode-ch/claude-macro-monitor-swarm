@@ -1,12 +1,21 @@
 {
   "report": "claims",
   "release_date": "2026-12-17",
-  "ref": null,
+  "ref": "2026-12-12",
   "consensus": null,
   "consensus_source": null,
   "sources": [
-    "https://www.financecalendar.com/event/us-initial-jobless-claims-december-17-2026/"
+    "https://www.financecalendar.com/event/us-initial-jobless-claims-december-17-2026/",
+    "https://finviz.com/calendar/economic/detail/IJCUSA"
   ],
   "not_found": true,
-  "recorded_at": "2026-12-14 11:09 ET"
+  "recorded_at": "2026-12-15 10:38 ET",
+  "history": [
+    {
+      "ref": null,
+      "consensus": null,
+      "consensus_source": null,
+      "recorded_at": "2026-12-14 11:09 ET"
+    }
+  ]
 }

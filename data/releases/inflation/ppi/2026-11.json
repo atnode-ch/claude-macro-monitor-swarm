@@ -20,11 +20,17 @@
     "core.yoy_pct": 4.745
   },
   "verified": true,
-  "consensus": null,
-  "consensus_source": null,
-  "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "consensus": {
+    "core.chg_pct": 0.2,
+    "headline.chg_pct": -0.2
+  },
+  "consensus_source": "Unusual Whales week-ahead, 2026-12-13 (poll not named, single source) (collected before release)",
+  "surprise": {
+    "core.chg_pct": 0.2,
+    "headline.chg_pct": 0.1
+  },
+  "read": "Headline PPI -0.1% m/m (Oct 0.1% revised), y/y 5.7% from 6.3%. Core +0.4% m/m after about 0.0% in Oct (revised from 0.3%), y/y 4.9% from 4.7%. No consensus found. Core y/y is near the top of 3 years; hot core argues against a softer CPI path.",
+  "status": "analysed",
   "context": {
     "window_from": "2023-11-01",
     "periods": 36,
@@ -148,5 +154,18 @@
       "new": 4.745,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.bls.gov/news.release/ppi.htm"
+  ],
+  "alert": {
+    "alert": true,
+    "material": true,
+    "reasons": [
+      "core.chg_pct surprise +0.2 (threshold 0.2)",
+      "core.chg_pct revisions to prior periods -0.335 (threshold 0.2)"
+    ]
+  },
+  "analysed_at": "2026-12-15 10:38 ET"
 }
