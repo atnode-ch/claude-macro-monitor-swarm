@@ -1,0 +1,100 @@
+{
+  "domain": "growth",
+  "report": "retail",
+  "name": "Retail Sales",
+  "ref": "2026-11",
+  "tier": 2,
+  "detected_at": "2026-12-16 15:57 ET",
+  "source": "fred",
+  "source_url": "https://www.census.gov/retail/index.html",
+  "metrics": {
+    "headline.chg_pct": 0.006,
+    "headline.yoy_pct": 6.248,
+    "ex_auto.chg_pct": -0.109
+  },
+  "prior": {
+    "headline.chg_pct": 0.287,
+    "headline.yoy_pct": 6.894,
+    "ex_auto.chg_pct": 0.252
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2023-11-01",
+    "periods": 36,
+    "metrics": {
+      "headline.chg_pct": {
+        "avg_3": 0.37,
+        "pct_rank": 31,
+        "min": -1.434,
+        "max": 1.658,
+        "last_as_low": "2026-07-01",
+        "last_as_high": "2026-10-01"
+      },
+      "headline.yoy_pct": {
+        "avg_3": 6.566,
+        "pct_rank": 92,
+        "min": -2.082,
+        "max": 6.894,
+        "last_as_low": "2026-08-01",
+        "last_as_high": "2026-10-01"
+      },
+      "ex_auto.chg_pct": {
+        "avg_3": 0.309,
+        "pct_rank": 25,
+        "min": -1.555,
+        "max": 1.859,
+        "last_as_low": "2026-07-01",
+        "last_as_high": "2026-10-01"
+      }
+    }
+  },
+  "revisions": [
+    {
+      "ref": "2026-09",
+      "key": "headline.chg_pct",
+      "old": 0.828,
+      "new": 0.817,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "headline.yoy_pct",
+      "old": 6.569,
+      "new": 6.557,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "ex_auto.chg_pct",
+      "old": 0.816,
+      "new": 0.785,
+      "latest": false
+    },
+    {
+      "ref": "2026-10",
+      "key": "headline.chg_pct",
+      "old": 0.212,
+      "new": 0.287,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "headline.yoy_pct",
+      "old": 6.823,
+      "new": 6.894,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "ex_auto.chg_pct",
+      "old": 0.207,
+      "new": 0.252,
+      "latest": true
+    }
+  ]
+}

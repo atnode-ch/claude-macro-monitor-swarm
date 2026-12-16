@@ -1,0 +1,131 @@
+{
+  "domain": "markets",
+  "report": "nfci",
+  "name": "Chicago Fed NFCI",
+  "ref": "2026-12-11",
+  "tier": 3,
+  "detected_at": "2026-12-16 15:57 ET",
+  "source": "fred",
+  "source_url": "https://www.chicagofed.org/research/data/nfci/current-data",
+  "metrics": {
+    "nfci.level": -0.433,
+    "nfci.diff": -0.004,
+    "anfci.level": -0.458,
+    "anfci.diff": -0.001
+  },
+  "prior": {
+    "nfci.level": -0.429,
+    "nfci.diff": -0.003,
+    "anfci.level": -0.457,
+    "anfci.diff": -0.001
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2024-12-13",
+    "periods": 104,
+    "metrics": {
+      "nfci.level": {
+        "avg_3": -0.429,
+        "pct_rank": 88,
+        "min": -0.568,
+        "max": -0.385,
+        "last_as_low": "2026-11-13",
+        "last_as_high": "2026-12-04"
+      },
+      "nfci.diff": {
+        "avg_3": -0.002,
+        "pct_rank": 32,
+        "min": -0.017,
+        "max": 0.019,
+        "last_as_low": "2026-08-07",
+        "last_as_high": "2026-12-04"
+      },
+      "anfci.level": {
+        "avg_3": -0.457,
+        "pct_rank": 84,
+        "min": -0.573,
+        "max": -0.391,
+        "last_as_low": "2026-11-13",
+        "last_as_high": "2026-12-04"
+      },
+      "anfci.diff": {
+        "avg_3": -0.0,
+        "pct_rank": 43,
+        "min": -0.025,
+        "max": 0.025,
+        "last_as_low": "2026-12-04",
+        "last_as_high": "2026-12-04"
+      }
+    }
+  },
+  "revisions": [
+    {
+      "ref": "2026-11-20",
+      "key": "nfci.diff",
+      "old": 0.007,
+      "new": 0.006,
+      "latest": false
+    },
+    {
+      "ref": "2026-11-20",
+      "key": "anfci.level",
+      "old": -0.458,
+      "new": -0.457,
+      "latest": false
+    },
+    {
+      "ref": "2026-11-27",
+      "key": "nfci.level",
+      "old": -0.423,
+      "new": -0.426,
+      "latest": false
+    },
+    {
+      "ref": "2026-11-27",
+      "key": "nfci.diff",
+      "old": 0.004,
+      "new": 0.001,
+      "latest": false
+    },
+    {
+      "ref": "2026-11-27",
+      "key": "anfci.diff",
+      "old": 0.002,
+      "new": 0.001,
+      "latest": false
+    },
+    {
+      "ref": "2026-12-04",
+      "key": "nfci.level",
+      "old": -0.422,
+      "new": -0.429,
+      "latest": true
+    },
+    {
+      "ref": "2026-12-04",
+      "key": "nfci.diff",
+      "old": 0.001,
+      "new": -0.003,
+      "latest": true
+    },
+    {
+      "ref": "2026-12-04",
+      "key": "anfci.level",
+      "old": -0.455,
+      "new": -0.457,
+      "latest": true
+    },
+    {
+      "ref": "2026-12-04",
+      "key": "anfci.diff",
+      "old": 0.001,
+      "new": -0.001,
+      "latest": true
+    }
+  ]
+}

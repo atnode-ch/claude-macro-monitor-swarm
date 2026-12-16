@@ -8,10 +8,10 @@
   "source": "fred",
   "source_url": "https://www.chicagofed.org/research/data/nfci/current-data",
   "metrics": {
-    "nfci.level": -0.422,
-    "nfci.diff": 0.001,
-    "anfci.level": -0.455,
-    "anfci.diff": 0.001
+    "nfci.level": -0.429,
+    "nfci.diff": -0.003,
+    "anfci.level": -0.457,
+    "anfci.diff": -0.001
   },
   "prior": {
     "nfci.level": -0.423,
@@ -153,5 +153,18 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-12-09 21:50 ET"
+  "analysed_at": "2026-12-09 21:50 ET",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-16 15:57 ET",
+      "vintage": null,
+      "metrics": {
+        "nfci.level": -0.422,
+        "nfci.diff": 0.001,
+        "anfci.level": -0.455,
+        "anfci.diff": 0.001
+      }
+    }
+  ],
+  "revised_at": "2026-12-16 15:57 ET"
 }

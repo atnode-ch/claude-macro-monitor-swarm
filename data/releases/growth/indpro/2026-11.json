@@ -1,0 +1,121 @@
+{
+  "domain": "growth",
+  "report": "indpro",
+  "name": "Industrial Production",
+  "ref": "2026-11",
+  "tier": 3,
+  "detected_at": "2026-12-16 15:57 ET",
+  "source": "fred",
+  "source_url": "https://www.federalreserve.gov/releases/g17/current/",
+  "metrics": {
+    "ip.chg_pct": -0.122,
+    "ip.yoy_pct": 1.841,
+    "capacity_util.level": 76.688
+  },
+  "prior": {
+    "ip.chg_pct": -0.391,
+    "ip.yoy_pct": 1.832,
+    "capacity_util.level": 76.891
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2023-11-01",
+    "periods": 36,
+    "metrics": {
+      "ip.chg_pct": {
+        "avg_3": 0.019,
+        "pct_rank": 33,
+        "min": -1.081,
+        "max": 0.831,
+        "last_as_low": "2026-10-01",
+        "last_as_high": "2026-09-01"
+      },
+      "ip.yoy_pct": {
+        "avg_3": 1.828,
+        "pct_rank": 100,
+        "min": -1.154,
+        "max": 1.841,
+        "last_as_low": "2026-10-01",
+        "last_as_high": "highest since at least 2023-11-01"
+      },
+      "capacity_util.level": {
+        "avg_3": 76.96,
+        "pct_rank": 28,
+        "min": 76.155,
+        "max": 77.73,
+        "last_as_low": "2026-03-01",
+        "last_as_high": "2026-10-01"
+      }
+    }
+  },
+  "revisions": [
+    {
+      "ref": "2026-08",
+      "key": "ip.chg_pct",
+      "old": -0.141,
+      "new": -0.015,
+      "latest": false
+    },
+    {
+      "ref": "2026-08",
+      "key": "ip.yoy_pct",
+      "old": 1.143,
+      "new": 1.313,
+      "latest": false
+    },
+    {
+      "ref": "2026-08",
+      "key": "capacity_util.level",
+      "old": 76.84,
+      "new": 76.97,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "ip.chg_pct",
+      "old": 0.602,
+      "new": 0.569,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "ip.yoy_pct",
+      "old": 1.673,
+      "new": 1.81,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "capacity_util.level",
+      "old": 77.197,
+      "new": 77.301,
+      "latest": false
+    },
+    {
+      "ref": "2026-10",
+      "key": "ip.chg_pct",
+      "old": -0.425,
+      "new": -0.391,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "ip.yoy_pct",
+      "old": 1.659,
+      "new": 1.832,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "capacity_util.level",
+      "old": 76.761,
+      "new": 76.891,
+      "latest": true
+    }
+  ]
+}
