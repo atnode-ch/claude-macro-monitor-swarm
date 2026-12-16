@@ -18,11 +18,17 @@
     "ex_auto.chg_pct": 0.252
   },
   "verified": true,
-  "consensus": null,
-  "consensus_source": null,
-  "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "consensus": {
+    "headline.chg_pct": 0.0,
+    "ex_auto.chg_pct": -0.1
+  },
+  "consensus_source": "investinglive week-ahead preview, 2026-12-13 (poll source not named)",
+  "surprise": {
+    "headline.chg_pct": 0.0,
+    "ex_auto.chg_pct": 0.0
+  },
+  "read": "Nov retail sales 0.0% m/m, in line with 0.0% consensus; ex-auto -0.1%, in line. Prior Oct revised up to 0.3% (ex-auto 0.3%). YoY 6.2% from 6.9%. Soft Q4 consumption hand-off; CARTS +0.5% ex-auto (unconfirmed) overstated.",
+  "status": "analysed",
   "context": {
     "window_from": "2023-11-01",
     "periods": 36,
@@ -96,5 +102,15 @@
       "new": 0.252,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": []
+  },
+  "analysed_at": "2026-12-16 16:06 ET"
 }

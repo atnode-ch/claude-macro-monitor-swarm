@@ -21,8 +21,8 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "Nov IP -0.1% m/m (Oct revised to -0.4%), +1.8% y/y, capacity utilization 76.688 (prior 76.891). Second straight decline, smaller. Consensus not found. Y/y is the top of the 36-month window. Soft hard data vs ISM 55.4.",
+  "status": "analysed",
   "context": {
     "window_from": "2023-11-01",
     "periods": 36,
@@ -117,5 +117,17 @@
       "new": 76.891,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.federalreserve.gov/releases/g17/current/"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-16 16:06 ET"
 }

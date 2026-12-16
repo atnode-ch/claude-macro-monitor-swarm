@@ -23,8 +23,8 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "NFCI -0.433 (prior -0.429), down 0.004, a second weekly easing. ANFCI -0.458. Still loose, no zero cross, no consensus exists. Prior week revised down 0.007 in level. Immaterial alone; does not confirm the HY and VIX stress.",
+  "status": "analysed",
   "context": {
     "window_from": "2024-12-13",
     "periods": 104,
@@ -127,5 +127,15 @@
       "new": -0.001,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-16 16:06 ET"
 }

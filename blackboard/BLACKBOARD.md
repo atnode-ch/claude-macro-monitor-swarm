@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-16 16:05 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-16 16:06 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -38,14 +38,14 @@ _Rendered 2026-12-16 16:05 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Retail Sales** | 2026-11 | headline +0.0% m/m; headline 6.2% y/y; ex auto -0.1% m/m | headline +0.3% m/m; headline 6.9% y/y; ex auto +0.3% m/m |  |  | _pending analysis_ [source](https://www.census.gov/retail/index.html) |
-| **Industrial Production** | 2026-11 | ip -0.1% m/m; ip 1.8% y/y; capacity util 76.7 | ip -0.4% m/m; ip 1.8% y/y; capacity util 76.9 |  |  | _pending analysis_ [source](https://www.federalreserve.gov/releases/g17/current/) |
+| **Retail Sales** | 2026-11 | headline +0.0% m/m; headline 6.2% y/y; ex auto -0.1% m/m | headline +0.3% m/m; headline 6.9% y/y; ex auto +0.3% m/m | headline +0.0% m/m; ex auto -0.1% m/m | headline.chg_pct +0, ex_auto.chg_pct +0 | Nov retail sales 0.0% m/m, in line with 0.0% consensus; ex-auto -0.1%, in line. Prior Oct revised up to 0.3% (ex-auto 0.3%). YoY 6.2% from 6.9%. Soft Q4 consumption hand-off; CARTS +0.5% ex-auto (unconfirmed) overstated. [source](https://www.census.gov/retail/index.html) |
+| **Industrial Production** | 2026-11 | ip -0.1% m/m; ip 1.8% y/y; capacity util 76.7 | ip -0.4% m/m; ip 1.8% y/y; capacity util 76.9 | unconfirmed |  | Nov IP -0.1% m/m (Oct revised to -0.4%), +1.8% y/y, capacity utilization 76.688 (prior 76.891). Second straight decline, smaller. Consensus not found. Y/y is the top of the 36-month window. Soft hard data vs ISM 55.4. [source](https://www.federalreserve.gov/releases/g17/current/) |
 | **Trade Balance** | 2026-10 | balance -120.3 $bn; balance -15.7 $bn chg | balance -104.5 $bn; balance +0.81 $bn chg | unconfirmed |  | October trade deficit widened 15.7bn to 120.3bn from 104.5bn (September revised from 105.0bn). Widest since 2025-03 (6th percentile of 3 years). Net exports drag on Q4 GDP after strong Q3. No consensus found. [source](https://www.census.gov/foreign-trade/Press-Release/current_press_release/index.html) |
 | **Chicago Fed CARTS retail nowcast** | 2026-11 | ex auto nominal mom 0.50 |  | unconfirmed |  | CARTS Nov ex-auto nominal +0.5% m/m preliminary (FRED CARTSPRELIM), unconfirmed, one source; Oct was 0.8% prelim, 1.0% final. Real m/m unconfirmed (FRED showed 1.2%, above nominal, so not used). A slower retail print than Oct; watch Census control group. [source](https://www.chicagofed.org/research/data/carts/current-data) |
 | **ISM Services PMI** | 2026-11 | pmi 55.8; new orders 61.9; prices paid 68.5; employment 48.9 |  | unconfirmed |  | ISM Services PMI 55.8 (54.5 in Oct), new orders 61.9 (55.9), prices 68.5 (73.0), employment 48.9 (51.4). Orders point to firm demand and easing prices, but employment slipped into contraction. No confirmed consensus. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
 | **ISM Manufacturing PMI** | 2026-11 | pmi 55.4; new orders 56.9; prices paid 70.2; employment 54.2 |  | unconfirmed |  | ISM mfg PMI 55.4 vs 55.5 in Oct, 11th month above 50. New orders 56.9 (55.5), employment 54.2 (52.4) point to firm GDP and payrolls. Prices paid 70.2 (75.2) eased but still rising. No consensus found. [source](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/) |
 
-**Current stance:** Growth: Q3 GDP revised up to 4.3% SAAR from 3.4% advance (consensus 3.5%), vs Q2 2.2%; consumer spending 4.2%. Demand strong. ISM services Nov 55.8 (Oct 54.5): new orders 61.9, prices paid 68.5, employment 48.9 is a payrolls risk. ISM manufacturing Nov 55.4. Oct IP fell 0.43% m/m. Oct trade deficit widened 15.7bn to 120.3bn, a Q4 net exports drag. CARTS Nov +0.5% (unconfirmed). Watch IP, retail control group, core capex, payrolls. _(updated 2026-12-08 18:27 ET)_
+**Current stance:** Growth: Q3 GDP revised up to 4.3% SAAR from 3.4% advance, consumer spending 4.2%, but Q4 consumption is cooling. Nov retail sales 0.0% m/m (in line), ex-auto -0.1%, Oct revised up to 0.3%; y/y 6.2% from 6.9%. ISM services Nov 55.8, prices paid 68.5, employment 48.9 is a payrolls risk. ISM manufacturing 55.4. Oct IP -0.43%, Oct trade deficit 120.3bn. CARTS +0.5% (unconfirmed) overshot. Watch control group, IP, payrolls. _(updated 2026-12-16 16:06 ET)_
 
 ## Housing
 
@@ -98,14 +98,14 @@ _Rendered 2026-12-16 16:05 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Chicago Fed NFCI** | 2026-12-11 | nfci -0.43; nfci -0.00 chg; anfci -0.46; anfci -0.00 chg | nfci -0.43; nfci -0.00 chg; anfci -0.46; anfci -0.00 chg |  |  | _pending analysis_ [source](https://www.chicagofed.org/research/data/nfci/current-data) |
+| **Chicago Fed NFCI** | 2026-12-11 | nfci -0.43; nfci -0.00 chg; anfci -0.46; anfci -0.00 chg | nfci -0.43; nfci -0.00 chg; anfci -0.46; anfci -0.00 chg | unconfirmed |  | NFCI -0.433 (prior -0.429), down 0.004, a second weekly easing. ANFCI -0.458. Still loose, no zero cross, no consensus exists. Prior week revised down 0.007 in level. Immaterial alone; does not confirm the HY and VIX stress. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W50 | hy_oas +28bp over 5d (level 3.76) |  | unconfirmed |  | HY OAS 3.76 (+28bp over 5d; W49 3.51), above the 25bp threshold; VIX 26.23 (19.26). 10y 4.93 (-13bp), 2y 4.78 (-6bp, below 18bp trigger), 10y2y 0.15 (0.22). Credit stress returns as the curve flattens. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-12-04 | nfci -0.43; nfci -0.00 chg; anfci -0.46; anfci -0.00 chg | nfci -0.42; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg | unconfirmed |  | NFCI -0.422 (prior -0.423), up 0.001, a pause after the earlier weekly rises. ANFCI -0.455. Still loose, no zero cross, no consensus exists. Prior weeks were revised down 0.006 to 0.016 in level. Immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W49 | ust_2y +21bp over 5d (level 4.84) |  | unconfirmed |  | 2y +21bp to 4.84 (W48 4.63), above the 18bp trigger; 10y 5.06 (+15bp). HY OAS 3.51 (-21bp from 3.72), VIX 19.26 (26.36): credit stress unwinds as yields rise. 10y2y 0.22 (0.28). FedWatch path unconfirmed. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-11-27 | nfci -0.43; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg | nfci -0.42; nfci +0.01 chg; anfci -0.44; anfci +0.01 chg | unconfirmed |  | NFCI -0.407 (prior -0.420, revised from -0.444 logged), up 0.013. ANFCI -0.428. Still loose, no zero cross, no consensus exists. Third weekly rise in four; tightening continues but is immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W48 | hy_oas +29bp over 5d (level 3.72) |  | unconfirmed |  | HY OAS 3.72 (+29bp over 5d, W47 3.52), above the 25bp threshold; VIX 26.36 (28.44). 2y 4.63 (-13bp), 10y 4.91 (-13bp), 10y2y flat at 0.28, 10y3m 0.55 (0.70). Credit stress persists as yields fall. [source](https://fred.stlouisfed.org/) |
 
-**Current stance:** Financial conditions remain loose but credit stress has returned for the third time in four weeks: HY OAS 3.76 (W49 3.51) and VIX 26.23 (19.26). The 10y fell 13bp to 4.93 and 10y2y narrowed to 0.15 from 0.22, while 5y5y breakeven is steady at 2.12. NFCI is not in this release, so the last reading (-0.422) stands, no zero cross. FedWatch not checked (2y move 6bp). Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5. _(updated 2026-12-12 00:51 ET)_
+**Current stance:** Financial conditions remain loose. NFCI eased to -0.433 (prior -0.429) for a second weekly decline, ANFCI -0.458, no zero cross, so the Chicago Fed gauge does not confirm the credit stress in HY OAS 3.76 (W49 3.51) and VIX 26.23 (19.26). 10y fell 13bp to 4.93, 10y2y 0.15 from 0.22, 5y5y steady at 2.12. FedWatch not checked (2y move 6bp). Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5. _(updated 2026-12-16 16:06 ET)_
 
 **Latest market levels** (as of 2026-12-11):
 
@@ -139,10 +139,10 @@ November core CPI rose +0.2% m/m, in line with consensus and below October's pac
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-16 15:57 ET | 0.1 | ok |
-| Labor | 2026-12-16 15:57 ET | 0.1 | ok |
-| Growth & Activity | 2026-12-16 15:57 ET | 0.1 | ok |
-| Housing | 2026-12-16 15:57 ET | 0.1 | ok |
-| Sentiment & Surveys | 2026-12-16 15:57 ET | 0.1 | ok |
-| Central Banks & Policy | 2026-12-16 15:57 ET | 0.1 | ok |
-| Financial Conditions & Markets | 2026-12-16 15:57 ET | 0.1 | ok |
+| Inflation | 2026-12-16 15:57 ET | 0.2 | ok |
+| Labor | 2026-12-16 15:57 ET | 0.2 | ok |
+| Growth & Activity | 2026-12-16 15:57 ET | 0.2 | ok |
+| Housing | 2026-12-16 15:57 ET | 0.2 | ok |
+| Sentiment & Surveys | 2026-12-16 15:57 ET | 0.2 | ok |
+| Central Banks & Policy | 2026-12-16 15:57 ET | 0.2 | ok |
+| Financial Conditions & Markets | 2026-12-16 15:57 ET | 0.2 | ok |
