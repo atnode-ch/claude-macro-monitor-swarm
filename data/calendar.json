@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 10:29 ET",
+  "generated_at": "2026-12-16 00:49 ET",
   "cb_meetings": {
     "fed": [
       "2021-01-27",
@@ -100,23 +100,6 @@
   },
   "events": [
     {
-      "date": "2026-12-01",
-      "time_et": "10:00",
-      "report": "ism_mfg",
-      "name": "ISM Manufacturing PMI",
-      "source": "estimate",
-      "weekday": "Tue"
-    },
-    {
-      "date": "2026-12-01",
-      "time_et": "10:00",
-      "report": "jolts",
-      "name": "JOLTS",
-      "source": "official",
-      "summary": "Job Openings and Labor Turnover Survey",
-      "weekday": "Tue"
-    },
-    {
       "date": "2026-12-03",
       "time_et": "08:30",
       "report": "claims",
@@ -150,6 +133,14 @@
       "poll_only": true,
       "vintage": "preliminary",
       "weekday": "Fri"
+    },
+    {
+      "date": "2026-12-07",
+      "time_et": "10:00",
+      "report": "jolts",
+      "name": "JOLTS",
+      "source": "estimate",
+      "weekday": "Mon"
     },
     {
       "date": "2026-12-07",
