@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-16 00:57 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-16 11:09 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -139,10 +139,10 @@ November core CPI rose +0.2% m/m, in line with consensus and below October's pac
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-16 00:50 ET | 0.1 | ok |
-| Labor | 2026-12-16 00:50 ET | 0.1 | ok |
-| Growth & Activity | 2026-12-16 00:50 ET | 0.1 | ok |
-| Housing | 2026-12-16 00:50 ET | 0.1 | ok |
-| Sentiment & Surveys | 2026-12-16 00:50 ET | 0.1 | ok |
-| Central Banks & Policy | 2026-12-16 00:50 ET | 0.1 | ok |
-| Financial Conditions & Markets | 2026-12-16 00:50 ET | 0.1 | ok |
+| Inflation | 2026-12-16 00:50 ET | 10.3 | ok |
+| Labor | 2026-12-16 00:50 ET | 10.3 | ok |
+| Growth & Activity | 2026-12-16 00:50 ET | 10.3 | ok |
+| Housing | 2026-12-16 00:50 ET | 10.3 | ok |
+| Sentiment & Surveys | 2026-12-16 00:50 ET | 10.3 | ok |
+| Central Banks & Policy | 2026-12-16 00:50 ET | 10.3 | ok |
+| Financial Conditions & Markets | 2026-12-16 00:50 ET | 10.3 | ok |
