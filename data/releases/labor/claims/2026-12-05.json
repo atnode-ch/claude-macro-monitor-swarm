@@ -8,11 +8,11 @@
   "source": "fred",
   "source_url": "https://www.dol.gov/ui/data.pdf",
   "metrics": {
-    "initial.level": 193000.0,
-    "initial.diff": 12000.0,
-    "initial_4wk.level": 191750.0,
-    "continuing.level": 1661000.0,
-    "continuing.diff": -51000.0
+    "initial.level": 195000.0,
+    "initial.diff": 14000.0,
+    "initial_4wk.level": 192250.0,
+    "continuing.level": 1683000.0,
+    "continuing.diff": 30000.0
   },
   "prior": {
     "initial.level": 181000.0,
@@ -77,9 +77,6 @@
       }
     }
   },
-  "part_dates": {
-    "continuing": "2026-11-28"
-  },
   "revisions": [
     {
       "ref": "2026-11-21",
@@ -119,5 +116,19 @@
     "material": false,
     "reasons": []
   },
-  "analysed_at": "2026-12-11 00:51 ET"
+  "analysed_at": "2026-12-11 00:51 ET",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-17 12:52 ET",
+      "vintage": null,
+      "metrics": {
+        "initial.level": 193000.0,
+        "initial.diff": 12000.0,
+        "initial_4wk.level": 191750.0,
+        "continuing.level": 1661000.0,
+        "continuing.diff": -51000.0
+      }
+    }
+  ],
+  "revised_at": "2026-12-17 12:52 ET"
 }

@@ -8,8 +8,8 @@
   "source": "fred",
   "source_url": "https://www.census.gov/construction/nrc/index.html",
   "metrics": {
-    "starts_k.level": 1309.0,
-    "starts_k.chg_pct": 9.908,
+    "starts_k.level": 1282.0,
+    "starts_k.chg_pct": 7.101,
     "permits_k.level": 1297.0,
     "permits_k.chg_pct": -7.225
   },
@@ -45,9 +45,17 @@
         "permits_k.level": 1295.0,
         "permits_k.chg_pct": -7.368
       }
+    },
+    {
+      "replaced_at": "2026-12-17 12:52 ET",
+      "vintage": null,
+      "metrics": {
+        "starts_k.level": 1309.0,
+        "starts_k.chg_pct": 9.908
+      }
     }
   ],
-  "revised_at": "2026-12-06 03:04 ET",
+  "revised_at": "2026-12-17 12:52 ET",
   "revision": [
     {
       "ref": "2026-10",

@@ -1,0 +1,9 @@
+{
+  "domain": "policy",
+  "report": "ez_hicp",
+  "ref": "2026-11",
+  "path": "data/releases/policy/ez_hicp/2026-11.json",
+  "needs_fetch": false,
+  "tier": 3,
+  "detected_at": "2026-12-17 12:52 ET"
+}

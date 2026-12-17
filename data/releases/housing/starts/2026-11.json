@@ -1,0 +1,96 @@
+{
+  "domain": "housing",
+  "report": "starts",
+  "name": "Housing Starts & Building Permits",
+  "ref": "2026-11",
+  "tier": 3,
+  "detected_at": "2026-12-17 12:52 ET",
+  "source": "fred",
+  "source_url": "https://www.census.gov/construction/nrc/index.html",
+  "metrics": {
+    "starts_k.level": 1191.0,
+    "starts_k.chg_pct": -7.098,
+    "permits_k.level": 1191.0,
+    "permits_k.chg_pct": -8.173
+  },
+  "prior": {
+    "starts_k.level": 1282.0,
+    "starts_k.chg_pct": 7.101,
+    "permits_k.level": 1297.0,
+    "permits_k.chg_pct": -7.225
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2023-11-01",
+    "periods": 36,
+    "metrics": {
+      "starts_k.level": {
+        "avg_3": 1223.333,
+        "pct_rank": 3,
+        "min": 1182.0,
+        "max": 1555.0,
+        "last_as_low": "2026-05-01",
+        "last_as_high": "2026-10-01"
+      },
+      "starts_k.chg_pct": {
+        "avg_3": -2.16,
+        "pct_rank": 19,
+        "min": -16.592,
+        "max": 21.743,
+        "last_as_low": "2026-05-01",
+        "last_as_high": "2026-10-01"
+      },
+      "permits_k.level": {
+        "avg_3": 1295.333,
+        "pct_rank": 0,
+        "min": 1191.0,
+        "max": 1570.0,
+        "last_as_low": "lowest since at least 2023-11-01",
+        "last_as_high": "2026-10-01"
+      },
+      "permits_k.chg_pct": {
+        "avg_3": -5.251,
+        "pct_rank": 3,
+        "min": -11.494,
+        "max": 10.553,
+        "last_as_low": "2026-03-01",
+        "last_as_high": "2026-10-01"
+      }
+    }
+  },
+  "revisions": [
+    {
+      "ref": "2026-09",
+      "key": "starts_k.level",
+      "old": 1191.0,
+      "new": 1197.0,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "starts_k.chg_pct",
+      "old": -6.953,
+      "new": -6.484,
+      "latest": false
+    },
+    {
+      "ref": "2026-10",
+      "key": "starts_k.level",
+      "old": 1309.0,
+      "new": 1282.0,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "starts_k.chg_pct",
+      "old": 9.908,
+      "new": 7.101,
+      "latest": true
+    }
+  ]
+}

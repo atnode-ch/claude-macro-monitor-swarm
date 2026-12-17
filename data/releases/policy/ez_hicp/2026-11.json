@@ -1,0 +1,46 @@
+{
+  "domain": "policy",
+  "report": "ez_hicp",
+  "name": "Eurozone HICP",
+  "ref": "2026-11",
+  "tier": 3,
+  "detected_at": "2026-12-17 12:52 ET",
+  "source": "fred",
+  "source_url": "https://ec.europa.eu/eurostat/web/euro-indicators",
+  "metrics": {
+    "headline.chg_pct": -0.649,
+    "headline.yoy_pct": 3.634
+  },
+  "prior": {
+    "headline.chg_pct": 0.451,
+    "headline.yoy_pct": 4.011
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2023-11-01",
+    "periods": 36,
+    "metrics": {
+      "headline.chg_pct": {
+        "avg_3": 0.14,
+        "pct_rank": 0,
+        "min": -0.649,
+        "max": 1.271,
+        "last_as_low": "lowest since at least 2023-11-01",
+        "last_as_high": "2026-10-01"
+      },
+      "headline.yoy_pct": {
+        "avg_3": 3.802,
+        "pct_rank": 94,
+        "min": 1.636,
+        "max": 4.011,
+        "last_as_low": "2026-08-01",
+        "last_as_high": "2026-10-01"
+      }
+    }
+  }
+}
