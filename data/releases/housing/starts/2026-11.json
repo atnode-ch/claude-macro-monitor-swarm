@@ -23,8 +23,8 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "November starts fell 7.1% to 1,191k SAAR after October was revised down to 1,282k from 1,309k. Permits fell 8.2% to 1,191k, the lowest in the 36 months logged. Permits lead starts, so more weakness; residential investment drag. No consensus found.",
+  "status": "analysed",
   "context": {
     "window_from": "2023-11-01",
     "periods": 36,
@@ -92,5 +92,17 @@
       "new": 7.101,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.census.gov/construction/nrc/index.html"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-17 13:01 ET"
 }

@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-17 12:59 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-17 13:01 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -23,14 +23,14 @@ _Rendered 2026-12-17 12:59 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Initial Jobless Claims** | 2026-12-12 | initial 181,000; initial -14,000 chg; initial 4wk 187,000; continuing 1,683,000; continuing +30,000 chg | initial 195,000; initial +14,000 chg; initial 4wk 192,250; continuing 1,653,000; continuing -59,000 chg |  |  | _pending analysis_ [source](https://www.dol.gov/ui/data.pdf) |
+| **Initial Jobless Claims** | 2026-12-12 | initial 181,000; initial -14,000 chg; initial 4wk 187,000; continuing 1,683,000; continuing +30,000 chg | initial 195,000; initial +14,000 chg; initial 4wk 192,250; continuing 1,653,000; continuing -59,000 chg | unconfirmed |  | Initial claims 181k, -14k from 195k (revised up from 193k); no consensus found. 4-week average 187k, lowest since at least 2024-12-14. Continuing 1.683M (week to 12-05), +30k. Layoffs low, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **UK Labour Market (ONS)** | 2026-10 | unemployment rate 4.70%; awe regular yoy 3.40; payrolled employees chg 1.00k |  | unconfirmed |  | Unconfirmed, one source (ONS): unemployment 4.7% (3M to Oct) vs 4.6% prior, regular pay 3.4% vs 3.5% prior, Nov payrolled change +1k flash. No consensus found. ONS flags HMRC pay data may understate growth by 0.2pt. Cooler pay eases BoE hike risk. [source](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest) _(single-source, unconfirmed)_ |
 | **Initial Jobless Claims** | 2026-12-05 | initial 195,000; initial +14,000 chg; initial 4wk 192,250; continuing 1,683,000; continuing +30,000 chg | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,712,000; continuing +26,000 chg | initial 190,000 | initial.level +3000 | Initial claims 193k, +12k from 181k, 3k above the 190k consensus. 4-week average 191.75k is the lowest in the 2024-12 window. Continuing 1.661M (week to 11-28), prior revised down to 1.661M from 1.73M. No turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **Non-Farm Payrolls** | 2026-11 | payrolls -6k chg; unemployment rate 4.00%; unemployment rate -0.10pp chg; ahe +0.2% m/m; ahe 3.0% y/y | payrolls +144k chg; unemployment rate 4.10%; unemployment rate -0.10pp chg; ahe +0.4% m/m; ahe 3.2% y/y | unconfirmed |  | November payrolls -6k (prior +144k), unemployment 4.0% (from 4.1%), AHE +0.21% m/m (prior 0.37%), 2.97% y/y (prior 3.18%). No consensus found. Job loss with a falling jobless rate and cooler wages; soft for hiring, benign for inflation. [source](https://www.bls.gov/news.release/empsit.htm) |
 | **Initial Jobless Claims** | 2026-11-28 | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,653,000; continuing -59,000 chg | initial 191,000; initial -11,000 chg; initial 4wk 196,500; continuing 1,730,000 | unconfirmed |  | Initial claims 181k, -10k w/w from 191k (prior revised up from 189k); consensus not found. 4-week average 194k from 196.5k, continuing 1.73M, unchanged. Layoffs low and falling, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **ADP employment** | 2026-11 | private payrolls +76k chg | private payrolls +67k chg | unconfirmed |  | ADP November private payrolls +76k vs 67k prior in the packet (October first printed at 86k). No consensus found. ADP is an imperfect NFP proxy; modest gains fit low-hire, low-fire, and add no turn signal without claims or openings. [source](https://adpemploymentreport.com/) |
 
-**Current stance:** Labour market is low-hire, low-fire in the US, with the tone softening. November payrolls -6k (prior +144k), unemployment 4.0% from 4.1%, AHE +0.21% m/m, 2.97% y/y. ADP November +76k. Claims 193k, 4-week average 191.75k, continuing 1.661M for the week to 11-28, below the 1.8M trigger. JOLTS openings 7,739k, quits 2.1%. UK: unemployment 4.7%, regular pay 3.4% (unconfirmed, one source), pay cooling eases BoE hike risk. No US labour-market turn yet. Would change on 4-week claims above 215k, continuing above 1.8M, falling openings, a second negative payroll print, or AHE m/m above 0.3%. _(updated 2026-12-15 05:05 ET)_
+**Current stance:** Labour market is low-hire, low-fire in the US, with the tone softening. November payrolls -6k (prior +144k), unemployment 4.0% from 4.1%, AHE +0.21% m/m, 2.97% y/y. ADP November +76k. Claims 181k, 4-week average 187k, continuing 1.683M (week to 12-05), below the 1.8M trigger. JOLTS openings 7,739k, quits 2.1%. UK: unemployment 4.7%, regular pay 3.4% (unconfirmed, one source). No US labour-market turn yet. Would change on 4-week claims above 215k, continuing above 1.8M, falling openings, a second negative payroll print, or AHE m/m above 0.3%. _(updated 2026-12-17 13:01 ET)_
 
 ## Growth & Activity
 
@@ -53,14 +53,14 @@ _Rendered 2026-12-17 12:59 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Housing Starts & Building Permits** | 2026-11 | starts 1,191k; starts -7.1% m/m; permits 1,191k; permits -8.2% m/m | starts 1,282k; starts +7.1% m/m; permits 1,297k; permits -7.2% m/m |  |  | _pending analysis_ [source](https://www.census.gov/construction/nrc/index.html) |
+| **Housing Starts & Building Permits** | 2026-11 | starts 1,191k; starts -7.1% m/m; permits 1,191k; permits -8.2% m/m | starts 1,282k; starts +7.1% m/m; permits 1,297k; permits -7.2% m/m | unconfirmed |  | November starts fell 7.1% to 1,191k SAAR after October was revised down to 1,282k from 1,309k. Permits fell 8.2% to 1,191k, the lowest in the 36 months logged. Permits lead starts, so more weakness; residential investment drag. No consensus found. [source](https://www.census.gov/construction/nrc/index.html) |
 | **Existing Home Sales** | 2026-11 | sales 3.49m; sales -6.2% m/m | sales 3.72m; sales -6.3% m/m | unconfirmed |  | Existing home sales fell 6.2% to 3.49M SAAR from a revised 3.72M (Oct was 3.75M), the lowest in the 12-month history logged here. No consensus found. Closings lag the 7.4% mortgage rate rise; affordability stress and a residential investment drag, negative for builders and REITs. [source](https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales) |
 | **New Home Sales** | 2026-10 | sales 701k; sales +14.2% m/m | sales 614k; sales -9.7% m/m | unconfirmed |  | New home sales rose 14.2% to 701k SAAR in October from a revised 614k (September first printed 676k). No consensus found. Contract signings rebounded, but the gain is off a downward-revised base and the level is only 3.7% above the first September print. [source](https://www.census.gov/construction/nrs/index.html) |
 | **Housing Starts & Building Permits** | 2026-10 | starts 1,282k; starts +7.1% m/m; permits 1,297k; permits -7.2% m/m | starts 1,191k; starts -7.0% m/m; permits 1,398k; permits -0.4% m/m | unconfirmed |  | October permits revised up to 1,297k from 1,295k, a 7.2% drop from 1,398k (was -7.4%). Starts unchanged at 1,309k, up 9.9%. The revision is minor; permits still lead starts lower. No consensus found. [source](https://www.census.gov/construction/nrc/index.html) |
 | **Existing Home Sales** | 2026-10 | sales 3.72m; sales -6.3% m/m | sales 3.97m; sales +1.0% m/m | unconfirmed |  | Existing home sales fell 5.5% to 3.75M SAAR from a revised 3.97M. No consensus found. Closings lag, so this reflects the Aug/Sep rate rise to near 7.4%. Confirms affordability stress and a residential investment drag; negative for builders and REITs. [source](https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales) |
 | **New Home Sales** | 2026-09 | sales 614k; sales -9.7% m/m | sales 680k; sales +5.1% m/m | unconfirmed |  | New home sales were 676k SAAR in September, down 0.6% from 680k after +5.1% in the prior period. No consensus found. A flat print at this level on a leading contract series does not confirm further deterioration but shows no recovery. [source](https://www.census.gov/construction/nrs/index.html) |
 
-**Current stance:** Housing is weak and still deteriorating at the closing stage. Existing sales fell 6.2% to 3.49M SAAR in November, the lowest in the 12 months logged, after October was revised down to 3.72M. New home sales rose 14.2% to 701k in October from a downward-revised September, and starts rebounded 9.9% to 1,309k, but permits at 1,297k are below the 1,350k warning level, so the starts bounce is likely to fade. Residential investment stays a GDP drag. A new home sales print above 700k and a rebound in existing sales would ease the concern; view is provisional. _(updated 2026-12-09 21:50 ET)_
+**Current stance:** Housing is weak and still deteriorating at both ends. Existing sales fell 6.2% to 3.49M SAAR in November, the lowest in the 12 months logged. November starts fell 7.1% to 1,191k and permits fell 8.2% to 1,191k, the lowest in the 36 months logged and below the 1,350k warning level. October starts were revised down to 1,282k, so the bounce was smaller than first reported. Residential investment stays a GDP drag. Permits recovering above 1,300k and a rebound in existing sales would ease the concern; view is provisional. _(updated 2026-12-17 13:01 ET)_
 
 ## Sentiment & Surveys
 
@@ -83,14 +83,14 @@ _Rendered 2026-12-17 12:59 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **BoE decision** | 2026-12-17 | rate 4.00%; rate +0bp | rate 4.00% |  |  | _pending analysis_ [source](https://www.bankofengland.co.uk/monetary-policy) |
-| **Eurozone HICP** | 2026-11 | headline -0.6% m/m; headline 3.6% y/y | headline +0.5% m/m; headline 4.0% y/y |  |  | _pending analysis_ [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
+| **BoE decision** | 2026-12-17 | rate 4.00%; rate +0bp | rate 4.00% | rate 4.00%; rate +0bp | rate.level +0, rate.change_bp +0 | BoE held at 4.0%, in line with the narrow poll majority, but 5-4 with 4 voting to hike (8-1 in November). February hike is 'possible'. Hawkish hold: supports GBP and gilt yields. Vote from BoE page only. [source](https://www.bankofengland.co.uk/monetary-policy) |
+| **Eurozone HICP** | 2026-11 | headline -0.6% m/m; headline 3.6% y/y | headline +0.5% m/m; headline 4.0% y/y | headline 3.9% y/y | headline.yoy_pct -0.3 | HICP yoy 3.6% vs 3.9% consensus (unconfirmed) and 4.0% prior; m/m -0.6%, lowest of the 36 periods in the log. Energy-led cooling. Dovish for a December ECB hike, EUR and bunds; relief for equities. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 | **FOMC decision** | 2026-12-09 | rate 4.25%; rate +25bp; rate lower 4.00% | rate 4.00% | unconfirmed |  | Fed hiked 25bp to 4.00-4.25% on 2026-12-09, unanimous 12-0 (Oct: hold, 10-2 with two hike dissents). Hawkish: 'inflation remains elevated'; 2026 SEP median 4.1%, 2027 4.6%. Hike was priced (FedWatch ~93% on Dec 3). Supports USD and yields; equities, gold exposed. [source](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
 | **Eurozone HICP** | 2026-10 | headline +0.5% m/m; headline 4.0% y/y | headline +0.6% m/m; headline 3.8% y/y | headline 4.0% y/y | headline.yoy_pct +0 | HICP yoy 4.01% vs 4.0% consensus (unconfirmed, in line) and 3.76% prior; m/m 0.45% vs 0.62% prior. Energy-led, core flash 2.5% unchanged. Keeps a December ECB hike live: hawkish EUR and bunds, pressure on equities. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 | **Eurozone GDP** | 2026-Q3 | real gdp +0.4% q/q; real gdp 1.3% y/y | real gdp +0.6% q/q; real gdp 1.2% y/y | real gdp +0.2% q/q; real gdp 1.1% y/y | real_gdp.chg_pct +0.2, real_gdp.yoy_pct +0.2 | Euro-area Q3 GDP revised down to 0.385% q/q from 0.411% and y/y to 1.267% from 1.283% (both 0.4% and 1.3% as published). Still above the 0.2% and 1.1% consensus, so the growth backdrop for a December ECB hike is little changed. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 | **BoE decision** | 2026-11-05 | rate 4.00%; rate +25bp | rate 3.75% | unconfirmed |  | BoE hiked 25bp to 4.0% from 3.75%, 8-1 with Mann wanting 50bp. Guidance conditional, not on a pre-set path. Hawkish for GBP and gilts. Vote from BoE page only, unconfirmed by a second source. [source](https://www.bankofengland.co.uk/monetary-policy) |
 
-**Current stance:** Policy stance is hawkish. The Fed hiked 25bp to 4.00-4.25% on 2026-12-09, 12-0, after the 10-2 hold on 2026-10-28 with two hike dissents. The statement says inflation remains elevated; SEP median is 4.1% for end-2026 and 4.6% for end-2027. The ECB held at 2.50% on 2026-10-29 (tone unconfirmed); the BoE hiked 25bp to 4.0% on 2026-11-05, 8-1. Euro-area HICP 4.01% yoy keeps a December ECB hike in play. Softer inflation or lower energy would ease the view. _(updated 2026-12-12 00:51 ET)_
+**Current stance:** Policy stance is hawkish but the euro-area leg is softening. The Fed hiked 25bp to 4.00-4.25% on 2026-12-09, 12-0; SEP median 4.1% for end-2026 and 4.6% for end-2027. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1. The ECB held at 2.50% on 2026-10-29 (tone unconfirmed). Euro-area HICP fell to 3.6% yoy in November from 4.0%, below consensus, which weakens the case for a December ECB hike. Firmer core or an energy rebound would restore it. _(updated 2026-12-17 13:01 ET)_
 
 ## Financial Conditions & Markets
 
@@ -139,10 +139,10 @@ November core CPI rose +0.2% m/m, in line with consensus and below October's pac
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-17 12:52 ET | 0.1 | ok |
-| Labor | 2026-12-17 12:52 ET | 0.1 | ok |
-| Growth & Activity | 2026-12-17 12:52 ET | 0.1 | ok |
-| Housing | 2026-12-17 12:52 ET | 0.1 | ok |
-| Sentiment & Surveys | 2026-12-17 12:52 ET | 0.1 | ok |
-| Central Banks & Policy | 2026-12-17 12:52 ET | 0.1 | ok |
-| Financial Conditions & Markets | 2026-12-17 12:52 ET | 0.1 | ok |
+| Inflation | 2026-12-17 12:52 ET | 0.2 | ok |
+| Labor | 2026-12-17 12:52 ET | 0.2 | ok |
+| Growth & Activity | 2026-12-17 12:52 ET | 0.2 | ok |
+| Housing | 2026-12-17 12:52 ET | 0.2 | ok |
+| Sentiment & Surveys | 2026-12-17 12:52 ET | 0.2 | ok |
+| Central Banks & Policy | 2026-12-17 12:52 ET | 0.2 | ok |
+| Financial Conditions & Markets | 2026-12-17 12:52 ET | 0.2 | ok |

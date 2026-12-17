@@ -15,13 +15,33 @@
     "rate.level": 4.0
   },
   "verified": true,
-  "consensus": null,
-  "consensus_source": null,
-  "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "consensus": {
+    "rate.level": 4.0,
+    "rate.change_bp": 0.0
+  },
+  "consensus_source": "Reuters poll, 2026-12-08 to 2026-12-10 (30 of 56 economists expected a hold, 26 a hike), via https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/",
+  "surprise": {
+    "rate.level": 0.0,
+    "rate.change_bp": 0.0
+  },
+  "read": "BoE held at 4.0%, in line with the narrow poll majority, but 5-4 with 4 voting to hike (8-1 in November). February hike is 'possible'. Hawkish hold: supports GBP and gilt yields. Vote from BoE page only.",
+  "status": "analysed",
   "needs_fetch": [
     "vote_split",
     "guidance_tone"
-  ]
+  ],
+  "fields": {
+    "vote_split": "5-4 (4 for a 25bp hike: Greene, Lombardelli, Mann, Pill)",
+    "guidance_tone": "cautiously hawkish hold; further increase as soon as February is possible"
+  },
+  "sources": [
+    "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": []
+  },
+  "analysed_at": "2026-12-17 13:01 ET"
 }

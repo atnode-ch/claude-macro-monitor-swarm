@@ -1,9 +1,0 @@
-{
-  "domain": "housing",
-  "report": "starts",
-  "ref": "2026-11",
-  "path": "data/releases/housing/starts/2026-11.json",
-  "needs_fetch": false,
-  "tier": 3,
-  "detected_at": "2026-12-17 12:52 ET"
-}

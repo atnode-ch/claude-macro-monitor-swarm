@@ -1,8 +1,8 @@
 {
   "domain": "housing",
-  "stance": "Housing is weak and still deteriorating at the closing stage. Existing sales fell 6.2% to 3.49M SAAR in November, the lowest in the 12 months logged, after October was revised down to 3.72M. New home sales rose 14.2% to 701k in October from a downward-revised September, and starts rebounded 9.9% to 1,309k, but permits at 1,297k are below the 1,350k warning level, so the starts bounce is likely to fade. Residential investment stays a GDP drag. A new home sales print above 700k and a rebound in existing sales would ease the concern; view is provisional.",
-  "updated_at": "2026-12-09 21:50 ET",
-  "from": "existing_home 2026-11",
+  "stance": "Housing is weak and still deteriorating at both ends. Existing sales fell 6.2% to 3.49M SAAR in November, the lowest in the 12 months logged. November starts fell 7.1% to 1,191k and permits fell 8.2% to 1,191k, the lowest in the 36 months logged and below the 1,350k warning level. October starts were revised down to 1,282k, so the bounce was smaller than first reported. Residential investment stays a GDP drag. Permits recovering above 1,300k and a rebound in existing sales would ease the concern; view is provisional.",
+  "updated_at": "2026-12-17 13:01 ET",
+  "from": "starts 2026-11",
   "history": [
     {
       "stance": "Housing is weak at a low level, with a tentative stabilisation signal. New home sales rose 14.2% to 701k SAAR in October, but from a September revised down to 614k from 676k. October starts rebounded 9.9% to 1,309k, while permits fell 7.4% to 1,295k, below the 1,350k warning level, so the starts bounce is likely to fade. Existing sales were 3.75M with mortgage rates near 7.4%. Residential investment stays a GDP drag. Another print above 700k would ease the concern; View is provisional.",
@@ -13,6 +13,11 @@
       "stance": "Housing is weak at a low level, with a tentative stabilisation signal. New home sales rose 14.2% to 701k SAAR in October, but from a September revised down to 614k from 676k. October starts rebounded 9.9% to 1,309k, while permits fell 7.2% to 1,297k (revised from 1,295k), below the 1,350k warning level, so the starts bounce is likely to fade. Existing sales were 3.75M with mortgage rates near 7.4%. Residential investment stays a GDP drag. Another print above 700k would ease the concern; view is provisional.",
       "updated_at": "2026-12-06 03:07 ET",
       "from": "starts 2026-10"
+    },
+    {
+      "stance": "Housing is weak and still deteriorating at the closing stage. Existing sales fell 6.2% to 3.49M SAAR in November, the lowest in the 12 months logged, after October was revised down to 3.72M. New home sales rose 14.2% to 701k in October from a downward-revised September, and starts rebounded 9.9% to 1,309k, but permits at 1,297k are below the 1,350k warning level, so the starts bounce is likely to fade. Residential investment stays a GDP drag. A new home sales print above 700k and a rebound in existing sales would ease the concern; view is provisional.",
+      "updated_at": "2026-12-09 21:50 ET",
+      "from": "existing_home 2026-11"
     }
   ]
 }

@@ -16,11 +16,15 @@
     "headline.yoy_pct": 4.011
   },
   "verified": true,
-  "consensus": null,
-  "consensus_source": null,
-  "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "consensus": {
+    "headline.yoy_pct": 3.9
+  },
+  "consensus_source": "Reuters poll as reported by investinglive/CNBC, 2026-12-01 flash (unconfirmed, secondary report)",
+  "surprise": {
+    "headline.yoy_pct": -0.3
+  },
+  "read": "HICP yoy 3.6% vs 3.9% consensus (unconfirmed) and 4.0% prior; m/m -0.6%, lowest of the 36 periods in the log. Energy-led cooling. Dovish for a December ECB hike, EUR and bunds; relief for equities.",
+  "status": "analysed",
   "context": {
     "window_from": "2023-11-01",
     "periods": 36,
@@ -42,5 +46,18 @@
         "last_as_high": "2026-10-01"
       }
     }
-  }
+  },
+  "fields": null,
+  "sources": [
+    "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/",
+    "https://gmk.center/en/news/eurozone-inflation-slowed-to-3-7-in-november/"
+  ],
+  "alert": {
+    "alert": true,
+    "material": true,
+    "reasons": [
+      "headline.yoy_pct surprise -0.3 (threshold 0.2)"
+    ]
+  },
+  "analysed_at": "2026-12-17 13:01 ET"
 }
