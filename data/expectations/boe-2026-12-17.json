@@ -1,11 +1,11 @@
 {
   "bank": "boe",
   "meeting": "2026-12-17",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "market": {
     "move_bp": 25,
-    "probability_pct": 90,
-    "source": "Reuters report via Global Banking & Finance, 2026-12-10: markets price a near 90% chance of a BoE hike this month (LSEG data)"
+    "probability_pct": 74,
+    "source": "LSEG data cited by Reuters via Khaleej Times, 2026-12-14: nearly 74% chance of a BoE hike this week, 25% hold"
   },
   "survey": {
     "median_bp": 0,
@@ -13,12 +13,11 @@
     "source": "Reuters poll, 2026-12-08 to 12-10: 30 of 56 economists expect a hold at 4.00%, 26 expect a 25bp hike"
   },
   "sources": [
-    "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/",
-    "https://www.fxstreet.com/news//poll-boe-rates-hold-at-4-favored-by-economists-reuters-202612101604",
-    "https://www.rsmuk.com/insights/economic-voice/bank-of-england-december-rate-hike-likely-but-a-close-call"
+    "https://www.khaleejtimes.com/business/goldman-sachs-expects-boe-to-hike-rates-this-week-hold-likely-in-2027-2",
+    "https://www.fxstreet.com/news//poll-boe-rates-hold-at-4-favored-by-economists-reuters-202612101604"
   ],
-  "note": "Rechecked 12-16: no newer dated pricing or poll found. A reported 34 of 60 hike poll is still unconfirmed. Market near 90% hike, poll split.",
-  "recorded_at": "2026-12-16 16:06 ET",
+  "note": "Hike odds eased to about 74% (LSEG, 12-14) from about 90% on 12-10. Goldman, UBS and Standard Chartered call a hike; Danske expects a hold. No newer poll found.",
+  "recorded_at": "2026-12-16 20:57 ET",
   "history": [
     {
       "as_of": "2026-10-23",
@@ -165,6 +164,19 @@
         "move_bp": 25,
         "probability_pct": 90,
         "source": "Reuters report via Global Banking & Finance, 2026-12-10: markets price a near 90% chance of a BoE hike this month (pricing source not named)"
+      },
+      "survey": {
+        "median_bp": 0,
+        "share_pct": 53.6,
+        "source": "Reuters poll, 2026-12-08 to 12-10: 30 of 56 economists expect a hold at 4.00%, 26 expect a 25bp hike"
+      }
+    },
+    {
+      "as_of": "2026-12-10",
+      "market": {
+        "move_bp": 25,
+        "probability_pct": 90,
+        "source": "Reuters report via Global Banking & Finance, 2026-12-10: markets price a near 90% chance of a BoE hike this month (LSEG data)"
       },
       "survey": {
         "median_bp": 0,

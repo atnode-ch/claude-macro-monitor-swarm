@@ -1,24 +1,5 @@
 {
-  "items": [
-    {
-      "report": "indpro",
-      "ref": "2026-11",
-      "path": "data/releases/growth/indpro/2026-11.json",
-      "alert": false
-    },
-    {
-      "report": "nfci",
-      "ref": "2026-12-11",
-      "path": "data/releases/markets/nfci/2026-12-11.json",
-      "alert": false
-    },
-    {
-      "report": "retail",
-      "ref": "2026-11",
-      "path": "data/releases/growth/retail/2026-11.json",
-      "alert": false
-    }
-  ],
+  "items": [],
   "freshness_alerted": [
     "trade:2026-12-08",
     "fomc:2026-12-09",

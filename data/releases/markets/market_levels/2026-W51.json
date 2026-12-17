@@ -27,11 +27,23 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "HY OAS 3.91 (+31bp over 5d; W50 3.76), above the 25bp threshold; VIX 25.4 (26.23). 2y 4.67 (-11bp, below 18bp trigger), 10y 4.84 (-9bp), 10y2y 0.17 (0.15), 5y5y 2.11 (2.12). Credit widens as yields fall.",
+  "status": "analysed",
   "signals": [
     "hy_oas +31bp over 5d (level 3.91)"
   ],
   "fedwatch_check_needed": false,
-  "as_of": "2026-12-15"
+  "as_of": "2026-12-15",
+  "fields": null,
+  "sources": [
+    "https://fred.stlouisfed.org/"
+  ],
+  "alert": {
+    "alert": true,
+    "material": true,
+    "reasons": [
+      "market move: hy_oas +31bp over 5d (level 3.91)"
+    ]
+  },
+  "analysed_at": "2026-12-16 20:57 ET"
 }

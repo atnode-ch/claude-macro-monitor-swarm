@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-16 20:56 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-16 20:57 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -98,14 +98,14 @@ _Rendered 2026-12-16 20:56 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Market levels (curve, spreads, breakevens, vol)** | 2026-W51 | hy_oas +31bp over 5d (level 3.91) |  |  |  | _pending analysis_ [source](https://fred.stlouisfed.org/) |
+| **Market levels (curve, spreads, breakevens, vol)** | 2026-W51 | hy_oas +31bp over 5d (level 3.91) |  | unconfirmed |  | HY OAS 3.91 (+31bp over 5d; W50 3.76), above the 25bp threshold; VIX 25.4 (26.23). 2y 4.67 (-11bp, below 18bp trigger), 10y 4.84 (-9bp), 10y2y 0.17 (0.15), 5y5y 2.11 (2.12). Credit widens as yields fall. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-12-11 | nfci -0.43; nfci -0.00 chg; anfci -0.46; anfci -0.00 chg | nfci -0.43; nfci -0.00 chg; anfci -0.46; anfci -0.00 chg | unconfirmed |  | NFCI -0.433 (prior -0.429), down 0.004, a second weekly easing. ANFCI -0.458. Still loose, no zero cross, no consensus exists. Prior week revised down 0.007 in level. Immaterial alone; does not confirm the HY and VIX stress. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W50 | hy_oas +28bp over 5d (level 3.76) |  | unconfirmed |  | HY OAS 3.76 (+28bp over 5d; W49 3.51), above the 25bp threshold; VIX 26.23 (19.26). 10y 4.93 (-13bp), 2y 4.78 (-6bp, below 18bp trigger), 10y2y 0.15 (0.22). Credit stress returns as the curve flattens. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-12-04 | nfci -0.43; nfci -0.00 chg; anfci -0.46; anfci -0.00 chg | nfci -0.42; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg | unconfirmed |  | NFCI -0.422 (prior -0.423), up 0.001, a pause after the earlier weekly rises. ANFCI -0.455. Still loose, no zero cross, no consensus exists. Prior weeks were revised down 0.006 to 0.016 in level. Immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W49 | ust_2y +21bp over 5d (level 4.84) |  | unconfirmed |  | 2y +21bp to 4.84 (W48 4.63), above the 18bp trigger; 10y 5.06 (+15bp). HY OAS 3.51 (-21bp from 3.72), VIX 19.26 (26.36): credit stress unwinds as yields rise. 10y2y 0.22 (0.28). FedWatch path unconfirmed. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-11-27 | nfci -0.43; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg | nfci -0.42; nfci +0.01 chg; anfci -0.44; anfci +0.01 chg | unconfirmed |  | NFCI -0.407 (prior -0.420, revised from -0.444 logged), up 0.013. ANFCI -0.428. Still loose, no zero cross, no consensus exists. Third weekly rise in four; tightening continues but is immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 
-**Current stance:** Financial conditions remain loose. NFCI eased to -0.433 (prior -0.429) for a second weekly decline, ANFCI -0.458, no zero cross, so the Chicago Fed gauge does not confirm the credit stress in HY OAS 3.76 (W49 3.51) and VIX 26.23 (19.26). 10y fell 13bp to 4.93, 10y2y 0.15 from 0.22, 5y5y steady at 2.12. FedWatch not checked (2y move 6bp). Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5. _(updated 2026-12-16 16:06 ET)_
+**Current stance:** Financial conditions remain loose on the Chicago Fed gauge (last NFCI -0.433, W50), which does not confirm the HY stress: HY OAS 3.91 (+31bp over 5d; W50 3.76), VIX 25.4. 2y fell 11bp to 4.67, 10y 4.84, 10y2y 0.17 from 0.15, 5y5y steady at 2.11. FedWatch not checked (2y move below 18bp). Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5. _(updated 2026-12-16 20:57 ET)_
 
 **Latest market levels** (as of 2026-12-15):
 
