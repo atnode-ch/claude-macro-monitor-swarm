@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-17 13:01 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-17 17:06 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -107,22 +107,22 @@ _Rendered 2026-12-17 13:01 ET from data/. Do not edit by hand; edit data/ or rer
 
 **Current stance:** Financial conditions remain loose on the Chicago Fed gauge (last NFCI -0.433, W50), which does not confirm the HY stress: HY OAS 3.91 (+31bp over 5d; W50 3.76), VIX 25.4. 2y fell 11bp to 4.67, 10y 4.84, 10y2y 0.17 from 0.15, 5y5y steady at 2.11. FedWatch not checked (2y move below 18bp). Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5. _(updated 2026-12-16 20:57 ET)_
 
-**Latest market levels** (as of 2026-12-15):
+**Latest market levels** (as of 2026-12-16):
 
 | Series | Level | 1d | 5d | Unit |
 |---|---|---|---|---|
-| ust_10y | 4.84 | -2 | -17 | bp |
-| ust_2y | 4.67 | -5 | -16 | bp |
-| ust_3m | 4.39 | +0 | +2 | bp |
-| curve_10y2y | 0.17 | +3 | -1 | bp |
-| curve_10y3m | 0.45 | -2 | -19 | bp |
-| hy_oas | 3.91 | +6 | +31 | bp |
-| ig_oas | 1.03 | +2 | +8 | bp |
-| be_5y5y | 2.11 | +2 | -2 | bp |
-| be_10y | 2.07 | -1 | -6 | bp |
-| real_10y | 2.77 | -1 | -11 | bp |
-| sofr | 4.20 | +6 | +29 | bp |
-| vix | 25.40 | +1 | +4 | pts |
+| ust_10y | 4.90 | +6 | -2 | bp |
+| ust_2y | 4.71 | +4 | -7 | bp |
+| ust_3m | 4.39 | +0 | +1 | bp |
+| curve_10y2y | 0.19 | +2 | +5 | bp |
+| curve_10y3m | 0.51 | +6 | -3 | bp |
+| hy_oas | 3.89 | -2 | +24 | bp |
+| ig_oas | 1.03 | +0 | +8 | bp |
+| be_5y5y | 2.11 | +0 | +3 | bp |
+| be_10y | 2.09 | +2 | -2 | bp |
+| real_10y | 2.81 | +4 | +0 | bp |
+| sofr | 4.18 | -2 | +27 | bp |
+| vix | 23.77 | -2 | +3 | pts |
 | usd_broad | 125.16 | -0 | +1 | pts |
 
 ## Macro Synthesis
@@ -139,10 +139,10 @@ November core CPI rose +0.2% m/m, in line with consensus and below October's pac
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-17 12:52 ET | 0.2 | ok |
-| Labor | 2026-12-17 12:52 ET | 0.2 | ok |
-| Growth & Activity | 2026-12-17 12:52 ET | 0.2 | ok |
-| Housing | 2026-12-17 12:52 ET | 0.2 | ok |
-| Sentiment & Surveys | 2026-12-17 12:52 ET | 0.2 | ok |
-| Central Banks & Policy | 2026-12-17 12:52 ET | 0.2 | ok |
-| Financial Conditions & Markets | 2026-12-17 12:52 ET | 0.2 | ok |
+| Inflation | 2026-12-17 16:58 ET | 0.1 | ok |
+| Labor | 2026-12-17 16:58 ET | 0.1 | ok |
+| Growth & Activity | 2026-12-17 16:58 ET | 0.1 | ok |
+| Housing | 2026-12-17 16:58 ET | 0.1 | ok |
+| Sentiment & Surveys | 2026-12-17 16:58 ET | 0.1 | ok |
+| Central Banks & Policy | 2026-12-17 16:58 ET | 0.1 | ok |
+| Financial Conditions & Markets | 2026-12-17 16:58 ET | 0.1 | ok |
