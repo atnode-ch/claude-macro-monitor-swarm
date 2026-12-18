@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-18 11:09 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-18 12:45 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -68,7 +68,7 @@ _Rendered 2026-12-18 11:09 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **UMich Consumer Sentiment** | 2026-12 | sentiment 55.7; sentiment +4.2 chg; infl exp 1y 3.50; infl exp 1y -0.20 chg; infl exp 5y 3.20; infl exp 5y -0.10 chg | sentiment 51.5; sentiment +3.5 chg; infl exp 1y 3.70; infl exp 1y -1.0 chg; infl exp 5y 3.50; infl exp 5y +0.10 chg | sentiment 53.0 | sentiment.level +2.7 | 5y inflation expectations revised to 3.2% from 3.3% (diff -0.1, was -0.2), now below November's 3.3%. Sentiment 55.7 (preliminary, vs 53.0 consensus) and 1y 3.5% unchanged. Slightly less hawkish on Fed anchoring. [source](https://www.sca.isr.umich.edu/) |
+| **UMich Consumer Sentiment** | 2026-12 | sentiment 56.4; sentiment +4.9 chg; infl exp 1y 3.50; infl exp 1y -0.20 chg; infl exp 5y 3.20; infl exp 5y -0.10 chg | sentiment 51.5; sentiment +3.5 chg; infl exp 1y 3.70; infl exp 1y -1.0 chg; infl exp 5y 3.50; infl exp 5y +0.10 chg | sentiment 53.0 | sentiment.level +2.7 | 5y inflation expectations revised to 3.2% from 3.3% (diff -0.1, was -0.2), now below November's 3.3%. Sentiment 55.7 (preliminary, vs 53.0 consensus) and 1y 3.5% unchanged. Slightly less hawkish on Fed anchoring. [source](https://www.sca.isr.umich.edu/) |
 | **UMich Consumer Sentiment (final)** | 2026-11 | sentiment 51.5; sentiment +3.5 chg; infl exp 1y 3.70; infl exp 1y -1.0 chg; infl exp 5y 3.30; infl exp 5y -0.20 chg | sentiment 48.0; sentiment -0.10 chg; infl exp 1y 4.70; infl exp 1y +0.10 chg; infl exp 5y 3.50; infl exp 5y +0.10 chg | unconfirmed |  | Final sentiment 51.5, up 3.5 from 48.0 in October and above the 51.0 preliminary. 1y inflation expectations fell to 3.7% from 4.7%; 5y eased to 3.3% from 3.5%, a less hawkish Fed anchoring signal. [source](https://www.sca.isr.umich.edu/) |
 | **German Ifo Business Climate** | 2026-11 | business climate 90.6; current assessment 89.4; expectations 91.9 |  | business climate 90.5; current assessment 89.5; expectations 92.0 | business_climate +0.1, current_assessment -0.1, expectations -0.1 | Ifo climate 90.6 vs 90.1 in October (revised), in line with consensus 90.5 to 90.6. Current 89.4 (88.8), expectations 91.9 (91.5), both a touch under consensus. Services and trade up, manufacturing down. Mild EUR support. [source](https://www.ifo.de/en/ifo-business-climate-index) |
 | **Conference Board Consumer Confidence** | 2026-11 | index 103.3; expectations 83.6; jobs plentiful minus hard 12.4 |  | unconfirmed |  | Conference Board index 103.3 vs 91.9 in Oct (revised, +11.4); Expectations 83.6, back above the 80 level. Jobs plentiful 30.8% minus hard 18.4% = 12.4 vs 5.3. No consensus found. One source, unconfirmed. [source](https://www.conference-board.org/topics/consumer-confidence) _(single-source, unconfirmed)_ |
@@ -83,12 +83,12 @@ _Rendered 2026-12-18 11:09 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **ECB decision** | 2026-12-17 | rate 2.50%; rate +0bp | rate 2.50% |  |  | _pending analysis_ [source](https://www.ecb.europa.eu/press/govcdec/html/index.en.html) |
 | **BoE decision** | 2026-12-17 | rate 4.00%; rate +0bp | rate 4.00% | rate 4.00%; rate +0bp | rate.level +0, rate.change_bp +0 | BoE held at 4.0%, in line with the narrow poll majority, but 5-4 with 4 voting to hike (8-1 in November). February hike is 'possible'. Hawkish hold: supports GBP and gilt yields. Vote from BoE page only. [source](https://www.bankofengland.co.uk/monetary-policy) |
 | **Eurozone HICP** | 2026-11 | headline -0.6% m/m; headline 3.6% y/y | headline +0.5% m/m; headline 4.0% y/y | headline 3.9% y/y | headline.yoy_pct -0.3 | HICP yoy 3.6% vs 3.9% consensus (unconfirmed) and 4.0% prior; m/m -0.6%, lowest of the 36 periods in the log. Energy-led cooling. Dovish for a December ECB hike, EUR and bunds; relief for equities. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 | **FOMC decision** | 2026-12-09 | rate 4.25%; rate +25bp; rate lower 4.00% | rate 4.00% | unconfirmed |  | Fed hiked 25bp to 4.00-4.25% on 2026-12-09, unanimous 12-0 (Oct: hold, 10-2 with two hike dissents). Hawkish: 'inflation remains elevated'; 2026 SEP median 4.1%, 2027 4.6%. Hike was priced (FedWatch ~93% on Dec 3). Supports USD and yields; equities, gold exposed. [source](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
 | **Eurozone HICP** | 2026-10 | headline +0.5% m/m; headline 4.0% y/y | headline +0.6% m/m; headline 3.8% y/y | headline 4.0% y/y | headline.yoy_pct +0 | HICP yoy 4.01% vs 4.0% consensus (unconfirmed, in line) and 3.76% prior; m/m 0.45% vs 0.62% prior. Energy-led, core flash 2.5% unchanged. Keeps a December ECB hike live: hawkish EUR and bunds, pressure on equities. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
 | **Eurozone GDP** | 2026-Q3 | real gdp +0.4% q/q; real gdp 1.3% y/y | real gdp +0.6% q/q; real gdp 1.2% y/y | real gdp +0.2% q/q; real gdp 1.1% y/y | real_gdp.chg_pct +0.2, real_gdp.yoy_pct +0.2 | Euro-area Q3 GDP revised down to 0.385% q/q from 0.411% and y/y to 1.267% from 1.283% (both 0.4% and 1.3% as published). Still above the 0.2% and 1.1% consensus, so the growth backdrop for a December ECB hike is little changed. [source](https://ec.europa.eu/eurostat/web/euro-indicators) |
-| **BoE decision** | 2026-11-05 | rate 4.00%; rate +25bp | rate 3.75% | unconfirmed |  | BoE hiked 25bp to 4.0% from 3.75%, 8-1 with Mann wanting 50bp. Guidance conditional, not on a pre-set path. Hawkish for GBP and gilts. Vote from BoE page only, unconfirmed by a second source. [source](https://www.bankofengland.co.uk/monetary-policy) |
 
 **Current stance:** Policy stance is hawkish but the euro-area leg is softening. The Fed hiked 25bp to 4.00-4.25% on 2026-12-09, 12-0; SEP median 4.1% for end-2026 and 4.6% for end-2027. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1. The ECB held at 2.50% on 2026-10-29 (tone unconfirmed). Euro-area HICP fell to 3.6% yoy in November from 4.0%, below consensus, which weakens the case for a December ECB hike. Firmer core or an energy rebound would restore it. _(updated 2026-12-17 13:01 ET)_
 
@@ -139,10 +139,10 @@ November core CPI rose +0.2% m/m, in line with consensus and below October's pac
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-17 16:58 ET | 18.2 | ok |
-| Labor | 2026-12-17 16:58 ET | 18.2 | ok |
-| Growth & Activity | 2026-12-17 16:58 ET | 18.2 | ok |
-| Housing | 2026-12-17 16:58 ET | 18.2 | ok |
-| Sentiment & Surveys | 2026-12-17 16:58 ET | 18.2 | ok |
-| Central Banks & Policy | 2026-12-17 16:58 ET | 18.2 | ok |
-| Financial Conditions & Markets | 2026-12-17 16:58 ET | 18.2 | ok |
+| Inflation | 2026-12-18 12:37 ET | 0.1 | ok |
+| Labor | 2026-12-18 12:37 ET | 0.1 | ok |
+| Growth & Activity | 2026-12-18 12:37 ET | 0.1 | ok |
+| Housing | 2026-12-18 12:37 ET | 0.1 | ok |
+| Sentiment & Surveys | 2026-12-18 12:37 ET | 0.1 | ok |
+| Central Banks & Policy | 2026-12-18 12:37 ET | 0.1 | ok |
+| Financial Conditions & Markets | 2026-12-18 12:37 ET | 0.1 | ok |

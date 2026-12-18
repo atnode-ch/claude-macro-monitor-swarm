@@ -8,8 +8,8 @@
   "source": "umich",
   "source_url": "https://www.sca.isr.umich.edu/",
   "metrics": {
-    "sentiment.level": 55.7,
-    "sentiment.diff": 4.2,
+    "sentiment.level": 56.4,
+    "sentiment.diff": 4.9,
     "infl_exp_1y.level": 3.5,
     "infl_exp_1y.diff": -0.2,
     "infl_exp_5y.level": 3.2,
@@ -87,7 +87,7 @@
       }
     }
   },
-  "vintage": "preliminary",
+  "vintage": "final",
   "fields": null,
   "sources": [],
   "alert": {
@@ -104,22 +104,30 @@
         "infl_exp_5y.level": 3.3,
         "infl_exp_5y.diff": -0.2
       }
+    },
+    {
+      "replaced_at": "2026-12-18 12:37 ET",
+      "vintage": "preliminary",
+      "metrics": {
+        "sentiment.level": 55.7,
+        "sentiment.diff": 4.2
+      }
     }
   ],
-  "revised_at": "2026-12-06 05:31 ET",
+  "revised_at": "2026-12-18 12:37 ET",
   "revision": [
     {
       "ref": "2026-12",
-      "key": "infl_exp_5y.level",
-      "old": 3.3,
-      "new": 3.2,
+      "key": "sentiment.level",
+      "old": 55.7,
+      "new": 56.4,
       "latest": true
     },
     {
       "ref": "2026-12",
-      "key": "infl_exp_5y.diff",
-      "old": -0.2,
-      "new": -0.1,
+      "key": "sentiment.diff",
+      "old": 4.2,
+      "new": 4.9,
       "latest": true
     }
   ]
