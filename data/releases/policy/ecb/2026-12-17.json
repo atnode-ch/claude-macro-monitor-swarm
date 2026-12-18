@@ -15,12 +15,32 @@
     "rate.level": 2.5
   },
   "verified": true,
-  "consensus": null,
-  "consensus_source": null,
-  "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "consensus": {
+    "rate.level": 2.75,
+    "rate.change_bp": 25
+  },
+  "consensus_source": "Reuters poll of 73 economists, 2026-12-09 (all expected a 25bp hike to 2.75%)",
+  "surprise": {
+    "rate.level": -0.25,
+    "rate.change_bp": -25.0
+  },
+  "read": "Collector shows the deposit rate unchanged at 2.5% (0bp) vs a unanimous Reuters poll call for a 25bp hike to 2.75%. A hold would be a large dovish miss (EUR-negative); statement not retrievable, so vote and tone unconfirmed.",
+  "status": "analysed",
   "needs_fetch": [
     "guidance_tone"
-  ]
+  ],
+  "fields": {
+    "vote_split": "unconfirmed",
+    "guidance_tone": "unconfirmed"
+  },
+  "sources": [
+    "https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403",
+    "https://www.ecb.europa.eu/press/govcdec/html/index.en.html"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": []
+  },
+  "analysed_at": "2026-12-18 12:45 ET"
 }

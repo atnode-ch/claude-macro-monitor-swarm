@@ -29,9 +29,9 @@
   },
   "consensus_source": "investinglive poll expectation 53.0 (Bloomberg median 53.2 per newsquawk/search summary), 2026-12-04",
   "surprise": {
-    "sentiment.level": 2.7
+    "sentiment.level": 3.4
   },
-  "read": "5y inflation expectations revised to 3.2% from 3.3% (diff -0.1, was -0.2), now below November's 3.3%. Sentiment 55.7 (preliminary, vs 53.0 consensus) and 1y 3.5% unchanged. Slightly less hawkish on Fed anchoring.",
+  "read": "Final December sentiment revised up to 56.4 from 55.7 preliminary (diff 4.9, was 4.2), 3.4 above the 53.0 consensus. 1y inflation expectations 3.5% and 5y 3.2%, both unchanged from preliminary.",
   "status": "analysed",
   "context": {
     "window_from": "2023-12-01",
@@ -91,11 +91,13 @@
   "fields": null,
   "sources": [],
   "alert": {
-    "alert": false,
-    "material": false,
-    "reasons": []
+    "alert": true,
+    "material": true,
+    "reasons": [
+      "sentiment.level surprise +3.4 (threshold 3)"
+    ]
   },
-  "analysed_at": "2026-12-06 05:31 ET",
+  "analysed_at": "2026-12-18 12:45 ET",
   "vintages": [
     {
       "replaced_at": "2026-12-06 05:31 ET",

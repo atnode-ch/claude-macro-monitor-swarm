@@ -1,8 +1,8 @@
 {
   "domain": "policy",
-  "stance": "Policy stance is hawkish but the euro-area leg is softening. The Fed hiked 25bp to 4.00-4.25% on 2026-12-09, 12-0; SEP median 4.1% for end-2026 and 4.6% for end-2027. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1. The ECB held at 2.50% on 2026-10-29 (tone unconfirmed). Euro-area HICP fell to 3.6% yoy in November from 4.0%, below consensus, which weakens the case for a December ECB hike. Firmer core or an energy rebound would restore it.",
-  "updated_at": "2026-12-17 13:01 ET",
-  "from": "ez_hicp 2026-11",
+  "stance": "Policy stance is hawkish but the euro-area leg is softening. The Fed hiked 25bp to 4.00-4.25% on 2026-12-09, 12-0; SEP median 4.1% for end-2026 and 4.6% for end-2027. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1. The collector shows the ECB held at 2.50% on 2026-12-17 against a unanimous poll call for a hike to 2.75%; statement, vote and tone unconfirmed. HICP at 3.6% in November (from 4.0%) fits a pause. Verify the rate against the ECB release; a hike would reverse this.",
+  "updated_at": "2026-12-18 12:45 ET",
+  "from": "ecb 2026-12-17",
   "history": [
     {
       "stance": "Policy stance is hawkish-leaning. The Fed held at 3.75-4.00% on 2026-10-28 with a 10-2 vote, both dissenters favouring a hike. The ECB held at 2.50% on 2026-10-29; tone and vote unconfirmed. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1, vote unconfirmed by a second source. October euro-area HICP at 4.01% yoy (in line, energy-led, core flash 2.5%) and Q3 GDP of 0.41% q/q keep a December ECB hike in play. Softer inflation or lower energy would ease the view.",
@@ -23,6 +23,11 @@
       "stance": "Policy stance is hawkish. The Fed hiked 25bp to 4.00-4.25% on 2026-12-09, 12-0; SEP median 4.1% end-2026, 4.6% end-2027. The BoE held at 4.0% on 2026-12-17, 5-4 with 4 voting to hike, and said a February increase is possible. The ECB held at 2.50% on 2026-10-29 (tone unconfirmed); euro-area HICP 4.01% yoy keeps a December ECB hike in play. Softer inflation or lower energy would ease the view.",
       "updated_at": "2026-12-17 13:01 ET",
       "from": "boe 2026-12-17"
+    },
+    {
+      "stance": "Policy stance is hawkish but the euro-area leg is softening. The Fed hiked 25bp to 4.00-4.25% on 2026-12-09, 12-0; SEP median 4.1% for end-2026 and 4.6% for end-2027. The BoE hiked 25bp to 4.0% on 2026-11-05, 8-1. The ECB held at 2.50% on 2026-10-29 (tone unconfirmed). Euro-area HICP fell to 3.6% yoy in November from 4.0%, below consensus, which weakens the case for a December ECB hike. Firmer core or an energy rebound would restore it.",
+      "updated_at": "2026-12-17 13:01 ET",
+      "from": "ez_hicp 2026-11"
     }
   ]
 }
