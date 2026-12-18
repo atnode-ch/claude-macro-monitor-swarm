@@ -10,7 +10,12 @@
       "house_bp": 25,
       "market_bp": 25,
       "why": "",
-      "outcome": null
+      "outcome": {
+        "actual_bp": 25.0,
+        "house_right": true,
+        "market_right": true,
+        "scored_at": "2026-12-18 17:50 ET"
+      }
     },
     {
       "week": "2026-W49",
@@ -22,7 +27,12 @@
       "house_bp": 25,
       "market_bp": null,
       "why": "No pricing record. HICP at 4.0% and a Q3 GDP beat keep a hike live; pricing unconfirmed.",
-      "outcome": null
+      "outcome": {
+        "actual_bp": 0.0,
+        "house_right": false,
+        "market_right": null,
+        "scored_at": "2026-12-18 17:50 ET"
+      }
     },
     {
       "week": "2026-W49",
@@ -34,7 +44,12 @@
       "house_bp": 0,
       "market_bp": null,
       "why": "No pricing record. Hiked in November and regular pay is cooling, so a hold is our base case; pricing unconfirmed.",
-      "outcome": null
+      "outcome": {
+        "actual_bp": 0.0,
+        "house_right": true,
+        "market_right": null,
+        "scored_at": "2026-12-18 17:50 ET"
+      }
     },
     {
       "week": "2026-W49",
@@ -87,7 +102,12 @@
       "house_bp": 25,
       "market_bp": 25,
       "why": "Same as market pricing and the survey: HICP well above target and growth resilient.",
-      "outcome": null
+      "outcome": {
+        "actual_bp": 0.0,
+        "house_right": false,
+        "market_right": false,
+        "scored_at": "2026-12-18 17:50 ET"
+      }
     },
     {
       "week": "2026-W50",
@@ -99,7 +119,12 @@
       "house_bp": 25,
       "market_bp": 25,
       "why": "Same as market pricing, which is more recent than the November poll; cooler UK pay is the risk.",
-      "outcome": null
+      "outcome": {
+        "actual_bp": 0.0,
+        "house_right": false,
+        "market_right": false,
+        "scored_at": "2026-12-18 17:50 ET"
+      }
     },
     {
       "week": "2026-W50",
@@ -110,7 +135,11 @@
       "ref": "inflation/ppi/2026-11:core.chg_pct",
       "op": ">=",
       "value": 0.25,
-      "outcome": null
+      "outcome": {
+        "actual": 0.443,
+        "right": true,
+        "scored_at": "2026-12-18 17:50 ET"
+      }
     },
     {
       "week": "2026-W50",
@@ -121,7 +150,11 @@
       "ref": "labor/claims/2026-12-12:initial_4wk.level",
       "op": "<",
       "value": 215000,
-      "outcome": null
+      "outcome": {
+        "actual": 187000.0,
+        "right": true,
+        "scored_at": "2026-12-18 17:50 ET"
+      }
     },
     {
       "week": "2026-W50",
@@ -132,6 +165,32 @@
       "ref": "growth/retail/2026-11:ex_auto.chg_pct",
       "op": ">=",
       "value": 0.25,
+      "outcome": {
+        "actual": -0.109,
+        "right": false,
+        "scored_at": "2026-12-18 17:50 ET"
+      }
+    },
+    {
+      "week": "2026-W51",
+      "kind": "metric",
+      "key": "core-pce-nov",
+      "made_at": "2026-12-18 17:51 ET",
+      "statement": "November core PCE rises 0.3% m/m or more",
+      "ref": "inflation/pce/2026-11:core.chg_pct",
+      "op": ">=",
+      "value": 0.25,
+      "outcome": null
+    },
+    {
+      "week": "2026-W51",
+      "kind": "metric",
+      "key": "claims-4wk-dec19",
+      "made_at": "2026-12-18 17:51 ET",
+      "statement": "4-week claims average stays below 215,000 in the week to 19 December",
+      "ref": "labor/claims/2026-12-19:initial_4wk.level",
+      "op": "<",
+      "value": 215000,
       "outcome": null
     }
   ]

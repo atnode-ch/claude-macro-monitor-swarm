@@ -1,0 +1,470 @@
+{
+  "regime": "Hot economy, mixed pipeline: core PPI rebounded as core CPI eased, while retail, output and housing point to softer Q4 demand; ECB and BoE held after the Fed hike",
+  "executive_summary": "The week added a firm pipeline signal against cooling consumer prices. November core PPI rose +0.4% m/m while core CPI rose a slower +0.2%, so the softer-inflation case from last week is weaker. Demand is cooling at the edges: November retail sales printed +0.0%, industrial production fell 0.1%, and housing permits fell to 1,191k, the lowest in the 36 months logged. Layoffs remain low, with the 4-week claims average at 187,000. Abroad, the ECB held at 2.5% against a poll call for a hike and the BoE held in a split vote, a week after the Fed hiked. The regime is still a hot economy with firm inflation, but retail, output and housing now point the same way, softer. Market figures end on 17 December; the reaction to the final December UMich survey is not in them.",
+  "narrative": [
+    {
+      "title": "Inflation and policy",
+      "body": "Core PPI rose +0.4% m/m in November after a flat, revised October, and core PPI y/y reached 4.9%. Core CPI rose +0.2% m/m, in line with consensus, with core CPI y/y at 2.9%. Headline CPI fell 0.1% m/m, but headline CPI y/y is still 3.7%. The latest PCE data, for October, show core at +0.3% m/m and headline PCE at 3.8% y/y, well above the 2% target. Along the chain, ISM manufacturing prices paid eased to 70.2 but remain high, so pipeline pressure has not broken. PPI and CPI now disagree, and November PCE next week decides which one carries.\n\nThe Fed hiked +25bp to a range topping out at 4.25%. Market pricing for the next FOMC meeting is unconfirmed: no expectations record is logged. Our view is that a pause is more likely than another hike while core CPI cools; a second firm core PCE print alongside core PPI would make another hike live. The ECB held at 2.5% against a unanimous poll call for a hike, as euro-area HICP slowed to 3.6% y/y; the statement and vote are unconfirmed. The BoE held at 4.0% in a narrow split with a hawkish minority, keeping a February hike possible."
+    },
+    {
+      "title": "Labour",
+      "body": "There was no payroll report this week. Initial claims fell to 181,000, the low of the logged range, and the 4-week average is 187,000, the lowest in the analyst's logged history. Continuing claims rose +30,000 to 1.68M, still below our 1.8M threshold. The soft spots remain the November payroll change of -6k and ISM services employment at 48.9. Claims and JOLTS openings at 7,739k argue against a turn, and AHE at +0.2% m/m adds no wage pressure. The labour market reads as low-hire, low-fire. UK unemployment rose to 4.7% in the three months to October, from a single source and unconfirmed."
+    },
+    {
+      "title": "Growth, housing and sentiment",
+      "body": "November retail sales printed +0.0% and ex-autos fell 0.1%, both in line with consensus, after October was revised up. The CARTS preview overstated the month, which lowers its weight as a lead. Industrial production fell 0.1%, a second decline, against an ISM manufacturing PMI of 55.4: surveys and hard data disagree. Q3 GDP stands at 4.3%, with the third estimate due next week.\n\nHousing is the weakest domain. Starts fell 7.1% to 1,191k and permits fell 8.2% to 1,191k, the lowest in the 36 months logged and below the 1.3M we would need to see a recovery. Existing home sales at 3.49m are the lowest in the 12 months logged. Permits lead starts, so residential investment stays a drag. Final December UMich sentiment rose to 56.4, above consensus, with 5y inflation expectations at 3.2%. The alignment: retail, output and housing point to softer Q4 demand, while the surveys do not yet agree."
+    },
+    {
+      "title": "Financial conditions",
+      "body": "Week to 17 December. The 10y Treasury yield rose +6bp to 4.99%, all of it in the real yield, which rose +6bp to 2.86%, with the 10y breakeven unchanged at 2.13%. The 5y5y breakeven rose +3bp to 2.15%, so long-run inflation pricing stays contained. The 2y rose +3bp to 4.81% and the 10y2y curve is 0.18%. HY spreads narrowed 5bp on the week to 3.71% after widening earlier, and the VIX fell 5.9 to 20.4. The NFCI at -0.43 shows loose conditions. The markets stance was written before the spread retracement. The broad dollar index lags, with its last value on 11 December, so we do not quote it as current."
+    }
+  ],
+  "domain_scorecard": [
+    {
+      "domain": "Inflation",
+      "signal": "firm",
+      "note": "Core PPI rebounded; core CPI cooled; November PCE decides"
+    },
+    {
+      "domain": "Labor",
+      "signal": "steady",
+      "note": "Claims at logged lows; payrolls and ISM services jobs soft"
+    },
+    {
+      "domain": "Growth",
+      "signal": "cooling",
+      "note": "Flat retail sales and falling output against strong surveys"
+    },
+    {
+      "domain": "Housing",
+      "signal": "weakening",
+      "note": "Permits at a 36-month logged low; existing sales falling"
+    },
+    {
+      "domain": "Sentiment",
+      "signal": "steady",
+      "note": "UMich rebounded from a low base; 5y expectations eased"
+    },
+    {
+      "domain": "Policy",
+      "signal": "firm",
+      "note": "Fed hiked; ECB and BoE held, BoE with hawkish dissent"
+    },
+    {
+      "domain": "Markets",
+      "signal": "steady",
+      "note": "Real yields up, spreads narrowed, NFCI loose; dollar data lags"
+    }
+  ],
+  "regime_watch": "A November core PCE of 0.3% m/m or more next to the firm core PPI would confirm that pipeline inflation has not broken and make another Fed hike live. Core PCE near 0.2% would side with CPI and strengthen the softer-inflation case. A downward revision to Q3 GDP plus further weakness in housing would strengthen the case for a demand slowdown. A labour turn needs the 4-week claims average moving toward 215k or continuing claims above 1.8M; neither is close. The house view has been right on most metric calls, but last week we expected hikes from both the ECB and the BoE, in line with the polls, and both held. We overestimated November retail sales as well.",
+  "week_ahead": [
+    {
+      "report": "existing_home",
+      "name": "Existing Home Sales",
+      "date": "2026-12-21",
+      "weekday": "Mon",
+      "time_et": "10:00",
+      "date_source": "estimate",
+      "why": "Housing weakness check after permits hit a 36-month logged low"
+    },
+    {
+      "report": "pce",
+      "name": "PCE price index",
+      "date": "2026-12-23",
+      "weekday": "Wed",
+      "time_et": "08:30",
+      "date_source": "official",
+      "why": "Decides whether core PCE follows the hot core PPI or the cooler core CPI"
+    },
+    {
+      "report": "gdp",
+      "name": "GDP (real, SAAR)",
+      "date": "2026-12-23",
+      "weekday": "Wed",
+      "time_et": "08:30",
+      "date_source": "official",
+      "why": "Q3 third estimate; tests the strong consumer spending figure against the soft Q4 hand-off"
+    },
+    {
+      "report": "claims",
+      "name": "Initial Jobless Claims",
+      "date": "2026-12-24",
+      "weekday": "Thu",
+      "time_et": "08:30",
+      "date_source": "estimate",
+      "why": "Labour turn check against the 215k 4-week threshold"
+    },
+    {
+      "report": "new_home",
+      "name": "New Home Sales",
+      "date": "2026-12-24",
+      "weekday": "Thu",
+      "time_et": "10:00",
+      "date_source": "estimate",
+      "why": "Whether the October rebound in new home sales held"
+    }
+  ],
+  "kpis": [
+    {
+      "label": "Core PPI m/m (Nov)",
+      "ref": "inflation/ppi/2026-11:core.chg_pct",
+      "value": 0.443,
+      "unit": "%"
+    },
+    {
+      "label": "Core CPI m/m (Nov)",
+      "ref": "inflation/cpi/2026-11:core.chg_pct",
+      "value": 0.245,
+      "unit": "%"
+    },
+    {
+      "label": "Claims 4-wk avg",
+      "ref": "labor/claims/2026-12-12:initial_4wk.level",
+      "value": 187000.0,
+      "unit": ""
+    },
+    {
+      "label": "Housing permits (Nov)",
+      "ref": "housing/starts/2026-11:permits_k.level",
+      "value": 1191.0,
+      "unit": "k"
+    },
+    {
+      "label": "UST 10y",
+      "ref": "markets:ust_10y",
+      "value": 4.99,
+      "unit": "%"
+    },
+    {
+      "label": "HY OAS",
+      "ref": "markets:hy_oas",
+      "value": 3.71,
+      "unit": "%"
+    }
+  ],
+  "slack_summary": "Hot economy, mixed pipeline: core PPI +0.4% m/m vs core CPI +0.2%; retail flat, permits at a 36-month logged low.\nECB held at 2.5% against a poll call for a hike; BoE held in a split vote; claims 4-wk average 187,000.\nNext week: November PCE and Q3 GDP third estimate; a core PCE of 0.3% or more keeps another Fed hike live.",
+  "policy_view": [],
+  "house_figures": [
+    {
+      "figure": "0.3%",
+      "why": "Core PCE m/m level that would confirm firm pipeline inflation; near the 3-month core CPI average (avg_3 0.29) and below the 3-year core CPI max of 0.43"
+    },
+    {
+      "figure": "0.2%",
+      "why": "Core PCE m/m level consistent with the cooler CPI path; November core CPI at 0.245 sat at the 44th percentile of 3 years"
+    },
+    {
+      "figure": "215k",
+      "why": "4-week claims level that would signal a labour turn; inside the logged initial-claims range of 181k (pct_rank 0, current) to 259k"
+    },
+    {
+      "figure": "1.8M",
+      "why": "Continuing claims level that would signal slower rehiring; current 1.683M, no percentile context logged"
+    },
+    {
+      "figure": "1.3M",
+      "why": "Permits level we would need for a housing recovery; between the 3-month average of 1.295M and the 36-month logged max of 1.57M (min 1.191M, current)"
+    }
+  ],
+  "calls": [
+    {
+      "id": "core-pce-nov",
+      "statement": "November core PCE rises 0.3% m/m or more",
+      "ref": "inflation/pce/2026-11:core.chg_pct",
+      "op": ">=",
+      "value": 0.25
+    },
+    {
+      "id": "claims-4wk-dec19",
+      "statement": "4-week claims average stays below 215,000 in the week to 19 December",
+      "ref": "labor/claims/2026-12-19:initial_4wk.level",
+      "op": "<",
+      "value": 215000
+    }
+  ],
+  "week": "2026-W51",
+  "week_ending": "2026-12-18",
+  "swarm_health": "freshness verified against expected releases: 15 of 15 calendar releases since 2026-12-04 arrived, none missing; collectors ran with no errors",
+  "health": {
+    "all_ok": true,
+    "domains": [
+      {
+        "domain": "inflation",
+        "name": "Inflation",
+        "last_success": "2026-12-18 16:52 ET",
+        "age_hours": 1.0,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "labor",
+        "name": "Labor",
+        "last_success": "2026-12-18 16:52 ET",
+        "age_hours": 1.0,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "growth",
+        "name": "Growth & Activity",
+        "last_success": "2026-12-18 16:52 ET",
+        "age_hours": 1.0,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "housing",
+        "name": "Housing",
+        "last_success": "2026-12-18 16:52 ET",
+        "age_hours": 1.0,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "sentiment",
+        "name": "Sentiment & Surveys",
+        "last_success": "2026-12-18 16:52 ET",
+        "age_hours": 1.0,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "policy",
+        "name": "Central Banks & Policy",
+        "last_success": "2026-12-18 16:52 ET",
+        "age_hours": 1.0,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "markets",
+        "name": "Financial Conditions & Markets",
+        "last_success": "2026-12-18 16:52 ET",
+        "age_hours": 1.0,
+        "stale": false,
+        "errors": []
+      }
+    ],
+    "freshness": {
+      "expected": 15,
+      "arrived": [
+        {
+          "report": "jolts",
+          "name": "JOLTS",
+          "date": "2026-12-07",
+          "time_et": "10:00",
+          "source": "estimate",
+          "last_seen": "2026-12-06 03:04 ET"
+        },
+        {
+          "report": "carts",
+          "name": "Chicago Fed CARTS retail nowcast",
+          "date": "2026-12-07",
+          "time_et": null,
+          "source": "estimate",
+          "last_seen": "2026-12-07 20:46 ET"
+        },
+        {
+          "report": "trade",
+          "name": "Trade Balance",
+          "date": "2026-12-08",
+          "time_et": "08:30",
+          "source": "official",
+          "last_seen": "2026-12-08 18:26 ET"
+        },
+        {
+          "report": "fomc",
+          "name": "FOMC decision",
+          "date": "2026-12-09",
+          "time_et": "14:00",
+          "source": "official",
+          "last_seen": "2026-12-12 00:43 ET"
+        },
+        {
+          "report": "claims",
+          "name": "Initial Jobless Claims",
+          "date": "2026-12-10",
+          "time_et": "08:30",
+          "source": "estimate",
+          "last_seen": "2026-12-17 12:52 ET"
+        },
+        {
+          "report": "cpi",
+          "name": "CPI",
+          "date": "2026-12-10",
+          "time_et": "08:30",
+          "source": "official",
+          "last_seen": "2026-12-11 00:43 ET"
+        },
+        {
+          "report": "umich",
+          "name": "UMich Consumer Sentiment (preliminary)",
+          "date": "2026-12-11",
+          "time_et": "10:00",
+          "source": "estimate",
+          "last_seen": "2026-12-06 05:13 ET"
+        },
+        {
+          "report": "uk_labour",
+          "name": "UK Labour Market (ONS)",
+          "date": "2026-12-15",
+          "time_et": "02:00",
+          "source": "estimate",
+          "last_seen": "2026-12-15 04:57 ET"
+        },
+        {
+          "report": "ppi",
+          "name": "PPI",
+          "date": "2026-12-15",
+          "time_et": "08:30",
+          "source": "official",
+          "last_seen": "2026-12-15 10:29 ET"
+        },
+        {
+          "report": "retail",
+          "name": "Retail Sales",
+          "date": "2026-12-16",
+          "time_et": "08:30",
+          "source": "estimate",
+          "last_seen": "2026-12-16 15:57 ET"
+        },
+        {
+          "report": "indpro",
+          "name": "Industrial Production",
+          "date": "2026-12-16",
+          "time_et": "09:15",
+          "source": "estimate",
+          "last_seen": "2026-12-16 15:57 ET"
+        },
+        {
+          "report": "boe",
+          "name": "BoE decision",
+          "date": "2026-12-17",
+          "time_et": "07:00",
+          "source": "official",
+          "last_seen": "2026-12-17 12:52 ET"
+        },
+        {
+          "report": "ecb",
+          "name": "ECB decision",
+          "date": "2026-12-17",
+          "time_et": "08:15",
+          "source": "official",
+          "last_seen": "2026-12-18 12:37 ET"
+        },
+        {
+          "report": "claims",
+          "name": "Initial Jobless Claims",
+          "date": "2026-12-17",
+          "time_et": "08:30",
+          "source": "estimate",
+          "last_seen": "2026-12-17 12:52 ET"
+        },
+        {
+          "report": "starts",
+          "name": "Housing Starts & Building Permits",
+          "date": "2026-12-17",
+          "time_et": "08:30",
+          "source": "estimate",
+          "last_seen": "2026-12-17 12:52 ET"
+        }
+      ],
+      "awaiting": [],
+      "missing": [],
+      "since": "2026-12-04",
+      "checked_at": "2026-12-18 17:51 ET"
+    },
+    "alert_text": "",
+    "checked_at": "2026-12-18 17:51 ET"
+  },
+  "audit": {
+    "issues": [],
+    "ok": true,
+    "checked_at": "2026-12-18 17:51 ET",
+    "house_figures": [
+      {
+        "figure": "0.3%",
+        "why": "Core PCE m/m level that would confirm firm pipeline inflation; near the 3-month core CPI average (avg_3 0.29) and below the 3-year core CPI max of 0.43"
+      },
+      {
+        "figure": "0.2%",
+        "why": "Core PCE m/m level consistent with the cooler CPI path; November core CPI at 0.245 sat at the 44th percentile of 3 years"
+      },
+      {
+        "figure": "215k",
+        "why": "4-week claims level that would signal a labour turn; inside the logged initial-claims range of 181k (pct_rank 0, current) to 259k"
+      },
+      {
+        "figure": "1.8M",
+        "why": "Continuing claims level that would signal slower rehiring; current 1.683M, no percentile context logged"
+      },
+      {
+        "figure": "1.3M",
+        "why": "Permits level we would need for a housing recovery; between the 3-month average of 1.295M and the 36-month logged max of 1.57M (min 1.191M, current)"
+      }
+    ],
+    "figure_refs": [
+      "growth/gdp/2026-Q3:real_gdp_saar.level",
+      "growth/indpro/2026-11:ip.chg_pct",
+      "growth/ism_mfg/2026-11:pmi",
+      "growth/ism_mfg/2026-11:prices_paid",
+      "growth/ism_services/2026-11:employment",
+      "growth/retail/2026-11:ex_auto.chg_pct",
+      "growth/retail/2026-11:headline.chg_pct",
+      "housing/existing_home/2026-11:sales_m.level",
+      "housing/starts/2026-11:permits_k.chg_pct",
+      "housing/starts/2026-11:permits_k.level",
+      "housing/starts/2026-11:starts_k.chg_pct",
+      "housing/starts/2026-11:starts_k.level",
+      "inflation/cpi/2026-11:core.chg_pct",
+      "inflation/cpi/2026-11:core.yoy_pct",
+      "inflation/cpi/2026-11:headline.chg_pct",
+      "inflation/cpi/2026-11:headline.yoy_pct",
+      "inflation/pce/2026-10:core.chg_pct",
+      "inflation/pce/2026-10:headline.yoy_pct",
+      "inflation/ppi/2026-11:core.chg_pct",
+      "inflation/ppi/2026-11:core.yoy_pct",
+      "labor/claims/2026-12-12:continuing.diff",
+      "labor/claims/2026-12-12:continuing.level",
+      "labor/claims/2026-12-12:initial.level",
+      "labor/claims/2026-12-12:initial_4wk.level",
+      "labor/jolts/2026-10:openings_k.level",
+      "labor/nfp/2026-11:ahe.chg_pct",
+      "labor/nfp/2026-11:payrolls_k.diff",
+      "labor/uk_labour/2026-10:unemployment_rate",
+      "markets/nfci/2026-12-11:nfci.level",
+      "markets:be_10y",
+      "markets:be_5y5y",
+      "markets:be_5y5y.chg_5d",
+      "markets:curve_10y2y",
+      "markets:hy_oas",
+      "markets:hy_oas.chg_5d",
+      "markets:real_10y",
+      "markets:real_10y.chg_5d",
+      "markets:ust_10y",
+      "markets:ust_10y.chg_5d",
+      "markets:ust_2y",
+      "markets:ust_2y.chg_5d",
+      "markets:vix",
+      "markets:vix.chg_5d",
+      "policy/boe/2026-12-17:rate.level",
+      "policy/ecb/2026-12-17:rate.level",
+      "policy/ez_hicp/2026-11:headline.yoy_pct",
+      "policy/fomc/2026-12-09:rate.change_bp",
+      "policy/fomc/2026-12-09:rate.level",
+      "sentiment/umich/2026-12:infl_exp_5y.level",
+      "sentiment/umich/2026-12:sentiment.level"
+    ],
+    "scope": "Internal consistency only: dates, calendar, figures against logged data, direction words against logged changes, KPI references, market-pricing records. It does not check that the logged data are complete or current, or that the interpretation is right."
+  },
+  "finalized_at": "2026-12-18 17:51 ET",
+  "policy_pricing": [],
+  "data_cutoff": {
+    "generated_at": "2026-12-18 17:51 ET",
+    "markets_as_of": "2026-12-17",
+    "last_collector_run": "2026-12-18 16:52 ET",
+    "released_after_market_data": [
+      "ECB decision (2026-12-17)"
+    ]
+  }
+}
