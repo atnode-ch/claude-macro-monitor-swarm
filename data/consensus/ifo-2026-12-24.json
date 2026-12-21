@@ -1,0 +1,15 @@
+{
+  "report": "ifo",
+  "release_date": "2026-12-24",
+  "ref": "2026-12",
+  "consensus": {
+    "business_climate": 90.7
+  },
+  "consensus_source": "Newsquawk/FXStreet release-day reports, 2026-12-17 (expected 90.7; the Dec Ifo was published 2026-12-17, not the calendar estimate of 2026-12-24)",
+  "sources": [
+    "https://www.newsquawk.com/headlines/german-ifo-business-climate-dec-907-vs-exp-907-prev-906",
+    "https://www.fxstreet.com/news/germanys-ifo-business-climate-index-improves-to-907-in-december-202612170901"
+  ],
+  "not_found": false,
+  "recorded_at": "2026-12-21 17:12 ET"
+}
