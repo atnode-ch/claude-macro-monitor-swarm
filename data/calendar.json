@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 16:52 ET",
+  "generated_at": "2026-12-21 15:59 ET",
   "cb_meetings": {
     "fed": [
       "2021-01-27",
@@ -107,25 +107,6 @@
     ]
   },
   "events": [
-    {
-      "date": "2026-12-04",
-      "time_et": "08:30",
-      "report": "nfp",
-      "name": "Non-Farm Payrolls",
-      "source": "official",
-      "summary": "Employment Situation",
-      "weekday": "Fri"
-    },
-    {
-      "date": "2026-12-04",
-      "time_et": "10:00",
-      "report": "umich",
-      "name": "UMich Consumer Sentiment (possible preliminary date)",
-      "source": "estimate",
-      "poll_only": true,
-      "vintage": "preliminary",
-      "weekday": "Fri"
-    },
     {
       "date": "2026-12-07",
       "time_et": "10:00",
@@ -554,6 +535,47 @@
       "name": "PCE price index",
       "source": "official",
       "summary": "Personal Income and Outlays, December 2026",
+      "weekday": "Thu"
+    },
+    {
+      "date": "2027-02-03",
+      "time_et": "07:00",
+      "report": "boe",
+      "name": "BoE decision",
+      "source": "official",
+      "weekday": "Wed"
+    },
+    {
+      "date": "2027-02-04",
+      "time_et": "07:00",
+      "report": "boe",
+      "name": "BoE decision",
+      "source": "official",
+      "weekday": "Thu"
+    },
+    {
+      "date": "2027-02-04",
+      "time_et": "08:15",
+      "report": "ecb",
+      "name": "ECB decision",
+      "source": "official",
+      "weekday": "Thu"
+    },
+    {
+      "date": "2027-02-04",
+      "time_et": "08:30",
+      "report": "claims",
+      "name": "Initial Jobless Claims",
+      "source": "estimate",
+      "weekday": "Thu"
+    },
+    {
+      "date": "2027-02-04",
+      "time_et": "08:30",
+      "report": "trade",
+      "name": "Trade Balance",
+      "source": "official",
+      "summary": "U.S. International Trade in Goods and Services, December and Annual 2026",
       "weekday": "Thu"
     }
   ],
