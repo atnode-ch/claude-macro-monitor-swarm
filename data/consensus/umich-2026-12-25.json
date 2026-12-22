@@ -1,0 +1,16 @@
+{
+  "report": "umich",
+  "release_date": "2026-12-25",
+  "ref": "2026-12",
+  "consensus": {
+    "sentiment.level": 55.7
+  },
+  "consensus_source": "InvestingLive poll figure for the final December reading (Newsquawk lists 55.8); final was published 2026-12-18, not 2026-12-25",
+  "sources": [
+    "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/",
+    "https://www.newsquawk.com/headlines/us-michigan-consumer-sentiment-final-dec-564-vs-exp-558-prev-515",
+    "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+  ],
+  "not_found": false,
+  "recorded_at": "2026-12-22 11:09 ET"
+}
