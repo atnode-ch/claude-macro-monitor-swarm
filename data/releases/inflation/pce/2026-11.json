@@ -20,11 +20,19 @@
     "core.yoy_pct": 3.32
   },
   "verified": true,
-  "consensus": null,
-  "consensus_source": null,
-  "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "consensus": {
+    "core.chg_pct": 0.2,
+    "core.yoy_pct": 3.3,
+    "headline.yoy_pct": 3.7
+  },
+  "consensus_source": "Reuters poll (core y/y) and preview of 2026-12-20 on investinglive.com; FactSet had core y/y 3.2%",
+  "surprise": {
+    "core.chg_pct": 0.0,
+    "core.yoy_pct": 0.1,
+    "headline.yoy_pct": 0.1
+  },
+  "read": "Nov core PCE 0.2% m/m (Oct 0.3%), in line; core y/y 3.4% vs 3.3% expected, up from 3.3% after Oct was revised up. Headline 0.1% m/m, 3.8% y/y (3.9%), vs 3.7% expected. Sticky y/y, hawkish tilt for yields and USD.",
+  "status": "analysed",
   "context": {
     "window_from": "2023-11-01",
     "periods": 36,
@@ -148,5 +156,17 @@
       "new": 3.32,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
+  ],
+  "alert": {
+    "alert": true,
+    "material": false,
+    "reasons": [
+      "tier-1 release"
+    ]
+  },
+  "analysed_at": "2026-12-23 13:58 ET"
 }

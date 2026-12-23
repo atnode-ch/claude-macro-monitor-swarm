@@ -1,8 +1,8 @@
 {
   "domain": "markets",
-  "stance": "Financial conditions remain loose on the Chicago Fed gauge (last NFCI -0.433, W50), which does not confirm the HY stress: HY OAS 3.91 (+31bp over 5d; W50 3.76), VIX 25.4. 2y fell 11bp to 4.67, 10y 4.84, 10y2y 0.17 from 0.15, 5y5y steady at 2.11. FedWatch not checked (2y move below 18bp). Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5.",
-  "updated_at": "2026-12-16 20:57 ET",
-  "from": "market_levels 2026-W51",
+  "stance": "Financial conditions remain loose on the Chicago Fed gauge (last NFCI -0.438, easing 3 weeks running, 88th percentile of the 2-year window), which does not confirm the HY stress: HY OAS 3.91 (+31bp over 5d), VIX 25.4. 2y 4.67, 10y 4.84, 10y2y 0.17, 5y5y 2.11. Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5.",
+  "updated_at": "2026-12-23 13:58 ET",
+  "from": "nfci 2026-12-18",
   "history": [
     {
       "stance": "Financial conditions remain loose. The W47-W48 credit stress eased in W49: HY OAS fell to 3.51 from 3.72 and VIX to 19.26 from 26.36, while the 2y rose 21bp to 4.84 and 10y2y narrowed to 0.22. Last logged NFCI was -0.407 (tightening gradually, no zero cross). Multi-signal tightening is not aligned this week. CME FedWatch path unconfirmed (no current reading found). Would firm on HY back above 4.00 or NFCI toward zero; would fade if HY holds near 3.5.",
@@ -23,6 +23,11 @@
       "stance": "Financial conditions remain loose. NFCI eased to -0.433 (prior -0.429) for a second weekly decline, ANFCI -0.458, no zero cross, so the Chicago Fed gauge does not confirm the credit stress in HY OAS 3.76 (W49 3.51) and VIX 26.23 (19.26). 10y fell 13bp to 4.93, 10y2y 0.15 from 0.22, 5y5y steady at 2.12. FedWatch not checked (2y move 6bp). Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5.",
       "updated_at": "2026-12-16 16:06 ET",
       "from": "nfci 2026-12-11"
+    },
+    {
+      "stance": "Financial conditions remain loose on the Chicago Fed gauge (last NFCI -0.433, W50), which does not confirm the HY stress: HY OAS 3.91 (+31bp over 5d; W50 3.76), VIX 25.4. 2y fell 11bp to 4.67, 10y 4.84, 10y2y 0.17 from 0.15, 5y5y steady at 2.11. FedWatch not checked (2y move below 18bp). Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5.",
+      "updated_at": "2026-12-16 20:57 ET",
+      "from": "market_levels 2026-W51"
     }
   ]
 }

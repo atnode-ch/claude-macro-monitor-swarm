@@ -1,18 +1,29 @@
 {
   "report": "pce",
   "release_date": "2026-12-23",
-  "ref": null,
-  "consensus": null,
-  "consensus_source": null,
-  "sources": [],
-  "not_found": true,
-  "recorded_at": "2026-12-22 17:09 ET",
+  "ref": "2026-11",
+  "consensus": {
+    "core.chg_pct": 0.2
+  },
+  "consensus_source": "Bloomberg survey median via search summary; Trading Economics consensus per 247wallst, 2026-12-21",
+  "sources": [
+    "https://247wallst.com/investing/2026/12/21/pce-inflation-report-prices-may-have-stopped-rising-in-november-the-fed-might-hike-anyway/",
+    "https://www.morningstar.com/economy/forecasts-november-pce-preview-show-more-moderation-inflation"
+  ],
+  "not_found": false,
+  "recorded_at": "2026-12-23 13:58 ET",
   "history": [
     {
       "ref": null,
       "consensus": null,
       "consensus_source": null,
       "recorded_at": "2026-12-21 17:12 ET"
+    },
+    {
+      "ref": null,
+      "consensus": null,
+      "consensus_source": null,
+      "recorded_at": "2026-12-22 17:09 ET"
     }
   ]
 }

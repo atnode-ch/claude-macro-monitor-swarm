@@ -19,8 +19,8 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "Nov durable orders -1.6% m/m after +0.1% (Oct revised from 0.2%). Core capex orders -1.5% after +1.1%, the lowest in the 36-month window. Business investment turns down going into Q4. No poll consensus found.",
+  "status": "analysed",
   "context": {
     "window_from": "2023-11-01",
     "periods": 36,
@@ -58,5 +58,17 @@
       "new": 1.13,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://continuumeconomics.com/a/1cda1ba1/preview-due-december-22-us-november-durable-goods-orders-trend-still-marginally-positive"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-23 13:58 ET"
 }

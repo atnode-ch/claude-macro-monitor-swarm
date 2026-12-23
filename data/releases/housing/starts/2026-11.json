@@ -23,7 +23,7 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": "November starts fell 7.1% to 1,191k SAAR after October was revised down to 1,282k from 1,309k. Permits fell 8.2% to 1,191k, the lowest in the 36 months logged. Permits lead starts, so more weakness; residential investment drag. No consensus found.",
+  "read": "November permits revised up to 1,214k from 1,191k, a 6.4% drop from 1,297k (was -8.2%). Starts unchanged at 1,191k, down 7.1%. Permits still lead starts lower, but the decline is smaller. Residential investment drag stays. No consensus found.",
   "status": "analysed",
   "context": {
     "window_from": "2023-11-01",
@@ -104,7 +104,7 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-12-17 13:01 ET",
+  "analysed_at": "2026-12-23 13:58 ET",
   "vintages": [
     {
       "replaced_at": "2026-12-23 13:54 ET",

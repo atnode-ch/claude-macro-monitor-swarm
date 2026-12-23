@@ -19,8 +19,8 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "New home sales fell 11.1% to 562k SAAR in November from a revised 632k (October first printed 701k). No consensus found. Lowest in the 36 months logged; signings lead closings, so weak existing sales and permits get no near-term relief.",
+  "status": "analysed",
   "context": {
     "window_from": "2023-11-01",
     "periods": 36,
@@ -86,5 +86,18 @@
       "new": 2.764,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.census.gov/construction/nrs/index.html"
+  ],
+  "alert": {
+    "alert": true,
+    "material": true,
+    "reasons": [
+      "sales_k.level revisions to prior periods -83 (threshold 60)",
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-23 13:58 ET"
 }

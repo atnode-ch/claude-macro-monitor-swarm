@@ -23,8 +23,8 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "NFCI -0.438 (prior -0.433), down 0.005, a third straight weekly easing. ANFCI -0.443. Still loose, no zero cross, no consensus exists. Prior ANFCI levels revised up 0.007 to 0.012. Immaterial alone; no confirmation of HY stress.",
+  "status": "analysed",
   "context": {
     "window_from": "2024-12-20",
     "periods": 104,
@@ -99,5 +99,17 @@
       "new": 0.002,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.chicagofed.org/research/data/nfci/current-data"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-23 13:58 ET"
 }
