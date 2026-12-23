@@ -1,0 +1,62 @@
+{
+  "domain": "growth",
+  "report": "durables",
+  "name": "Durable Goods",
+  "ref": "2026-11",
+  "tier": 3,
+  "detected_at": "2026-12-23 13:54 ET",
+  "source": "fred",
+  "source_url": "https://www.census.gov/manufacturing/m3/index.html",
+  "metrics": {
+    "orders.chg_pct": -1.642,
+    "core_capex_orders.chg_pct": -1.544
+  },
+  "prior": {
+    "orders.chg_pct": 0.067,
+    "core_capex_orders.chg_pct": 1.13
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2023-11-01",
+    "periods": 36,
+    "metrics": {
+      "orders.chg_pct": {
+        "avg_3": 0.147,
+        "pct_rank": 22,
+        "min": -9.39,
+        "max": 16.543,
+        "last_as_low": "2026-05-01",
+        "last_as_high": "2026-10-01"
+      },
+      "core_capex_orders.chg_pct": {
+        "avg_3": 0.159,
+        "pct_rank": 0,
+        "min": -1.544,
+        "max": 3.815,
+        "last_as_low": "lowest since at least 2023-11-01",
+        "last_as_high": "2026-10-01"
+      }
+    }
+  },
+  "revisions": [
+    {
+      "ref": "2026-10",
+      "key": "orders.chg_pct",
+      "old": 0.239,
+      "new": 0.067,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "core_capex_orders.chg_pct",
+      "old": 1.222,
+      "new": 1.13,
+      "latest": true
+    }
+  ]
+}

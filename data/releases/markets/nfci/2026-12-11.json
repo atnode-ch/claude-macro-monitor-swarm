@@ -10,8 +10,8 @@
   "metrics": {
     "nfci.level": -0.433,
     "nfci.diff": -0.004,
-    "anfci.level": -0.458,
-    "anfci.diff": -0.001
+    "anfci.level": -0.446,
+    "anfci.diff": 0.002
   },
   "prior": {
     "nfci.level": -0.429,
@@ -137,5 +137,16 @@
       "no consensus available; surprise not assessed"
     ]
   },
-  "analysed_at": "2026-12-16 16:06 ET"
+  "analysed_at": "2026-12-16 16:06 ET",
+  "vintages": [
+    {
+      "replaced_at": "2026-12-23 13:54 ET",
+      "vintage": null,
+      "metrics": {
+        "anfci.level": -0.458,
+        "anfci.diff": -0.001
+      }
+    }
+  ],
+  "revised_at": "2026-12-23 13:54 ET"
 }

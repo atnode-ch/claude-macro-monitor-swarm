@@ -1,0 +1,152 @@
+{
+  "domain": "inflation",
+  "report": "pce",
+  "name": "PCE price index",
+  "ref": "2026-11",
+  "tier": 1,
+  "detected_at": "2026-12-23 13:54 ET",
+  "source": "fred",
+  "source_url": "https://www.bea.gov/data/income-saving/personal-income",
+  "metrics": {
+    "headline.chg_pct": 0.056,
+    "headline.yoy_pct": 3.75,
+    "core.chg_pct": 0.246,
+    "core.yoy_pct": 3.413
+  },
+  "prior": {
+    "headline.chg_pct": 0.337,
+    "headline.yoy_pct": 3.899,
+    "core.chg_pct": 0.313,
+    "core.yoy_pct": 3.32
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2023-11-01",
+    "periods": 36,
+    "metrics": {
+      "headline.chg_pct": {
+        "avg_3": 0.306,
+        "pct_rank": 3,
+        "min": -0.103,
+        "max": 0.628,
+        "last_as_low": "2026-06-01",
+        "last_as_high": "2026-10-01"
+      },
+      "headline.yoy_pct": {
+        "avg_3": 3.784,
+        "pct_rank": 94,
+        "min": 2.255,
+        "max": 3.899,
+        "last_as_low": "2026-09-01",
+        "last_as_high": "2026-10-01"
+      },
+      "core.chg_pct": {
+        "avg_3": 0.304,
+        "pct_rank": 50,
+        "min": 0.114,
+        "max": 0.42,
+        "last_as_low": "2026-07-01",
+        "last_as_high": "2026-10-01"
+      },
+      "core.yoy_pct": {
+        "avg_3": 3.304,
+        "pct_rank": 97,
+        "min": 2.564,
+        "max": 3.437,
+        "last_as_low": "2026-10-01",
+        "last_as_high": "2023-11-01"
+      }
+    }
+  },
+  "revisions": [
+    {
+      "ref": "2026-08",
+      "key": "headline.chg_pct",
+      "old": 0.335,
+      "new": 0.338,
+      "latest": false
+    },
+    {
+      "ref": "2026-08",
+      "key": "headline.yoy_pct",
+      "old": 3.455,
+      "new": 3.463,
+      "latest": false
+    },
+    {
+      "ref": "2026-08",
+      "key": "core.chg_pct",
+      "old": 0.274,
+      "new": 0.279,
+      "latest": false
+    },
+    {
+      "ref": "2026-08",
+      "key": "core.yoy_pct",
+      "old": 3.047,
+      "new": 3.056,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "headline.chg_pct",
+      "old": 0.5,
+      "new": 0.526,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "headline.yoy_pct",
+      "old": 3.669,
+      "new": 3.704,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "core.chg_pct",
+      "old": 0.325,
+      "new": 0.353,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "core.yoy_pct",
+      "old": 3.142,
+      "new": 3.18,
+      "latest": false
+    },
+    {
+      "ref": "2026-10",
+      "key": "headline.chg_pct",
+      "old": 0.318,
+      "new": 0.337,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "headline.yoy_pct",
+      "old": 3.845,
+      "new": 3.899,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "core.chg_pct",
+      "old": 0.293,
+      "new": 0.313,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "core.yoy_pct",
+      "old": 3.261,
+      "new": 3.32,
+      "latest": true
+    }
+  ]
+}

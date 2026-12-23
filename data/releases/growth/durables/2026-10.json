@@ -8,8 +8,8 @@
   "source": "fred",
   "source_url": "https://www.census.gov/manufacturing/m3/index.html",
   "metrics": {
-    "orders.chg_pct": 0.239,
-    "core_capex_orders.chg_pct": 1.222
+    "orders.chg_pct": 0.067,
+    "core_capex_orders.chg_pct": 1.13
   },
   "prior": {
     "orders.chg_pct": 1.992,
@@ -39,9 +39,17 @@
         "orders.chg_pct": 0.224,
         "core_capex_orders.chg_pct": 1.177
       }
+    },
+    {
+      "replaced_at": "2026-12-23 13:54 ET",
+      "vintage": null,
+      "metrics": {
+        "orders.chg_pct": 0.239,
+        "core_capex_orders.chg_pct": 1.222
+      }
     }
   ],
-  "revised_at": "2026-12-06 03:04 ET",
+  "revised_at": "2026-12-23 13:54 ET",
   "revision": [
     {
       "ref": "2026-10",

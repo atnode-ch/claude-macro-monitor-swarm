@@ -1,0 +1,90 @@
+{
+  "domain": "housing",
+  "report": "new_home",
+  "name": "New Home Sales",
+  "ref": "2026-11",
+  "tier": 3,
+  "detected_at": "2026-12-23 13:54 ET",
+  "source": "fred",
+  "source_url": "https://www.census.gov/construction/nrs/index.html",
+  "metrics": {
+    "sales_k.level": 562.0,
+    "sales_k.chg_pct": -11.076
+  },
+  "prior": {
+    "sales_k.level": 632.0,
+    "sales_k.chg_pct": 2.764
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2023-11-01",
+    "periods": 36,
+    "metrics": {
+      "sales_k.level": {
+        "avg_3": 603.0,
+        "pct_rank": 0,
+        "min": 562.0,
+        "max": 757.0,
+        "last_as_low": "lowest since at least 2023-11-01",
+        "last_as_high": "2026-10-01"
+      },
+      "sales_k.chg_pct": {
+        "avg_3": -5.277,
+        "pct_rank": 11,
+        "min": -20.332,
+        "max": 16.104,
+        "last_as_low": "2026-01-01",
+        "last_as_high": "2026-10-01"
+      }
+    }
+  },
+  "revisions": [
+    {
+      "ref": "2026-08",
+      "key": "sales_k.level",
+      "old": 680.0,
+      "new": 665.0,
+      "latest": false
+    },
+    {
+      "ref": "2026-08",
+      "key": "sales_k.chg_pct",
+      "old": 5.59,
+      "new": 3.261,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "sales_k.level",
+      "old": 614.0,
+      "new": 615.0,
+      "latest": false
+    },
+    {
+      "ref": "2026-09",
+      "key": "sales_k.chg_pct",
+      "old": -9.706,
+      "new": -7.519,
+      "latest": false
+    },
+    {
+      "ref": "2026-10",
+      "key": "sales_k.level",
+      "old": 701.0,
+      "new": 632.0,
+      "latest": true
+    },
+    {
+      "ref": "2026-10",
+      "key": "sales_k.chg_pct",
+      "old": 14.169,
+      "new": 2.764,
+      "latest": true
+    }
+  ]
+}

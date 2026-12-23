@@ -10,7 +10,7 @@
   "metrics": {
     "nfci.level": -0.426,
     "nfci.diff": 0.001,
-    "anfci.level": -0.456,
+    "anfci.level": -0.449,
     "anfci.diff": 0.001
   },
   "prior": {
@@ -56,7 +56,14 @@
         "nfci.diff": 0.004,
         "anfci.diff": 0.002
       }
+    },
+    {
+      "replaced_at": "2026-12-23 13:54 ET",
+      "vintage": null,
+      "metrics": {
+        "anfci.level": -0.456
+      }
     }
   ],
-  "revised_at": "2026-12-16 15:57 ET"
+  "revised_at": "2026-12-23 13:54 ET"
 }
