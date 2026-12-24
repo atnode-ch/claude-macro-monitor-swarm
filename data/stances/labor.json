@@ -1,8 +1,8 @@
 {
   "domain": "labor",
-  "stance": "Labour market is low-hire, low-fire in the US, with the tone softening. November payrolls -6k (prior +144k), unemployment 4.0% from 4.1%, AHE +0.21% m/m, 2.97% y/y. ADP November +76k. Claims 181k, 4-week average 187k, continuing 1.683M (week to 12-05), below the 1.8M trigger. JOLTS openings 7,739k, quits 2.1%. UK: unemployment 4.7%, regular pay 3.4% (unconfirmed, one source). No US labour-market turn yet. Would change on 4-week claims above 215k, continuing above 1.8M, falling openings, a second negative payroll print, or AHE m/m above 0.3%.",
-  "updated_at": "2026-12-17 13:01 ET",
-  "from": "claims 2026-12-12",
+  "stance": "Labour market is low-hire, low-fire in the US, with the tone softening. November payrolls -6k (prior +144k), unemployment 4.0% from 4.1%, AHE +0.21% m/m, 2.97% y/y. ADP November +76k. Claims 181k, 4-week average 184.5k, continuing 1.652M (week to 12-12), well below the 1.8M trigger. JOLTS openings 7,739k, quits 2.1%. UK: unemployment 4.7%, regular pay 3.4% (unconfirmed, one source). No US labour-market turn yet. Would change on 4-week claims above 215k, continuing above 1.8M, falling openings, a second negative payroll print, or AHE m/m above 0.3%.",
+  "updated_at": "2026-12-24 13:39 ET",
+  "from": "claims 2026-12-19",
   "history": [
     {
       "stance": "Labour market is low-hire, low-fire in the US, with the tone softening. November payrolls -6k (prior +144k), unemployment 4.0% from 4.1%, AHE +0.21% m/m, 2.97% y/y, so wage pressure eased. ADP November +76k. Claims 181k, 4-week average 194k, continuing 1.73M (below the 1.8M trigger). JOLTS openings 7,739k, quits rate 2.1%. Only payrolls are soft, so no labour-market turn yet. Would change on 4-week claims above 215k, continuing claims above 1.8M, falling openings, a second negative payroll print, or AHE m/m above 0.3%.",
@@ -18,6 +18,11 @@
       "stance": "Labour market is low-hire, low-fire in the US, with the tone softening. November payrolls -6k (prior +144k), unemployment 4.0% from 4.1%, AHE +0.21% m/m, 2.97% y/y. ADP November +76k. Claims 193k, 4-week average 191.75k, continuing 1.661M for the week to 11-28, below the 1.8M trigger. JOLTS openings 7,739k, quits 2.1%. UK: unemployment 4.7%, regular pay 3.4% (unconfirmed, one source), pay cooling eases BoE hike risk. No US labour-market turn yet. Would change on 4-week claims above 215k, continuing above 1.8M, falling openings, a second negative payroll print, or AHE m/m above 0.3%.",
       "updated_at": "2026-12-15 05:05 ET",
       "from": "uk_labour 2026-10"
+    },
+    {
+      "stance": "Labour market is low-hire, low-fire in the US, with the tone softening. November payrolls -6k (prior +144k), unemployment 4.0% from 4.1%, AHE +0.21% m/m, 2.97% y/y. ADP November +76k. Claims 181k, 4-week average 187k, continuing 1.683M (week to 12-05), below the 1.8M trigger. JOLTS openings 7,739k, quits 2.1%. UK: unemployment 4.7%, regular pay 3.4% (unconfirmed, one source). No US labour-market turn yet. Would change on 4-week claims above 215k, continuing above 1.8M, falling openings, a second negative payroll print, or AHE m/m above 0.3%.",
+      "updated_at": "2026-12-17 13:01 ET",
+      "from": "claims 2026-12-12"
     }
   ]
 }

@@ -1,5 +1,18 @@
 {
-  "items": [],
+  "items": [
+    {
+      "report": "claims",
+      "ref": "2026-12-19",
+      "path": "data/releases/labor/claims/2026-12-19.json",
+      "alert": false
+    },
+    {
+      "report": "ifo",
+      "ref": "2026-12",
+      "path": "data/releases/sentiment/ifo/2026-12.json",
+      "alert": false
+    }
+  ],
   "freshness_alerted": [
     "trade:2026-12-08",
     "fomc:2026-12-09",

@@ -1,8 +1,8 @@
 {
   "domain": "sentiment",
-  "stance": "Consumer sentiment is recovering from a low base. UMich final December rose to 56.4 from 51.5 in November, revised up from 55.7 preliminary and above the 53.0 consensus. 1y inflation expectations 3.5%, 5y 3.2%, both unchanged from preliminary, a modest easing in anchoring risk. Single-survey rebounds often fail to carry into spending. Low conviction, neutral to slightly positive lean; 5y back above 3.5% would revive hawkish risk.",
-  "updated_at": "2026-12-18 12:45 ET",
-  "from": "umich 2026-12",
+  "stance": "Consumer sentiment is recovering from a low base. UMich final December rose to 56.4 from 51.5 in November, above the 53.0 consensus; 1y inflation expectations 3.5%, 5y 3.2%. German Ifo December 90.7 matched consensus, with current assessment up to 89.9 but expectations down to 91.5 and manufacturing weak, so the euro-area signal is stabilisation, not acceleration. Low conviction, neutral lean; 5y UMich above 3.5% would revive hawkish risk.",
+  "updated_at": "2026-12-24 13:39 ET",
+  "from": "ifo 2026-12",
   "history": [
     {
       "stance": "Consumer sentiment is recovering from a low base. UMich final rose to 51.5 in November from 48.0, with 1y inflation expectations down to 3.7% (from 4.7%) and 5y down to 3.3% (from 3.5%), easing the Fed anchoring concern. Conference Board 91.7 (unconfirmed). Ifo 90.6 in November (verified, 2 sources). Single-survey rebounds often fail to carry into spending. Low conviction, neutral lean on US consumer; a 5y reading back above 3.5% would revive the hawkish risk.",
@@ -17,6 +17,11 @@
     {
       "stance": "Consumer sentiment is recovering from a low base. UMich preliminary December rose to 55.7 from 51.5, above the 53.0 consensus, with 1y inflation expectations at 3.5% (from 3.7%). 5y revised to 3.2% from 3.3%, a small easing in anchoring risk. Conference Board 91.7 (unconfirmed). Ifo 90.6 in November (verified). Single-survey rebounds often fail to carry into spending. Low conviction, neutral to slightly positive lean; 5y back above 3.5% would revive hawkish risk.",
       "updated_at": "2026-12-06 05:31 ET",
+      "from": "umich 2026-12"
+    },
+    {
+      "stance": "Consumer sentiment is recovering from a low base. UMich final December rose to 56.4 from 51.5 in November, revised up from 55.7 preliminary and above the 53.0 consensus. 1y inflation expectations 3.5%, 5y 3.2%, both unchanged from preliminary, a modest easing in anchoring risk. Single-survey rebounds often fail to carry into spending. Low conviction, neutral to slightly positive lean; 5y back above 3.5% would revive hawkish risk.",
+      "updated_at": "2026-12-18 12:45 ET",
       "from": "umich 2026-12"
     }
   ]

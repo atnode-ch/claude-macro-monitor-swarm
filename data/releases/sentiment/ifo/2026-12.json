@@ -7,18 +7,39 @@
   "detected_at": "2026-12-24 13:37 ET",
   "source": "web",
   "source_url": "https://www.ifo.de/en/ifo-business-climate-index",
-  "metrics": {},
+  "metrics": {
+    "business_climate": 90.7,
+    "current_assessment": 89.9,
+    "expectations": 91.5
+  },
   "prior": {},
-  "verified": false,
-  "consensus": null,
-  "consensus_source": null,
-  "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "verified": true,
+  "consensus": {
+    "business_climate": 90.7
+  },
+  "consensus_source": "Newsquawk/FXStreet release-day reports, 2026-12-17 (expected 90.7; the Dec Ifo was published 2026-12-17, not the calendar estimate of 2026-12-24)",
+  "surprise": {
+    "business_climate": 0.0
+  },
+  "read": "Ifo climate 90.7 vs 90.6 in November, in line with 90.7 consensus; investinglive calls it the highest since May 2023. Current 89.9 (89.4), expectations 91.5 (91.8 revised), down. Services up, manufacturing down. Neutral for EUR.",
+  "status": "analysed",
   "due_date": "2026-12-24",
   "needs_fetch": [
     "business_climate",
     "current_assessment",
     "expectations"
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.newsquawk.com/headlines/german-ifo-business-climate-dec-907-vs-exp-907-prev-906",
+    "https://www.fxstreet.com/news/germanys-ifo-business-climate-index-improves-to-907-in-december-202612170901",
+    "https://investinglive.com/news/german-business-confidence-edges-higher-in-december-but-the-outlook-remains-uncertain/",
+    "https://www.commerzbank.de/group/newsroom/publications/261217-eb-ifo-e.html"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": []
+  },
+  "analysed_at": "2026-12-24 13:39 ET"
 }
