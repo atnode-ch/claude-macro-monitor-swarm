@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-24 11:09 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-24 13:38 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -23,12 +23,12 @@ _Rendered 2026-12-24 11:09 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Initial Jobless Claims** | 2026-12-12 | initial 181,000; initial -14,000 chg; initial 4wk 187,000; continuing 1,683,000; continuing +30,000 chg | initial 195,000; initial +14,000 chg; initial 4wk 192,250; continuing 1,653,000; continuing -59,000 chg | unconfirmed |  | Initial claims 181k, -14k from 195k (revised up from 193k); no consensus found. 4-week average 187k, lowest since at least 2024-12-14. Continuing 1.683M (week to 12-05), +30k. Layoffs low, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
+| **Initial Jobless Claims** | 2026-12-19 | initial 181,000; initial +0.00 chg; initial 4wk 184,500; continuing 1,652,000; continuing -19,000 chg | initial 181,000; initial -14,000 chg; initial 4wk 187,000; continuing 1,671,000; continuing +18,000 chg |  |  | _pending analysis_ [source](https://www.dol.gov/ui/data.pdf) |
+| **Initial Jobless Claims** | 2026-12-12 | initial 181,000; initial -14,000 chg; initial 4wk 187,000; continuing 1,652,000; continuing -19,000 chg | initial 195,000; initial +14,000 chg; initial 4wk 192,250; continuing 1,653,000; continuing -59,000 chg | unconfirmed |  | Initial claims 181k, -14k from 195k (revised up from 193k); no consensus found. 4-week average 187k, lowest since at least 2024-12-14. Continuing 1.683M (week to 12-05), +30k. Layoffs low, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **UK Labour Market (ONS)** | 2026-10 | unemployment rate 4.70%; awe regular yoy 3.40; payrolled employees chg 1.00k |  | unconfirmed |  | Unconfirmed, one source (ONS): unemployment 4.7% (3M to Oct) vs 4.6% prior, regular pay 3.4% vs 3.5% prior, Nov payrolled change +1k flash. No consensus found. ONS flags HMRC pay data may understate growth by 0.2pt. Cooler pay eases BoE hike risk. [source](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest) _(single-source, unconfirmed)_ |
-| **Initial Jobless Claims** | 2026-12-05 | initial 195,000; initial +14,000 chg; initial 4wk 192,250; continuing 1,683,000; continuing +30,000 chg | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,712,000; continuing +26,000 chg | initial 190,000 | initial.level +3000 | Initial claims 193k, +12k from 181k, 3k above the 190k consensus. 4-week average 191.75k is the lowest in the 2024-12 window. Continuing 1.661M (week to 11-28), prior revised down to 1.661M from 1.73M. No turn signal. [source](https://www.dol.gov/ui/data.pdf) |
+| **Initial Jobless Claims** | 2026-12-05 | initial 195,000; initial +14,000 chg; initial 4wk 192,250; continuing 1,671,000; continuing +18,000 chg | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,712,000; continuing +26,000 chg | initial 190,000 | initial.level +3000 | Initial claims 193k, +12k from 181k, 3k above the 190k consensus. 4-week average 191.75k is the lowest in the 2024-12 window. Continuing 1.661M (week to 11-28), prior revised down to 1.661M from 1.73M. No turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **Non-Farm Payrolls** | 2026-11 | payrolls -6k chg; unemployment rate 4.00%; unemployment rate -0.10pp chg; ahe +0.2% m/m; ahe 3.0% y/y | payrolls +144k chg; unemployment rate 4.10%; unemployment rate -0.10pp chg; ahe +0.4% m/m; ahe 3.2% y/y | unconfirmed |  | November payrolls -6k (prior +144k), unemployment 4.0% (from 4.1%), AHE +0.21% m/m (prior 0.37%), 2.97% y/y (prior 3.18%). No consensus found. Job loss with a falling jobless rate and cooler wages; soft for hiring, benign for inflation. [source](https://www.bls.gov/news.release/empsit.htm) |
 | **Initial Jobless Claims** | 2026-11-28 | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,653,000; continuing -59,000 chg | initial 191,000; initial -11,000 chg; initial 4wk 196,500; continuing 1,730,000 | unconfirmed |  | Initial claims 181k, -10k w/w from 191k (prior revised up from 189k); consensus not found. 4-week average 194k from 196.5k, continuing 1.73M, unchanged. Layoffs low and falling, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
-| **ADP employment** | 2026-11 | private payrolls +76k chg | private payrolls +67k chg | unconfirmed |  | ADP November private payrolls +76k vs 67k prior in the packet (October first printed at 86k). No consensus found. ADP is an imperfect NFP proxy; modest gains fit low-hire, low-fire, and add no turn signal without claims or openings. [source](https://adpemploymentreport.com/) |
 
 **Current stance:** Labour market is low-hire, low-fire in the US, with the tone softening. November payrolls -6k (prior +144k), unemployment 4.0% from 4.1%, AHE +0.21% m/m, 2.97% y/y. ADP November +76k. Claims 181k, 4-week average 187k, continuing 1.683M (week to 12-05), below the 1.8M trigger. JOLTS openings 7,739k, quits 2.1%. UK: unemployment 4.7%, regular pay 3.4% (unconfirmed, one source). No US labour-market turn yet. Would change on 4-week claims above 215k, continuing above 1.8M, falling openings, a second negative payroll print, or AHE m/m above 0.3%. _(updated 2026-12-17 13:01 ET)_
 
@@ -68,12 +68,12 @@ _Rendered 2026-12-24 11:09 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **German Ifo Business Climate** | 2026-12 | _awaiting fetch_ |  |  |  | _pending analysis_ [source](https://www.ifo.de/en/ifo-business-climate-index) _(single-source, unconfirmed)_ |
 | **UMich Consumer Sentiment** | 2026-12 | sentiment 56.4; sentiment +4.9 chg; infl exp 1y 3.50; infl exp 1y -0.20 chg; infl exp 5y 3.20; infl exp 5y -0.10 chg | sentiment 51.5; sentiment +3.5 chg; infl exp 1y 3.70; infl exp 1y -1.0 chg; infl exp 5y 3.50; infl exp 5y +0.10 chg | sentiment 53.0 | sentiment.level +3.4 | Final December sentiment revised up to 56.4 from 55.7 preliminary (diff 4.9, was 4.2), 3.4 above the 53.0 consensus. 1y inflation expectations 3.5% and 5y 3.2%, both unchanged from preliminary. [source](https://www.sca.isr.umich.edu/) |
 | **UMich Consumer Sentiment (final)** | 2026-11 | sentiment 51.5; sentiment +3.5 chg; infl exp 1y 3.70; infl exp 1y -1.0 chg; infl exp 5y 3.30; infl exp 5y -0.20 chg | sentiment 48.0; sentiment -0.10 chg; infl exp 1y 4.70; infl exp 1y +0.10 chg; infl exp 5y 3.50; infl exp 5y +0.10 chg | unconfirmed |  | Final sentiment 51.5, up 3.5 from 48.0 in October and above the 51.0 preliminary. 1y inflation expectations fell to 3.7% from 4.7%; 5y eased to 3.3% from 3.5%, a less hawkish Fed anchoring signal. [source](https://www.sca.isr.umich.edu/) |
 | **German Ifo Business Climate** | 2026-11 | business climate 90.6; current assessment 89.4; expectations 91.9 |  | business climate 90.5; current assessment 89.5; expectations 92.0 | business_climate +0.1, current_assessment -0.1, expectations -0.1 | Ifo climate 90.6 vs 90.1 in October (revised), in line with consensus 90.5 to 90.6. Current 89.4 (88.8), expectations 91.9 (91.5), both a touch under consensus. Services and trade up, manufacturing down. Mild EUR support. [source](https://www.ifo.de/en/ifo-business-climate-index) |
 | **Conference Board Consumer Confidence** | 2026-11 | index 103.3; expectations 83.6; jobs plentiful minus hard 12.4 |  | unconfirmed |  | Conference Board index 103.3 vs 91.9 in Oct (revised, +11.4); Expectations 83.6, back above the 80 level. Jobs plentiful 30.8% minus hard 18.4% = 12.4 vs 5.3. No consensus found. One source, unconfirmed. [source](https://www.conference-board.org/topics/consumer-confidence) _(single-source, unconfirmed)_ |
 | **Conference Board Consumer Confidence** | 2026-10 | index 91.7; expectations 72.6; jobs plentiful minus hard 5.30 |  | unconfirmed |  | Conference Board index 91.7 vs 84.2 in Sep (+7.5); Expectations 72.6, still under the 80 recession signal. Jobs plentiful 26.7% minus hard 21.4% = 5.3, a better labour lead. No consensus found. One source, unconfirmed. [source](https://www.conference-board.org/topics/consumer-confidence) _(single-source, unconfirmed)_ |
-| **UMich Consumer Sentiment (final)** | 2026-10 | sentiment 48.0; sentiment -0.10 chg; infl exp 1y 4.70; infl exp 1y +0.10 chg; infl exp 5y 3.50; infl exp 5y +0.10 chg | sentiment 48.1; sentiment -3.6 chg; infl exp 1y 4.60; infl exp 1y +0.60 chg; infl exp 5y 3.40; infl exp 5y +0.10 chg | unconfirmed |  | Final October sentiment 48.0, down 0.1 from 48.1. 5y inflation expectations 3.5% from 3.4%, 1y 4.7% from 4.6%: small hawkish tick on anchoring. Sentiment flat and weak; no consensus found. [source](https://www.sca.isr.umich.edu/) |
 
 **Current stance:** Consumer sentiment is recovering from a low base. UMich final December rose to 56.4 from 51.5 in November, revised up from 55.7 preliminary and above the 53.0 consensus. 1y inflation expectations 3.5%, 5y 3.2%, both unchanged from preliminary, a modest easing in anchoring risk. Single-survey rebounds often fail to carry into spending. Low conviction, neutral to slightly positive lean; 5y back above 3.5% would revive hawkish risk. _(updated 2026-12-18 12:45 ET)_
 
@@ -139,10 +139,10 @@ The week added a firm pipeline signal against cooling consumer prices. November 
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-23 20:34 ET | 14.6 | ok |
-| Labor | 2026-12-23 20:34 ET | 14.6 | ok |
-| Growth & Activity | 2026-12-23 20:34 ET | 14.6 | ok |
-| Housing | 2026-12-23 20:34 ET | 14.6 | ok |
-| Sentiment & Surveys | 2026-12-23 20:34 ET | 14.6 | ok |
-| Central Banks & Policy | 2026-12-23 20:34 ET | 14.6 | ok |
-| Financial Conditions & Markets | 2026-12-23 20:34 ET | 14.6 | ok |
+| Inflation | 2026-12-24 13:37 ET | 0.0 | ok |
+| Labor | 2026-12-24 13:37 ET | 0.0 | ok |
+| Growth & Activity | 2026-12-24 13:37 ET | 0.0 | ok |
+| Housing | 2026-12-24 13:37 ET | 0.0 | ok |
+| Sentiment & Surveys | 2026-12-24 13:37 ET | 0.0 | ok |
+| Central Banks & Policy | 2026-12-24 13:37 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2026-12-24 13:37 ET | 0.0 | ok |

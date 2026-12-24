@@ -11,8 +11,8 @@
     "initial.level": 195000.0,
     "initial.diff": 14000.0,
     "initial_4wk.level": 192250.0,
-    "continuing.level": 1683000.0,
-    "continuing.diff": 30000.0
+    "continuing.level": 1671000.0,
+    "continuing.diff": 18000.0
   },
   "prior": {
     "initial.level": 181000.0,
@@ -128,7 +128,15 @@
         "continuing.level": 1661000.0,
         "continuing.diff": -51000.0
       }
+    },
+    {
+      "replaced_at": "2026-12-24 13:37 ET",
+      "vintage": null,
+      "metrics": {
+        "continuing.level": 1683000.0,
+        "continuing.diff": 30000.0
+      }
     }
   ],
-  "revised_at": "2026-12-17 12:52 ET"
+  "revised_at": "2026-12-24 13:37 ET"
 }
