@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-23 13:58 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-23 20:35 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -98,31 +98,31 @@ _Rendered 2026-12-23 13:58 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
+| **Market levels (curve, spreads, breakevens, vol)** | 2026-W52 | hy_oas -33bp over 5d (level 3.58); ust_2y +18bp over 5d (level 4.85) |  |  |  | _pending analysis_ [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-12-18 | nfci -0.44; nfci -0.01 chg; anfci -0.44; anfci +0.00 chg | nfci -0.43; nfci -0.00 chg; anfci -0.45; anfci +0.00 chg | unconfirmed |  | NFCI -0.438 (prior -0.433), down 0.005, a third straight weekly easing. ANFCI -0.443. Still loose, no zero cross, no consensus exists. Prior ANFCI levels revised up 0.007 to 0.012. Immaterial alone; no confirmation of HY stress. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W51 | hy_oas +31bp over 5d (level 3.91) |  | unconfirmed |  | HY OAS 3.91 (+31bp over 5d; W50 3.76), above the 25bp threshold; VIX 25.4 (26.23). 2y 4.67 (-11bp, below 18bp trigger), 10y 4.84 (-9bp), 10y2y 0.17 (0.15), 5y5y 2.11 (2.12). Credit widens as yields fall. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-12-11 | nfci -0.43; nfci -0.00 chg; anfci -0.45; anfci +0.00 chg | nfci -0.43; nfci -0.00 chg; anfci -0.46; anfci -0.00 chg | unconfirmed |  | NFCI -0.433 (prior -0.429), down 0.004, a second weekly easing. ANFCI -0.458. Still loose, no zero cross, no consensus exists. Prior week revised down 0.007 in level. Immaterial alone; does not confirm the HY and VIX stress. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W50 | hy_oas +28bp over 5d (level 3.76) |  | unconfirmed |  | HY OAS 3.76 (+28bp over 5d; W49 3.51), above the 25bp threshold; VIX 26.23 (19.26). 10y 4.93 (-13bp), 2y 4.78 (-6bp, below 18bp trigger), 10y2y 0.15 (0.22). Credit stress returns as the curve flattens. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-12-04 | nfci -0.43; nfci -0.00 chg; anfci -0.45; anfci +0.00 chg | nfci -0.42; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg | unconfirmed |  | NFCI -0.422 (prior -0.423), up 0.001, a pause after the earlier weekly rises. ANFCI -0.455. Still loose, no zero cross, no consensus exists. Prior weeks were revised down 0.006 to 0.016 in level. Immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
-| **Market levels (curve, spreads, breakevens, vol)** | 2026-W49 | ust_2y +21bp over 5d (level 4.84) |  | unconfirmed |  | 2y +21bp to 4.84 (W48 4.63), above the 18bp trigger; 10y 5.06 (+15bp). HY OAS 3.51 (-21bp from 3.72), VIX 19.26 (26.36): credit stress unwinds as yields rise. 10y2y 0.22 (0.28). FedWatch path unconfirmed. [source](https://fred.stlouisfed.org/) |
 
 **Current stance:** Financial conditions remain loose on the Chicago Fed gauge (last NFCI -0.438, easing 3 weeks running, 88th percentile of the 2-year window), which does not confirm the HY stress: HY OAS 3.91 (+31bp over 5d), VIX 25.4. 2y 4.67, 10y 4.84, 10y2y 0.17, 5y5y 2.11. Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5. _(updated 2026-12-23 13:58 ET)_
 
-**Latest market levels** (as of 2026-12-18):
+**Latest market levels** (as of 2026-12-22):
 
 | Series | Level | 1d | 5d | Unit |
 |---|---|---|---|---|
-| ust_10y | 4.98 | -1 | +10 | bp |
-| ust_2y | 4.81 | +0 | +7 | bp |
-| ust_3m | 4.42 | +2 | +5 | bp |
-| curve_10y2y | 0.17 | -1 | +3 | bp |
-| curve_10y3m | 0.56 | -3 | +5 | bp |
-| hy_oas | 3.65 | -6 | -15 | bp |
-| ig_oas | 0.97 | -2 | -2 | bp |
-| be_5y5y | 2.15 | +0 | +6 | bp |
-| be_10y | 2.14 | +1 | +5 | bp |
-| real_10y | 2.84 | -2 | +5 | bp |
-| sofr | 4.18 | +1 | +5 | bp |
-| vix | 17.39 | -3 | -6 | pts |
+| ust_10y | 5.02 | +0 | +18 | bp |
+| ust_2y | 4.85 | -1 | +18 | bp |
+| ust_3m | 4.45 | +0 | +6 | bp |
+| curve_10y2y | 0.17 | +1 | +0 | bp |
+| curve_10y3m | 0.57 | +0 | +12 | bp |
+| hy_oas | 3.58 | +1 | -33 | bp |
+| ig_oas | 0.97 | +1 | -6 | bp |
+| be_5y5y | 2.16 | -1 | +5 | bp |
+| be_10y | 2.16 | +1 | +9 | bp |
+| real_10y | 2.86 | -1 | +9 | bp |
+| sofr | 4.17 | +0 | -3 | bp |
+| vix | 17.35 | +0 | -8 | pts |
 | usd_broad | 125.88 | +0 | +1 | pts |
 
 ## Macro Synthesis
@@ -139,10 +139,10 @@ The week added a firm pipeline signal against cooling consumer prices. November 
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-23 13:54 ET | 0.1 | ok |
-| Labor | 2026-12-23 13:54 ET | 0.1 | ok |
-| Growth & Activity | 2026-12-23 13:54 ET | 0.1 | ok |
-| Housing | 2026-12-23 13:54 ET | 0.1 | ok |
-| Sentiment & Surveys | 2026-12-23 13:54 ET | 0.1 | ok |
-| Central Banks & Policy | 2026-12-23 13:54 ET | 0.1 | ok |
-| Financial Conditions & Markets | 2026-12-23 13:54 ET | 0.1 | ok |
+| Inflation | 2026-12-23 20:34 ET | 0.0 | ok |
+| Labor | 2026-12-23 20:34 ET | 0.0 | ok |
+| Growth & Activity | 2026-12-23 20:34 ET | 0.0 | ok |
+| Housing | 2026-12-23 20:34 ET | 0.0 | ok |
+| Sentiment & Surveys | 2026-12-23 20:34 ET | 0.0 | ok |
+| Central Banks & Policy | 2026-12-23 20:34 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2026-12-23 20:34 ET | 0.0 | ok |
