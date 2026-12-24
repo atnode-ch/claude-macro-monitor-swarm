@@ -4,11 +4,9 @@
   "ref": null,
   "consensus": null,
   "consensus_source": null,
-  "sources": [
-    "https://www.financecalendar.com/event/us-initial-jobless-claims-december-24-2026/"
-  ],
+  "sources": [],
   "not_found": true,
-  "recorded_at": "2026-12-23 13:58 ET",
+  "recorded_at": "2026-12-24 11:09 ET",
   "history": [
     {
       "ref": null,
@@ -21,6 +19,12 @@
       "consensus": null,
       "consensus_source": null,
       "recorded_at": "2026-12-22 17:09 ET"
+    },
+    {
+      "ref": null,
+      "consensus": null,
+      "consensus_source": null,
+      "recorded_at": "2026-12-23 13:58 ET"
     }
   ]
 }
