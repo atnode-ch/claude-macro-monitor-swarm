@@ -27,12 +27,24 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "2y 4.85% (+18bp on the week), 10y 5.02%, 10y2y unchanged at 0.17: a parallel selloff. HY OAS 3.58 (-33bp) and VIX 17.35 (from 25.4) reverse last week's stress. Secondhand FedWatch reports cite about 85% odds of a January hike.",
+  "status": "analysed",
   "signals": [
     "hy_oas -33bp over 5d (level 3.58)",
     "ust_2y +18bp over 5d (level 4.85)"
   ],
   "fedwatch_check_needed": true,
-  "as_of": "2026-12-22"
+  "as_of": "2026-12-22",
+  "fields": null,
+  "sources": [
+    "https://kalkine.com/news/general-news/why-the-feds-january-decision-is-dominating-traders-minds"
+  ],
+  "alert": {
+    "alert": true,
+    "material": true,
+    "reasons": [
+      "market move: hy_oas -33bp over 5d (level 3.58); ust_2y +18bp over 5d (level 4.85)"
+    ]
+  },
+  "analysed_at": "2026-12-23 20:36 ET"
 }

@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-23 20:35 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-23 20:36 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -98,14 +98,14 @@ _Rendered 2026-12-23 20:35 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Market levels (curve, spreads, breakevens, vol)** | 2026-W52 | hy_oas -33bp over 5d (level 3.58); ust_2y +18bp over 5d (level 4.85) |  |  |  | _pending analysis_ [source](https://fred.stlouisfed.org/) |
+| **Market levels (curve, spreads, breakevens, vol)** | 2026-W52 | hy_oas -33bp over 5d (level 3.58); ust_2y +18bp over 5d (level 4.85) |  | unconfirmed |  | 2y 4.85% (+18bp on the week), 10y 5.02%, 10y2y unchanged at 0.17: a parallel selloff. HY OAS 3.58 (-33bp) and VIX 17.35 (from 25.4) reverse last week's stress. Secondhand FedWatch reports cite about 85% odds of a January hike. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-12-18 | nfci -0.44; nfci -0.01 chg; anfci -0.44; anfci +0.00 chg | nfci -0.43; nfci -0.00 chg; anfci -0.45; anfci +0.00 chg | unconfirmed |  | NFCI -0.438 (prior -0.433), down 0.005, a third straight weekly easing. ANFCI -0.443. Still loose, no zero cross, no consensus exists. Prior ANFCI levels revised up 0.007 to 0.012. Immaterial alone; no confirmation of HY stress. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W51 | hy_oas +31bp over 5d (level 3.91) |  | unconfirmed |  | HY OAS 3.91 (+31bp over 5d; W50 3.76), above the 25bp threshold; VIX 25.4 (26.23). 2y 4.67 (-11bp, below 18bp trigger), 10y 4.84 (-9bp), 10y2y 0.17 (0.15), 5y5y 2.11 (2.12). Credit widens as yields fall. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-12-11 | nfci -0.43; nfci -0.00 chg; anfci -0.45; anfci +0.00 chg | nfci -0.43; nfci -0.00 chg; anfci -0.46; anfci -0.00 chg | unconfirmed |  | NFCI -0.433 (prior -0.429), down 0.004, a second weekly easing. ANFCI -0.458. Still loose, no zero cross, no consensus exists. Prior week revised down 0.007 in level. Immaterial alone; does not confirm the HY and VIX stress. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 | **Market levels (curve, spreads, breakevens, vol)** | 2026-W50 | hy_oas +28bp over 5d (level 3.76) |  | unconfirmed |  | HY OAS 3.76 (+28bp over 5d; W49 3.51), above the 25bp threshold; VIX 26.23 (19.26). 10y 4.93 (-13bp), 2y 4.78 (-6bp, below 18bp trigger), 10y2y 0.15 (0.22). Credit stress returns as the curve flattens. [source](https://fred.stlouisfed.org/) |
 | **Chicago Fed NFCI** | 2026-12-04 | nfci -0.43; nfci -0.00 chg; anfci -0.45; anfci +0.00 chg | nfci -0.42; nfci +0.00 chg; anfci -0.46; anfci +0.00 chg | unconfirmed |  | NFCI -0.422 (prior -0.423), up 0.001, a pause after the earlier weekly rises. ANFCI -0.455. Still loose, no zero cross, no consensus exists. Prior weeks were revised down 0.006 to 0.016 in level. Immaterial alone. [source](https://www.chicagofed.org/research/data/nfci/current-data) |
 
-**Current stance:** Financial conditions remain loose on the Chicago Fed gauge (last NFCI -0.438, easing 3 weeks running, 88th percentile of the 2-year window), which does not confirm the HY stress: HY OAS 3.91 (+31bp over 5d), VIX 25.4. 2y 4.67, 10y 4.84, 10y2y 0.17, 5y5y 2.11. Would firm on HY above 4.00 or NFCI toward zero; would fade if HY returns to 3.5. _(updated 2026-12-23 13:58 ET)_
+**Current stance:** Credit stress has faded: HY OAS 3.58 (-33bp w/w) and VIX 17.35 (from 25.4), in line with loose NFCI (last -0.438). Front-end repriced higher: 2y 4.85, 10y 5.02, 10y2y 0.17 unchanged, 5y5y 2.16. Secondhand FedWatch reports cite about 85% odds of a January hike (unconfirmed). Would firm if HY returns above 4.00 or NFCI moves toward zero; further 2y rise with HY near 3.5 signals a policy-driven, not stress-driven, tightening. _(updated 2026-12-23 20:36 ET)_
 
 **Latest market levels** (as of 2026-12-22):
 
