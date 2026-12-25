@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-25 11:08 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-25 13:39 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -139,10 +139,10 @@ The week added a firm pipeline signal against cooling consumer prices. November 
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-24 17:45 ET | 17.4 | ok |
-| Labor | 2026-12-24 17:45 ET | 17.4 | ok |
-| Growth & Activity | 2026-12-24 17:45 ET | 17.4 | ok |
-| Housing | 2026-12-24 17:45 ET | 17.4 | ok |
-| Sentiment & Surveys | 2026-12-24 17:45 ET | 17.4 | ok |
-| Central Banks & Policy | 2026-12-24 17:45 ET | 17.4 | ok |
-| Financial Conditions & Markets | 2026-12-24 17:45 ET | 17.4 | ok |
+| Inflation | 2026-12-25 13:37 ET | 0.0 | ok |
+| Labor | 2026-12-25 13:37 ET | 0.0 | ok |
+| Growth & Activity | 2026-12-25 13:37 ET | 0.0 | ok |
+| Housing | 2026-12-25 13:37 ET | 0.0 | ok |
+| Sentiment & Surveys | 2026-12-25 13:37 ET | 0.0 | ok |
+| Central Banks & Policy | 2026-12-25 13:37 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2026-12-25 13:37 ET | 0.0 | ok |
