@@ -180,7 +180,11 @@
       "ref": "inflation/pce/2026-11:core.chg_pct",
       "op": ">=",
       "value": 0.25,
-      "outcome": null
+      "outcome": {
+        "actual": 0.246,
+        "right": false,
+        "scored_at": "2026-12-25 17:50 ET"
+      }
     },
     {
       "week": "2026-W51",
@@ -191,6 +195,43 @@
       "ref": "labor/claims/2026-12-19:initial_4wk.level",
       "op": "<",
       "value": 215000,
+      "outcome": {
+        "actual": 184500.0,
+        "right": true,
+        "scored_at": "2026-12-25 17:50 ET"
+      }
+    },
+    {
+      "week": "2026-W52",
+      "kind": "metric",
+      "key": "claims-4wk-dec26",
+      "made_at": "2026-12-25 17:51 ET",
+      "statement": "4-week claims average stays below 215,000 in the week to 26 December",
+      "ref": "labor/claims/2026-12-26:initial_4wk.level",
+      "op": "<",
+      "value": 215000,
+      "outcome": null
+    },
+    {
+      "week": "2026-W52",
+      "kind": "metric",
+      "key": "nfp-dec-positive",
+      "made_at": "2026-12-25 17:51 ET",
+      "statement": "December payrolls rise (change above zero)",
+      "ref": "labor/nfp/2026-12:payrolls_k.diff",
+      "op": ">",
+      "value": 0,
+      "outcome": null
+    },
+    {
+      "week": "2026-W52",
+      "kind": "metric",
+      "key": "core-cpi-dec",
+      "made_at": "2026-12-25 17:51 ET",
+      "statement": "December core CPI rises 0.3% m/m or more",
+      "ref": "inflation/cpi/2026-12:core.chg_pct",
+      "op": ">=",
+      "value": 0.25,
       "outcome": null
     }
   ]

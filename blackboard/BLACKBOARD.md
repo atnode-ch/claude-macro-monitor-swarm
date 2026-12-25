@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-25 17:47 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-25 17:51 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -127,22 +127,22 @@ _Rendered 2026-12-25 17:47 ET from data/. Do not edit by hand; edit data/ or rer
 
 ## Macro Synthesis
 
-**2026-W51: Hot economy, mixed pipeline: core PPI rebounded as core CPI eased, while retail, output and housing point to softer Q4 demand; ECB and BoE held after the Fed hike**
+**2026-W52: Hot economy, softer edges: core PCE eased to the CPI pace while capex orders, new home sales and payrolls weakened; layoffs stay low and inflation y/y stays high**
 
-The week added a firm pipeline signal against cooling consumer prices. November core PPI rose +0.4% m/m while core CPI rose a slower +0.2%, so the softer-inflation case from last week is weaker. Demand is cooling at the edges: November retail sales printed +0.0%, industrial production fell 0.1%, and housing permits fell to 1,191k, the lowest in the 36 months logged. Layoffs remain low, with the 4-week claims average at 187,000. Abroad, the ECB held at 2.5% against a poll call for a hike and the BoE held in a split vote, a week after the Fed hiked. The regime is still a hot economy with firm inflation, but retail, output and housing now point the same way, softer. Market figures end on 17 December; the reaction to the final December UMich survey is not in them.
+November core PCE rose +0.2% m/m, matching core CPI rather than the hot core PPI, so the monthly pipeline signal softened. Core PCE y/y still rose to 3.4%, above consensus, after upward revisions. Demand data weakened in the same week: core capex orders fell 1.5%, the lowest in the 36 months logged, and new home sales dropped to 562k, also a 36-month low. Layoffs remain low, with the 4-week claims average at 184,500. Two scheduled releases did not arrive: the Q3 GDP third estimate and existing home sales, so growth and housing are not fully current. The regime is still a hot economy with high y/y inflation, but growth, housing and hiring now lean softer together. Market figures end on 22 December; the reaction to the PCE, durable goods and new home sales releases is not in them.
 
-**Regime watch:** A November core PCE of 0.3% m/m or more next to the firm core PPI would confirm that pipeline inflation has not broken and make another Fed hike live. Core PCE near 0.2% would side with CPI and strengthen the softer-inflation case. A downward revision to Q3 GDP plus further weakness in housing would strengthen the case for a demand slowdown. A labour turn needs the 4-week claims average moving toward 215k or continuing claims above 1.8M; neither is close. The house view has been right on most metric calls, but last week we expected hikes from both the ECB and the BoE, in line with the polls, and both held. We overestimated November retail sales as well.
-**Week ahead:** Mon 2026-12-21 Existing Home Sales; Wed 2026-12-23 PCE price index; Wed 2026-12-23 GDP (real, SAAR); Thu 2026-12-24 Initial Jobless Claims; Thu 2026-12-24 New Home Sales
-**Swarm health:** freshness verified against expected releases: 15 of 15 calendar releases since 2026-12-04 arrived, none missing; collectors ran with no errors
+**Regime watch:** A second negative payroll print in December, with ISM services employment still below 50, would confirm that hiring is turning even while claims stay low, and would weaken the case for another Fed hike. Payrolls back above zero with the 4-week claims average below 215k would keep the hot-economy reading. On inflation, December core CPI at 0.3% m/m or more would revive the pipeline concern after the softer core PCE month; core near 0.2% across CPI and PCE for a second month would strengthen the cooling case. The house view has been wrong lately: we expected November core PCE at 0.3% or more and it came in lower, and our ECB, BoE and retail sales calls missed. Metric calls stand at 4 right of 7 scored.
+**Week ahead:** Fri 2026-12-25 UMich Consumer Sentiment; Tue 2026-12-29 Conference Board Consumer Confidence; Thu 2026-12-31 Initial Jobless Claims; Fri 2027-01-01 Non-Farm Payrolls; Fri 2027-01-01 ISM Manufacturing PMI
+**Swarm health:** HEALTH ALERT: Existing Home Sales expected 2026-12-21 10:00 (estimate) but not ingested; last seen 2026-12-09 21:49 ET | GDP (real, SAAR) expected 2026-12-23 08:30 (official) but not ingested; last seen 2026-12-06 03:04 ET. The macro picture is blind here until these collectors recover.
 
 ## Collector health
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-25 17:45 ET | 0.0 | ok |
-| Labor | 2026-12-25 17:45 ET | 0.0 | ok |
-| Growth & Activity | 2026-12-25 17:45 ET | 0.0 | ok |
-| Housing | 2026-12-25 17:45 ET | 0.0 | ok |
-| Sentiment & Surveys | 2026-12-25 17:45 ET | 0.0 | ok |
-| Central Banks & Policy | 2026-12-25 17:45 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2026-12-25 17:45 ET | 0.0 | ok |
+| Inflation | 2026-12-25 17:45 ET | 0.1 | ok |
+| Labor | 2026-12-25 17:45 ET | 0.1 | ok |
+| Growth & Activity | 2026-12-25 17:45 ET | 0.1 | ok |
+| Housing | 2026-12-25 17:45 ET | 0.1 | ok |
+| Sentiment & Surveys | 2026-12-25 17:45 ET | 0.1 | ok |
+| Central Banks & Policy | 2026-12-25 17:45 ET | 0.1 | ok |
+| Financial Conditions & Markets | 2026-12-25 17:45 ET | 0.1 | ok |
