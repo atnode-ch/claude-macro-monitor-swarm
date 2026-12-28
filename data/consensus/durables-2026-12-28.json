@@ -1,12 +1,21 @@
 {
   "report": "durables",
   "release_date": "2026-12-28",
-  "ref": "2026-12",
+  "ref": null,
   "consensus": null,
   "consensus_source": null,
   "sources": [
-    "https://www.ftportfolios.com/Commentary/EconomicResearch/2026/12/23/new-orders-for-durable-goods-fell-1.6percent-in-november"
+    "https://www.advisorperspectives.com/dshort/updates/2026/12/23/durable-goods-orders-november-2026",
+    "https://kpmg.com/us/en/articles/2026/november-2026-durable-goods.html"
   ],
   "not_found": true,
-  "recorded_at": "2026-12-25 11:08 ET"
+  "recorded_at": "2026-12-28 11:09 ET",
+  "history": [
+    {
+      "ref": "2026-12",
+      "consensus": null,
+      "consensus_source": null,
+      "recorded_at": "2026-12-25 11:08 ET"
+    }
+  ]
 }

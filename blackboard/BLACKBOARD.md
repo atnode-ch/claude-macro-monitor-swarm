@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-25 17:51 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-28 11:10 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -139,10 +139,10 @@ November core PCE rose +0.2% m/m, matching core CPI rather than the hot core PPI
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-25 17:45 ET | 0.1 | ok |
-| Labor | 2026-12-25 17:45 ET | 0.1 | ok |
-| Growth & Activity | 2026-12-25 17:45 ET | 0.1 | ok |
-| Housing | 2026-12-25 17:45 ET | 0.1 | ok |
-| Sentiment & Surveys | 2026-12-25 17:45 ET | 0.1 | ok |
-| Central Banks & Policy | 2026-12-25 17:45 ET | 0.1 | ok |
-| Financial Conditions & Markets | 2026-12-25 17:45 ET | 0.1 | ok |
+| Inflation | 2026-12-25 17:45 ET | 17.4 | ok |
+| Labor | 2026-12-25 17:45 ET | 17.4 | ok |
+| Growth & Activity | 2026-12-25 17:45 ET | 17.4 | ok |
+| Housing | 2026-12-25 17:45 ET | 17.4 | ok |
+| Sentiment & Surveys | 2026-12-25 17:45 ET | 17.4 | ok |
+| Central Banks & Policy | 2026-12-25 17:45 ET | 17.4 | ok |
+| Financial Conditions & Markets | 2026-12-25 17:45 ET | 17.4 | ok |

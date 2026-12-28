@@ -1,0 +1,15 @@
+{
+  "report": "conf_board",
+  "release_date": "2026-12-29",
+  "ref": "2026-12",
+  "consensus": {
+    "index": 102.0
+  },
+  "consensus_source": "investinglive poll as quoted on release day, 2026-12-22 (actual 92.2 vs 102.0 expected); note the December report was already published 2026-12-22, not 2026-12-29",
+  "sources": [
+    "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
+    "https://www.conference-board.org/topics/consumer-confidence/press/cci-dec-2026"
+  ],
+  "not_found": false,
+  "recorded_at": "2026-12-28 11:09 ET"
+}
