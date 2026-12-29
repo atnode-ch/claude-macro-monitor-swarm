@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-29 14:51 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-29 14:52 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -68,14 +68,14 @@ _Rendered 2026-12-29 14:51 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Conference Board Consumer Confidence** | 2026-12 | _awaiting fetch_ |  |  |  | _pending analysis_ [source](https://www.conference-board.org/topics/consumer-confidence) _(single-source, unconfirmed)_ |
+| **Conference Board Consumer Confidence** | 2026-12 | index 92.2; expectations 73.8; jobs plentiful minus hard 5.90 |  | index 102.0 | index -9.8 | Conference Board index 92.2 vs 102.4 in Nov (revised), 102.0 consensus; Expectations 73.8, below 80. Jobs plentiful 26.3% minus hard 20.4% = 5.9 vs 12.2 in Nov, a softer labour signal. Index and Expectations confirmed by 2 sources; jobs gap from 1, unconfirmed. [source](https://www.conference-board.org/topics/consumer-confidence) |
 | **German Ifo Business Climate** | 2026-12 | business climate 90.7; current assessment 89.9; expectations 91.5 |  | business climate 90.7 | business_climate +0 | Ifo climate 90.7 vs 90.6 in November, in line with 90.7 consensus; investinglive calls it the highest since May 2023. Current 89.9 (89.4), expectations 91.5 (91.8 revised), down. Services up, manufacturing down. Neutral for EUR. [source](https://www.ifo.de/en/ifo-business-climate-index) |
 | **UMich Consumer Sentiment** | 2026-12 | sentiment 56.4; sentiment +4.9 chg; infl exp 1y 3.50; infl exp 1y -0.20 chg; infl exp 5y 3.20; infl exp 5y -0.10 chg | sentiment 51.5; sentiment +3.5 chg; infl exp 1y 3.70; infl exp 1y -1.0 chg; infl exp 5y 3.50; infl exp 5y +0.10 chg | sentiment 53.0 | sentiment.level +3.4 | Final December sentiment revised up to 56.4 from 55.7 preliminary (diff 4.9, was 4.2), 3.4 above the 53.0 consensus. 1y inflation expectations 3.5% and 5y 3.2%, both unchanged from preliminary. [source](https://www.sca.isr.umich.edu/) |
 | **UMich Consumer Sentiment (final)** | 2026-11 | sentiment 51.5; sentiment +3.5 chg; infl exp 1y 3.70; infl exp 1y -1.0 chg; infl exp 5y 3.30; infl exp 5y -0.20 chg | sentiment 48.0; sentiment -0.10 chg; infl exp 1y 4.70; infl exp 1y +0.10 chg; infl exp 5y 3.50; infl exp 5y +0.10 chg | unconfirmed |  | Final sentiment 51.5, up 3.5 from 48.0 in October and above the 51.0 preliminary. 1y inflation expectations fell to 3.7% from 4.7%; 5y eased to 3.3% from 3.5%, a less hawkish Fed anchoring signal. [source](https://www.sca.isr.umich.edu/) |
 | **German Ifo Business Climate** | 2026-11 | business climate 90.6; current assessment 89.4; expectations 91.9 |  | business climate 90.5; current assessment 89.5; expectations 92.0 | business_climate +0.1, current_assessment -0.1, expectations -0.1 | Ifo climate 90.6 vs 90.1 in October (revised), in line with consensus 90.5 to 90.6. Current 89.4 (88.8), expectations 91.9 (91.5), both a touch under consensus. Services and trade up, manufacturing down. Mild EUR support. [source](https://www.ifo.de/en/ifo-business-climate-index) |
 | **Conference Board Consumer Confidence** | 2026-11 | index 103.3; expectations 83.6; jobs plentiful minus hard 12.4 |  | unconfirmed |  | Conference Board index 103.3 vs 91.9 in Oct (revised, +11.4); Expectations 83.6, back above the 80 level. Jobs plentiful 30.8% minus hard 18.4% = 12.4 vs 5.3. No consensus found. One source, unconfirmed. [source](https://www.conference-board.org/topics/consumer-confidence) _(single-source, unconfirmed)_ |
 
-**Current stance:** Consumer sentiment is recovering from a low base. UMich final December rose to 56.4 from 51.5 in November, above the 53.0 consensus; 1y inflation expectations 3.5%, 5y 3.2%. German Ifo December 90.7 matched consensus, with current assessment up to 89.9 but expectations down to 91.5 and manufacturing weak, so the euro-area signal is stabilisation, not acceleration. Low conviction, neutral lean; 5y UMich above 3.5% would revive hawkish risk. _(updated 2026-12-24 13:39 ET)_
+**Current stance:** Consumer sentiment is mixed. UMich final December rose to 56.4 from 51.5, above the 53.0 consensus; 1y inflation expectations 3.5%, 5y 3.2%. Conference Board December fell to 92.2 from 102.4, 9.8 below the 102.0 consensus, with Expectations 73.8 and the jobs differential down to 5.9 from 12.2 (one source). Ifo December 90.7 matched consensus. Low conviction, neutral lean; a further drop in the jobs differential would raise labour-market risk. _(updated 2026-12-29 14:52 ET)_
 
 ## Central Banks & Policy
 
@@ -139,10 +139,10 @@ November core PCE rose +0.2% m/m, matching core CPI rather than the hot core PPI
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-29 14:49 ET | 0.0 | ok |
-| Labor | 2026-12-29 14:49 ET | 0.0 | ok |
-| Growth & Activity | 2026-12-29 14:49 ET | 0.0 | ok |
-| Housing | 2026-12-29 14:49 ET | 0.0 | ok |
-| Sentiment & Surveys | 2026-12-29 14:49 ET | 0.0 | ok |
-| Central Banks & Policy | 2026-12-29 14:49 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2026-12-29 14:49 ET | 0.0 | ok |
+| Inflation | 2026-12-29 14:49 ET | 0.1 | ok |
+| Labor | 2026-12-29 14:49 ET | 0.1 | ok |
+| Growth & Activity | 2026-12-29 14:49 ET | 0.1 | ok |
+| Housing | 2026-12-29 14:49 ET | 0.1 | ok |
+| Sentiment & Surveys | 2026-12-29 14:49 ET | 0.1 | ok |
+| Central Banks & Policy | 2026-12-29 14:49 ET | 0.1 | ok |
+| Financial Conditions & Markets | 2026-12-29 14:49 ET | 0.1 | ok |

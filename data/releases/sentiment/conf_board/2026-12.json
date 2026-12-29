@@ -7,18 +7,39 @@
   "detected_at": "2026-12-29 14:49 ET",
   "source": "web",
   "source_url": "https://www.conference-board.org/topics/consumer-confidence",
-  "metrics": {},
+  "metrics": {
+    "index": 92.2,
+    "expectations": 73.8,
+    "jobs_plentiful_minus_hard": 5.9
+  },
   "prior": {},
-  "verified": false,
-  "consensus": null,
-  "consensus_source": null,
-  "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "verified": true,
+  "consensus": {
+    "index": 102.0
+  },
+  "consensus_source": "investinglive poll as quoted on release day, 2026-12-22 (actual 92.2 vs 102.0 expected); note the December report was already published 2026-12-22, not 2026-12-29",
+  "surprise": {
+    "index": -9.8
+  },
+  "read": "Conference Board index 92.2 vs 102.4 in Nov (revised), 102.0 consensus; Expectations 73.8, below 80. Jobs plentiful 26.3% minus hard 20.4% = 5.9 vs 12.2 in Nov, a softer labour signal. Index and Expectations confirmed by 2 sources; jobs gap from 1, unconfirmed.",
+  "status": "analysed",
   "due_date": "2026-12-29",
   "needs_fetch": [
     "index",
     "expectations",
     "jobs_plentiful_minus_hard"
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.conference-board.org/topics/consumer-confidence/press/cci-dec-2026",
+    "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/"
+  ],
+  "alert": {
+    "alert": true,
+    "material": true,
+    "reasons": [
+      "index surprise -9.8 (threshold 4)"
+    ]
+  },
+  "analysed_at": "2026-12-29 14:52 ET"
 }
