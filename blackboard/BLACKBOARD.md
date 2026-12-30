@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-30 14:23 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-30 18:32 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -107,22 +107,22 @@ _Rendered 2026-12-30 14:23 ET from data/. Do not edit by hand; edit data/ or rer
 
 **Current stance:** Credit stress has faded: HY OAS 3.58 (-33bp w/w) and VIX 17.35 (from 25.4), in line with loose NFCI (-0.458, four straight weekly easings, no zero cross). Front-end repriced higher: 2y 4.85, 10y 5.02, 10y2y 0.17 unchanged, 5y5y 2.16. Secondhand FedWatch reports cite about 85% odds of a January hike (unconfirmed). Would firm if HY returns above 4.00 or NFCI moves toward zero; further 2y rise with HY near 3.5 signals policy-driven, not stress-driven, tightening. _(updated 2026-12-30 14:23 ET)_
 
-**Latest market levels** (as of 2026-12-28):
+**Latest market levels** (as of 2026-12-29):
 
 | Series | Level | 1d | 5d | Unit |
 |---|---|---|---|---|
-| ust_10y | 5.04 | +0 | +2 | bp |
-| ust_2y | 4.85 | +0 | -1 | bp |
-| ust_3m | 4.50 | +4 | +5 | bp |
-| curve_10y2y | 0.19 | +0 | +3 | bp |
-| curve_10y3m | 0.54 | -4 | -3 | bp |
-| hy_oas | 3.52 | -1 | -5 | bp |
-| ig_oas | 0.96 | +0 | +0 | bp |
-| be_5y5y | 2.17 | -1 | +0 | bp |
-| be_10y | 2.17 | +0 | +2 | bp |
-| real_10y | 2.87 | +0 | +0 | bp |
-| sofr | 4.22 | +0 | +5 | bp |
-| vix | 15.43 | +1 | -2 | pts |
+| ust_10y | 5.07 | +3 | +5 | bp |
+| ust_2y | 4.85 | +0 | +0 | bp |
+| ust_3m | 4.47 | -3 | +2 | bp |
+| curve_10y2y | 0.22 | +3 | +5 | bp |
+| curve_10y3m | 0.60 | +6 | +3 | bp |
+| hy_oas | 3.51 | -1 | -7 | bp |
+| ig_oas | 0.96 | +0 | -1 | bp |
+| be_5y5y | 2.20 | +3 | +4 | bp |
+| be_10y | 2.18 | +1 | +2 | bp |
+| real_10y | 2.89 | +2 | +3 | bp |
+| sofr | 4.21 | -1 | +4 | bp |
+| vix | 15.55 | +0 | -2 | pts |
 | usd_broad | 125.37 | -0 | -0 | pts |
 
 ## Macro Synthesis
@@ -139,10 +139,10 @@ November core PCE rose +0.2% m/m, matching core CPI rather than the hot core PPI
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-30 14:21 ET | 0.0 | ok |
-| Labor | 2026-12-30 14:21 ET | 0.0 | ok |
-| Growth & Activity | 2026-12-30 14:21 ET | 0.0 | ok |
-| Housing | 2026-12-30 14:21 ET | 0.0 | ok |
-| Sentiment & Surveys | 2026-12-30 14:21 ET | 0.0 | ok |
-| Central Banks & Policy | 2026-12-30 14:21 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2026-12-30 14:21 ET | 0.0 | ok |
+| Inflation | 2026-12-30 18:30 ET | 0.0 | ok |
+| Labor | 2026-12-30 18:30 ET | 0.0 | ok |
+| Growth & Activity | 2026-12-30 18:30 ET | 0.0 | ok |
+| Housing | 2026-12-30 18:30 ET | 0.0 | ok |
+| Sentiment & Surveys | 2026-12-30 18:30 ET | 0.0 | ok |
+| Central Banks & Policy | 2026-12-30 18:30 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2026-12-30 18:30 ET | 0.0 | ok |
