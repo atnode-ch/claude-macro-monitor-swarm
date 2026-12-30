@@ -23,8 +23,8 @@
   "consensus": null,
   "consensus_source": null,
   "surprise": null,
-  "read": null,
-  "status": "pending_analysis",
+  "read": "NFCI -0.458 (prior -0.445), down 0.013, a fourth straight weekly easing and a large step in the 104-week window (diff pct rank 3). ANFCI -0.477. Still loose, no zero cross, no consensus exists. Prior weeks revised down. Supports the HY and VIX calm.",
+  "status": "analysed",
   "context": {
     "window_from": "2024-12-27",
     "periods": 104,
@@ -141,5 +141,17 @@
       "new": -0.006,
       "latest": true
     }
-  ]
+  ],
+  "fields": null,
+  "sources": [
+    "https://www.chicagofed.org/research/data/nfci/current-data"
+  ],
+  "alert": {
+    "alert": false,
+    "material": false,
+    "reasons": [
+      "no consensus available; surprise not assessed"
+    ]
+  },
+  "analysed_at": "2026-12-30 14:23 ET"
 }

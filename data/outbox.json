@@ -1,5 +1,12 @@
 {
-  "items": [],
+  "items": [
+    {
+      "report": "nfci",
+      "ref": "2026-12-25",
+      "path": "data/releases/markets/nfci/2026-12-25.json",
+      "alert": false
+    }
+  ],
   "freshness_alerted": [
     "trade:2026-12-08",
     "fomc:2026-12-09",
