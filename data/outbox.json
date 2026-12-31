@@ -5,6 +5,12 @@
       "ref": "2026-12-25",
       "path": "data/releases/markets/nfci/2026-12-25.json",
       "alert": false
+    },
+    {
+      "report": "claims",
+      "ref": "2026-12-26",
+      "path": "data/releases/labor/claims/2026-12-26.json",
+      "alert": false
     }
   ],
   "freshness_alerted": [
