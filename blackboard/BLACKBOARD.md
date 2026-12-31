@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2026-12-31 11:09 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2026-12-31 14:46 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -23,12 +23,12 @@ _Rendered 2026-12-31 11:09 ET from data/. Do not edit by hand; edit data/ or rer
 
 | Report | Period | Actual | Prior | Consensus | Surprise | Read |
 |---|---|---|---|---|---|---|
-| **Initial Jobless Claims** | 2026-12-19 | initial 181,000; initial +0.00 chg; initial 4wk 184,500; continuing 1,652,000; continuing -19,000 chg | initial 181,000; initial -14,000 chg; initial 4wk 187,000; continuing 1,671,000; continuing +18,000 chg | unconfirmed |  | Initial claims 181k, unchanged from 181k; consensus not found. 4-week average 184.5k from 187k, lowest since at least 2024-12-21. Continuing 1.652M (week to 12-12), -19k from 1.671M, below 1.8M trigger. Layoffs low, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
-| **Initial Jobless Claims** | 2026-12-12 | initial 181,000; initial -14,000 chg; initial 4wk 187,000; continuing 1,652,000; continuing -19,000 chg | initial 195,000; initial +14,000 chg; initial 4wk 192,250; continuing 1,653,000; continuing -59,000 chg | unconfirmed |  | Initial claims 181k, -14k from 195k (revised up from 193k); no consensus found. 4-week average 187k, lowest since at least 2024-12-14. Continuing 1.683M (week to 12-05), +30k. Layoffs low, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
+| **Initial Jobless Claims** | 2026-12-26 | initial 188,000; initial +6,000 chg; initial 4wk 186,250; continuing 1,637,000; continuing -1,000 chg | initial 182,000; initial +2,000 chg; initial 4wk 184,500; continuing 1,638,000; continuing -27,000 chg |  |  | _pending analysis_ [source](https://www.dol.gov/ui/data.pdf) |
+| **Initial Jobless Claims** | 2026-12-19 | initial 182,000; initial +2,000 chg; initial 4wk 184,500; continuing 1,637,000; continuing -1,000 chg | initial 181,000; initial -14,000 chg; initial 4wk 187,000; continuing 1,671,000; continuing +18,000 chg | unconfirmed |  | Initial claims 181k, unchanged from 181k; consensus not found. 4-week average 184.5k from 187k, lowest since at least 2024-12-21. Continuing 1.652M (week to 12-12), -19k from 1.671M, below 1.8M trigger. Layoffs low, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
+| **Initial Jobless Claims** | 2026-12-12 | initial 180,000; initial -15,000 chg; initial 4wk 186,750; continuing 1,638,000; continuing -27,000 chg | initial 195,000; initial +14,000 chg; initial 4wk 192,250; continuing 1,653,000; continuing -59,000 chg | unconfirmed |  | Initial claims 181k, -14k from 195k (revised up from 193k); no consensus found. 4-week average 187k, lowest since at least 2024-12-14. Continuing 1.683M (week to 12-05), +30k. Layoffs low, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **UK Labour Market (ONS)** | 2026-10 | unemployment rate 4.70%; awe regular yoy 3.40; payrolled employees chg 1.00k |  | unconfirmed |  | Unconfirmed, one source (ONS): unemployment 4.7% (3M to Oct) vs 4.6% prior, regular pay 3.4% vs 3.5% prior, Nov payrolled change +1k flash. No consensus found. ONS flags HMRC pay data may understate growth by 0.2pt. Cooler pay eases BoE hike risk. [source](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest) _(single-source, unconfirmed)_ |
-| **Initial Jobless Claims** | 2026-12-05 | initial 195,000; initial +14,000 chg; initial 4wk 192,250; continuing 1,671,000; continuing +18,000 chg | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,712,000; continuing +26,000 chg | initial 190,000 | initial.level +3000 | Initial claims 193k, +12k from 181k, 3k above the 190k consensus. 4-week average 191.75k is the lowest in the 2024-12 window. Continuing 1.661M (week to 11-28), prior revised down to 1.661M from 1.73M. No turn signal. [source](https://www.dol.gov/ui/data.pdf) |
+| **Initial Jobless Claims** | 2026-12-05 | initial 195,000; initial +14,000 chg; initial 4wk 192,250; continuing 1,665,000; continuing +12,000 chg | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,712,000; continuing +26,000 chg | initial 190,000 | initial.level +3000 | Initial claims 193k, +12k from 181k, 3k above the 190k consensus. 4-week average 191.75k is the lowest in the 2024-12 window. Continuing 1.661M (week to 11-28), prior revised down to 1.661M from 1.73M. No turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 | **Non-Farm Payrolls** | 2026-11 | payrolls -6k chg; unemployment rate 4.00%; unemployment rate -0.10pp chg; ahe +0.2% m/m; ahe 3.0% y/y | payrolls +144k chg; unemployment rate 4.10%; unemployment rate -0.10pp chg; ahe +0.4% m/m; ahe 3.2% y/y | unconfirmed |  | November payrolls -6k (prior +144k), unemployment 4.0% (from 4.1%), AHE +0.21% m/m (prior 0.37%), 2.97% y/y (prior 3.18%). No consensus found. Job loss with a falling jobless rate and cooler wages; soft for hiring, benign for inflation. [source](https://www.bls.gov/news.release/empsit.htm) |
-| **Initial Jobless Claims** | 2026-11-28 | initial 181,000; initial -10,000 chg; initial 4wk 194,000; continuing 1,653,000; continuing -59,000 chg | initial 191,000; initial -11,000 chg; initial 4wk 196,500; continuing 1,730,000 | unconfirmed |  | Initial claims 181k, -10k w/w from 191k (prior revised up from 189k); consensus not found. 4-week average 194k from 196.5k, continuing 1.73M, unchanged. Layoffs low and falling, no turn signal. [source](https://www.dol.gov/ui/data.pdf) |
 
 **Current stance:** Labour market is low-hire, low-fire in the US, with the tone softening. November payrolls -6k (prior +144k), unemployment 4.0% from 4.1%, AHE +0.21% m/m, 2.97% y/y. ADP November +76k. Claims 181k, 4-week average 184.5k, continuing 1.652M (week to 12-12), well below the 1.8M trigger. JOLTS openings 7,739k, quits 2.1%. UK: unemployment 4.7%, regular pay 3.4% (unconfirmed, one source). No US labour-market turn yet. Would change on 4-week claims above 215k, continuing above 1.8M, falling openings, a second negative payroll print, or AHE m/m above 0.3%. _(updated 2026-12-24 13:39 ET)_
 
@@ -139,10 +139,10 @@ November core PCE rose +0.2% m/m, matching core CPI rather than the hot core PPI
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2026-12-30 18:30 ET | 16.7 | ok |
-| Labor | 2026-12-30 18:30 ET | 16.7 | ok |
-| Growth & Activity | 2026-12-30 18:30 ET | 16.7 | ok |
-| Housing | 2026-12-30 18:30 ET | 16.7 | ok |
-| Sentiment & Surveys | 2026-12-30 18:30 ET | 16.7 | ok |
-| Central Banks & Policy | 2026-12-30 18:30 ET | 16.7 | ok |
-| Financial Conditions & Markets | 2026-12-30 18:30 ET | 16.7 | ok |
+| Inflation | 2026-12-31 14:44 ET | 0.0 | ok |
+| Labor | 2026-12-31 14:44 ET | 0.0 | ok |
+| Growth & Activity | 2026-12-31 14:44 ET | 0.0 | ok |
+| Housing | 2026-12-31 14:44 ET | 0.0 | ok |
+| Sentiment & Surveys | 2026-12-31 14:44 ET | 0.0 | ok |
+| Central Banks & Policy | 2026-12-31 14:44 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2026-12-31 14:44 ET | 0.0 | ok |

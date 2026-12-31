@@ -1,0 +1,158 @@
+{
+  "domain": "labor",
+  "report": "claims",
+  "name": "Initial Jobless Claims",
+  "ref": "2026-12-26",
+  "tier": 2,
+  "detected_at": "2026-12-31 14:44 ET",
+  "source": "fred",
+  "source_url": "https://www.dol.gov/ui/data.pdf",
+  "metrics": {
+    "initial.level": 188000.0,
+    "initial.diff": 6000.0,
+    "initial_4wk.level": 186250.0,
+    "continuing.level": 1637000.0,
+    "continuing.diff": -1000.0
+  },
+  "prior": {
+    "initial.level": 182000.0,
+    "initial.diff": 2000.0,
+    "initial_4wk.level": 184500.0,
+    "continuing.level": 1638000.0,
+    "continuing.diff": -27000.0
+  },
+  "verified": true,
+  "consensus": null,
+  "consensus_source": null,
+  "surprise": null,
+  "read": null,
+  "status": "pending_analysis",
+  "context": {
+    "window_from": "2024-12-28",
+    "periods": 104,
+    "metrics": {
+      "initial.level": {
+        "avg_3": 183333.333,
+        "pct_rank": 3,
+        "min": 180000.0,
+        "max": 259000.0,
+        "last_as_low": "2026-12-19",
+        "last_as_high": "2026-12-05"
+      },
+      "initial.diff": {
+        "avg_3": -2333.333,
+        "pct_rank": 72,
+        "min": -26000.0,
+        "max": 23000.0,
+        "last_as_low": "2026-12-19",
+        "last_as_high": "2026-12-05"
+      },
+      "initial_4wk.level": {
+        "avg_3": 185833.333,
+        "pct_rank": 1,
+        "min": 184500.0,
+        "max": 242250.0,
+        "last_as_low": "2026-12-19",
+        "last_as_high": "2026-12-12"
+      },
+      "continuing.level": {
+        "avg_3": 1637333.333,
+        "pct_rank": 0,
+        "min": 1637000.0,
+        "max": 1963000.0,
+        "last_as_low": "2026-12-19",
+        "last_as_high": "2026-12-19"
+      },
+      "continuing.diff": {
+        "avg_3": -9666.667,
+        "pct_rank": 53,
+        "min": -106000.0,
+        "max": 99000.0,
+        "last_as_low": "2026-12-19",
+        "last_as_high": "2026-12-19"
+      }
+    }
+  },
+  "part_dates": {
+    "continuing": "2026-12-19"
+  },
+  "revisions": [
+    {
+      "ref": "2026-12-05",
+      "key": "continuing.level",
+      "old": 1671000.0,
+      "new": 1665000.0,
+      "latest": false
+    },
+    {
+      "ref": "2026-12-05",
+      "key": "continuing.diff",
+      "old": 18000.0,
+      "new": 12000.0,
+      "latest": false
+    },
+    {
+      "ref": "2026-12-12",
+      "key": "initial.level",
+      "old": 181000.0,
+      "new": 180000.0,
+      "latest": false
+    },
+    {
+      "ref": "2026-12-12",
+      "key": "initial.diff",
+      "old": -14000.0,
+      "new": -15000.0,
+      "latest": false
+    },
+    {
+      "ref": "2026-12-12",
+      "key": "initial_4wk.level",
+      "old": 187000.0,
+      "new": 186750.0,
+      "latest": false
+    },
+    {
+      "ref": "2026-12-12",
+      "key": "continuing.level",
+      "old": 1652000.0,
+      "new": 1638000.0,
+      "latest": false
+    },
+    {
+      "ref": "2026-12-12",
+      "key": "continuing.diff",
+      "old": -19000.0,
+      "new": -27000.0,
+      "latest": false
+    },
+    {
+      "ref": "2026-12-19",
+      "key": "initial.level",
+      "old": 181000.0,
+      "new": 182000.0,
+      "latest": true
+    },
+    {
+      "ref": "2026-12-19",
+      "key": "initial.diff",
+      "old": 0.0,
+      "new": 2000.0,
+      "latest": true
+    },
+    {
+      "ref": "2026-12-19",
+      "key": "continuing.level",
+      "old": 1652000.0,
+      "new": 1637000.0,
+      "latest": true
+    },
+    {
+      "ref": "2026-12-19",
+      "key": "continuing.diff",
+      "old": -19000.0,
+      "new": -1000.0,
+      "latest": true
+    }
+  ]
+}
