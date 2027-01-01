@@ -210,7 +210,11 @@
       "ref": "labor/claims/2026-12-26:initial_4wk.level",
       "op": "<",
       "value": 215000,
-      "outcome": null
+      "outcome": {
+        "actual": 186250.0,
+        "right": true,
+        "scored_at": "2027-01-01 17:50 ET"
+      }
     },
     {
       "week": "2026-W52",
@@ -232,6 +236,28 @@
       "ref": "inflation/cpi/2026-12:core.chg_pct",
       "op": ">=",
       "value": 0.25,
+      "outcome": null
+    },
+    {
+      "week": "2026-W53",
+      "kind": "metric",
+      "key": "claims-4wk-jan02",
+      "made_at": "2027-01-01 17:51 ET",
+      "statement": "4-week claims average stays below 215,000 in the week to 2 January",
+      "ref": "labor/claims/2027-01-02:initial_4wk.level",
+      "op": "<",
+      "value": 215000,
+      "outcome": null
+    },
+    {
+      "week": "2026-W53",
+      "kind": "metric",
+      "key": "ism-svc-emp-dec",
+      "made_at": "2027-01-01 17:51 ET",
+      "statement": "December ISM services employment index stays below 50",
+      "ref": "growth/ism_services/2026-12:employment",
+      "op": "<",
+      "value": 50,
       "outcome": null
     }
   ]

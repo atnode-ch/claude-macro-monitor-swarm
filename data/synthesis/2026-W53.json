@@ -1,0 +1,392 @@
+{
+  "regime": "Hot inflation, cooling hiring: consumer job perceptions fell sharply while layoffs stay low and core inflation y/y stays high",
+  "executive_summary": "A holiday week with little new data, but one print matters. The Conference Board index fell to 92.2, far below consensus, and its jobs differential dropped to 5.9, about half the November level (one source, unconfirmed). That matches November payrolls at -6k and ISM services employment at 48.9: three signals that hiring is cooling. Layoffs are not rising: the 4-week claims average is 186,250, far below our 215k warning level. Inflation has not moved off the hot reading, with core PCE at 3.4% y/y. December ISM manufacturing has not been confirmed or analysed, December payrolls have not arrived, and the Q3 GDP third estimate is still missing, so growth and labour are not fully current. Markets were calm in the week to 30 Dec; the reaction to the latest claims print is not in those figures. Pricing for the next FOMC meeting is unconfirmed in our logs.",
+  "narrative": [
+    {
+      "title": "Inflation and policy",
+      "body": "No inflation data came out this week, so the picture is unchanged. November core CPI and core PCE both rose 0.2% m/m, a softer month, but core PCE y/y is 3.4% and headline PCE y/y is 3.8%, well above the 2% target. Core PPI rose 0.4% m/m, so the pipeline is not clearly cooling. One soft month does not make a trend; we need core near 0.2% across CPI and PCE for a second month.\n\nThe Fed hiked 25bp in December to an upper bound of 4.25%. The live question for the next meeting is another hike or a pause. We have no market-pricing record for that meeting, so pricing is unconfirmed; secondhand reports logged by the markets analyst are not verified. Softer hiring weakens the case for another hike; sticky core y/y keeps it alive. The ECB held at 2.5% against a poll call for a hike, and the BoE held at 4.0% with a split vote. Both missed our hike calls."
+    },
+    {
+      "title": "Labour",
+      "body": "This is where the week's signal sits. The Conference Board jobs differential fell to 5.9; it tends to lead the unemployment rate by 1 to 3 months, but this figure comes from a single source. It joins November payrolls at -6k and ISM services employment at 48.9, below 50. Three series from different sources now point to slower hiring.\n\nLayoffs tell the other side. Initial claims were 188,000 in the week to 26 Dec, the 4-week average 186,250, and continuing claims 1.64M, well below our 1.8M trigger. JOLTS openings rose 214k in October. Holiday weeks make claims noisy. The pattern is low hire, low fire, with hiring weakening. December payrolls were due on an estimated date that fell on the holiday and have not been ingested; a second negative print would confirm the turn."
+    },
+    {
+      "title": "Growth, housing and sentiment",
+      "body": "Hard growth data is aging. The Q3 GDP third estimate, due 23 Dec, never arrived, so the latest logged GDP is the second estimate at 4.3% SAAR; treat that figure as possibly superseded. A December ISM manufacturing record was detected but its figures could not be confirmed and it is not analysed, so we do not use it. Q4 indicators lean soft: core capex orders fell 1.5% in November, the lowest in the 36-month window, industrial production fell 0.1%, and retail sales were +0.0% m/m.\n\nHousing stays weak. New home sales were 562k and permits 1,214k, both the lowest in 36 months logged, below our 1.3M recovery level. Sentiment splits: the UMich final December index rose to 56.4, while the Conference Board index fell to 92.2 with Expectations at 73.8. The Conference Board survey weighs jobs more heavily, which fits the labour read."
+    },
+    {
+      "title": "Financial conditions",
+      "body": "Figures are for the week to 30 Dec. The 10y yield rose 3bp to 5.06%. Real 10y rose 4bp to 2.90% and the 10y breakeven moved -1bp to 2.16%, so the move was all real yield. The 2y moved -3bp to 4.83% and the 10y2y curve steepened 6bp to 0.23%. The 5y5y breakeven is 2.17%, close to the 2% target, so long-run inflation pricing is anchored.\n\nCredit is calm: HY OAS 3.56% (+1bp) and VIX 16.8. The NFCI eased to -0.46 in the week to 25 Dec, a fourth weekly easing. Loose conditions still argue against a near-term growth break. The broad dollar series lags, last logged 24 Dec, so we do not quote it as current."
+    }
+  ],
+  "domain_scorecard": [
+    {
+      "domain": "Inflation",
+      "signal": "firm",
+      "note": "Monthly core softer in November; y/y core PCE still high; core PPI hot"
+    },
+    {
+      "domain": "Labor",
+      "signal": "weakening",
+      "note": "Hiring gauges soft across three sources; claims still low"
+    },
+    {
+      "domain": "Growth & Activity",
+      "signal": "steady",
+      "note": "Q3 strong but GDP third estimate missing; Q4 capex and IP soft"
+    },
+    {
+      "domain": "Housing",
+      "signal": "weakening",
+      "note": "New home sales and permits at 36-month lows"
+    },
+    {
+      "domain": "Sentiment & Surveys",
+      "signal": "weakening",
+      "note": "Conference Board far below consensus; UMich up; jobs gap unconfirmed"
+    },
+    {
+      "domain": "Central Banks & Policy",
+      "signal": "firm",
+      "note": "Fed hiked in December; next-meeting pricing unconfirmed"
+    },
+    {
+      "domain": "Financial Conditions & Markets",
+      "signal": "steady",
+      "note": "Loose NFCI, tight credit spreads, real yields higher"
+    }
+  ],
+  "regime_watch": "A second negative payroll print for December, with ISM services employment still below 50, would confirm that hiring is turning while layoffs stay low, and would weaken the case for another Fed hike. A 4-week claims average above 215k would move the labour read from slower hiring to a genuine turn. Payrolls back above zero with a rebound in the Conference Board jobs differential would put us back in the hot-economy reading. On inflation, December core CPI at 0.3% m/m or more would keep the hike case alive even with softer hiring: the dual-mandate dilemma. The house view has been wrong lately: metric calls stand at 5 right of 8 scored, and our November core PCE, retail sales, ECB and BoE calls missed.",
+  "week_ahead": [
+    {
+      "report": "umich",
+      "name": "UMich Consumer Sentiment",
+      "date": "2027-01-01",
+      "weekday": "Fri",
+      "time_et": "10:00",
+      "date_source": "estimate",
+      "why": "Preliminary January read; watch 5-year inflation expectations"
+    },
+    {
+      "report": "ism_services",
+      "name": "ISM Services PMI",
+      "date": "2027-01-05",
+      "weekday": "Tue",
+      "time_et": "10:00",
+      "date_source": "estimate",
+      "why": "Employment below 50 for a second month would confirm the hiring slowdown"
+    },
+    {
+      "report": "claims",
+      "name": "Initial Jobless Claims",
+      "date": "2027-01-07",
+      "weekday": "Thu",
+      "time_et": "08:30",
+      "date_source": "estimate",
+      "why": "Tests whether layoffs stay low against the 215k 4-week threshold"
+    },
+    {
+      "report": "trade",
+      "name": "Trade Balance",
+      "date": "2027-01-07",
+      "weekday": "Thu",
+      "time_et": "08:30",
+      "date_source": "official",
+      "why": "November deficit sets the net-exports drag on Q4 GDP"
+    },
+    {
+      "report": "jolts",
+      "name": "JOLTS",
+      "date": "2027-01-07",
+      "weekday": "Thu",
+      "time_et": "10:00",
+      "date_source": "estimate",
+      "why": "Falling openings would join payrolls and the jobs differential in the labour turn"
+    }
+  ],
+  "kpis": [
+    {
+      "label": "Conf Board index (Dec)",
+      "ref": "sentiment/conf_board/2026-12:index",
+      "value": 92.2,
+      "unit": ""
+    },
+    {
+      "label": "Conf Board jobs differential (Dec)",
+      "ref": "sentiment/conf_board/2026-12:jobs_plentiful_minus_hard",
+      "value": 5.9,
+      "unit": ""
+    },
+    {
+      "label": "Claims 4-wk avg",
+      "ref": "labor/claims/2026-12-26:initial_4wk.level",
+      "value": 186250.0,
+      "unit": ""
+    },
+    {
+      "label": "Core PCE y/y (Nov)",
+      "ref": "inflation/pce/2026-11:core.yoy_pct",
+      "value": 3.413,
+      "unit": "%"
+    },
+    {
+      "label": "Real 10y",
+      "ref": "markets:real_10y",
+      "value": 2.9,
+      "unit": "%"
+    },
+    {
+      "label": "HY OAS",
+      "ref": "markets:hy_oas",
+      "value": 3.56,
+      "unit": "%"
+    }
+  ],
+  "slack_summary": "Hot inflation, cooling hiring: Conference Board fell to 92.2, far below consensus, with the jobs differential at 5.9 (unconfirmed).\nClaims 4-wk 186,250, layoffs still low; core PCE y/y 3.4%. December payrolls, December ISM manufacturing and the Q3 GDP third estimate not yet in.\nNext week: ISM services employment and JOLTS test whether hiring is turning.",
+  "policy_view": [],
+  "house_figures": [
+    {
+      "figure": "215k",
+      "why": "4-week claims level that would signal a labour turn; inside the logged initial-claims range of 180k (min) to 259k (max), current level at the 3rd percentile"
+    },
+    {
+      "figure": "1.8M",
+      "why": "Continuing claims level that would signal slower rehiring; current 1.637M is the lowest in the series window, no percentile context logged"
+    },
+    {
+      "figure": "1.3M",
+      "why": "Permits level we would need for a housing recovery; between the 3-month average of 1.295M and the 36-month max of 1.57M (min 1.191M, pct_rank 0 now)"
+    },
+    {
+      "figure": "0.3%",
+      "why": "Core CPI m/m level that would keep the hike case alive; near the 3-month core CPI average (avg_3 0.29), below the 3-year max of 0.43"
+    },
+    {
+      "figure": "0.2%",
+      "why": "Core m/m level consistent with cooling; November core CPI 0.245 sat at the 44th percentile of 3 years, core PCE 0.246 at the 50th"
+    }
+  ],
+  "calls": [
+    {
+      "id": "claims-4wk-jan02",
+      "statement": "4-week claims average stays below 215,000 in the week to 2 January",
+      "ref": "labor/claims/2027-01-02:initial_4wk.level",
+      "op": "<",
+      "value": 215000
+    },
+    {
+      "id": "ism-svc-emp-dec",
+      "statement": "December ISM services employment index stays below 50",
+      "ref": "growth/ism_services/2026-12:employment",
+      "op": "<",
+      "value": 50
+    }
+  ],
+  "week": "2026-W53",
+  "week_ending": "2027-01-01",
+  "swarm_health": "HEALTH ALERT: GDP (real, SAAR) expected 2026-12-23 08:30 (official) but not ingested; last seen 2026-12-06 03:04 ET. The macro picture is blind here until these collectors recover.",
+  "health": {
+    "all_ok": false,
+    "domains": [
+      {
+        "domain": "inflation",
+        "name": "Inflation",
+        "last_success": "2027-01-01 14:42 ET",
+        "age_hours": 3.2,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "labor",
+        "name": "Labor",
+        "last_success": "2027-01-01 14:42 ET",
+        "age_hours": 3.2,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "growth",
+        "name": "Growth & Activity",
+        "last_success": "2027-01-01 14:42 ET",
+        "age_hours": 3.2,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "housing",
+        "name": "Housing",
+        "last_success": "2027-01-01 14:42 ET",
+        "age_hours": 3.2,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "sentiment",
+        "name": "Sentiment & Surveys",
+        "last_success": "2027-01-01 14:42 ET",
+        "age_hours": 3.2,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "policy",
+        "name": "Central Banks & Policy",
+        "last_success": "2027-01-01 14:42 ET",
+        "age_hours": 3.2,
+        "stale": false,
+        "errors": []
+      },
+      {
+        "domain": "markets",
+        "name": "Financial Conditions & Markets",
+        "last_success": "2027-01-01 14:42 ET",
+        "age_hours": 3.2,
+        "stale": false,
+        "errors": []
+      }
+    ],
+    "freshness": {
+      "expected": 6,
+      "arrived": [
+        {
+          "report": "pce",
+          "name": "PCE price index",
+          "date": "2026-12-23",
+          "time_et": "08:30",
+          "source": "official",
+          "last_seen": "2026-12-23 13:54 ET"
+        },
+        {
+          "report": "claims",
+          "name": "Initial Jobless Claims",
+          "date": "2026-12-24",
+          "time_et": "08:30",
+          "source": "estimate",
+          "last_seen": "2026-12-31 14:44 ET"
+        },
+        {
+          "report": "claims",
+          "name": "Initial Jobless Claims",
+          "date": "2026-12-31",
+          "time_et": "08:30",
+          "source": "estimate",
+          "last_seen": "2026-12-31 14:44 ET"
+        },
+        {
+          "report": "ism_mfg",
+          "name": "ISM Manufacturing PMI",
+          "date": "2027-01-01",
+          "time_et": "10:00",
+          "source": "estimate",
+          "last_seen": "2027-01-01 14:42 ET"
+        }
+      ],
+      "awaiting": [
+        {
+          "report": "nfp",
+          "name": "Non-Farm Payrolls",
+          "date": "2027-01-01",
+          "time_et": "08:30",
+          "source": "estimate",
+          "last_seen": "2026-12-06 03:04 ET",
+          "hours_since_due": 9.4
+        }
+      ],
+      "missing": [
+        {
+          "report": "gdp",
+          "name": "GDP (real, SAAR)",
+          "date": "2026-12-23",
+          "time_et": "08:30",
+          "source": "official",
+          "last_seen": "2026-12-06 03:04 ET",
+          "hours_since_due": 225.4
+        }
+      ],
+      "since": "2026-12-18",
+      "checked_at": "2027-01-01 17:52 ET"
+    },
+    "alert_text": "HEALTH ALERT: GDP (real, SAAR) expected 2026-12-23 08:30 (official) but not ingested; last seen 2026-12-06 03:04 ET. The macro picture is blind here until these collectors recover.",
+    "checked_at": "2027-01-01 17:52 ET"
+  },
+  "audit": {
+    "issues": [],
+    "ok": true,
+    "checked_at": "2027-01-01 17:52 ET",
+    "house_figures": [
+      {
+        "figure": "215k",
+        "why": "4-week claims level that would signal a labour turn; inside the logged initial-claims range of 180k (min) to 259k (max), current level at the 3rd percentile"
+      },
+      {
+        "figure": "1.8M",
+        "why": "Continuing claims level that would signal slower rehiring; current 1.637M is the lowest in the series window, no percentile context logged"
+      },
+      {
+        "figure": "1.3M",
+        "why": "Permits level we would need for a housing recovery; between the 3-month average of 1.295M and the 36-month max of 1.57M (min 1.191M, pct_rank 0 now)"
+      },
+      {
+        "figure": "0.3%",
+        "why": "Core CPI m/m level that would keep the hike case alive; near the 3-month core CPI average (avg_3 0.29), below the 3-year max of 0.43"
+      },
+      {
+        "figure": "0.2%",
+        "why": "Core m/m level consistent with cooling; November core CPI 0.245 sat at the 44th percentile of 3 years, core PCE 0.246 at the 50th"
+      }
+    ],
+    "figure_refs": [
+      "growth/durables/2026-11:core_capex_orders.chg_pct",
+      "growth/gdp/2026-Q3:real_gdp_saar.level",
+      "growth/indpro/2026-11:ip.chg_pct",
+      "growth/ism_services/2026-11:employment",
+      "growth/retail/2026-11:headline.chg_pct",
+      "housing/new_home/2026-11:sales_k.level",
+      "housing/starts/2026-11:permits_k.level",
+      "inflation/pce/2026-11:core.chg_pct",
+      "inflation/pce/2026-11:core.yoy_pct",
+      "inflation/pce/2026-11:headline.yoy_pct",
+      "inflation/ppi/2026-11:core.chg_pct",
+      "labor/claims/2026-12-26:continuing.level",
+      "labor/claims/2026-12-26:initial.level",
+      "labor/claims/2026-12-26:initial_4wk.level",
+      "labor/jolts/2026-10:openings_k.diff",
+      "labor/nfp/2026-11:payrolls_k.diff",
+      "markets/nfci/2026-12-25:nfci.level",
+      "markets:be_10y",
+      "markets:be_10y.chg_5d",
+      "markets:be_5y5y",
+      "markets:curve_10y2y",
+      "markets:curve_10y2y.chg_5d",
+      "markets:hy_oas",
+      "markets:hy_oas.chg_5d",
+      "markets:real_10y",
+      "markets:real_10y.chg_5d",
+      "markets:ust_10y",
+      "markets:ust_10y.chg_5d",
+      "markets:ust_2y",
+      "markets:ust_2y.chg_5d",
+      "markets:vix",
+      "policy/boe/2026-12-17:rate.level",
+      "policy/ecb/2026-12-17:rate.level",
+      "policy/fomc/2026-12-09:rate.change_bp",
+      "policy/fomc/2026-12-09:rate.level",
+      "sentiment/conf_board/2026-12:expectations",
+      "sentiment/conf_board/2026-12:index",
+      "sentiment/conf_board/2026-12:jobs_plentiful_minus_hard",
+      "sentiment/umich/2026-12:sentiment.level"
+    ],
+    "scope": "Internal consistency only: dates, calendar, figures against logged data, direction words against logged changes, KPI references, market-pricing records. It does not check that the logged data are complete or current, or that the interpretation is right."
+  },
+  "finalized_at": "2027-01-01 17:52 ET",
+  "policy_pricing": [],
+  "data_cutoff": {
+    "generated_at": "2027-01-01 17:52 ET",
+    "markets_as_of": "2026-12-30",
+    "last_collector_run": "2027-01-01 14:42 ET",
+    "released_after_market_data": [
+      "ISM Manufacturing PMI (2026-12)",
+      "Initial Jobless Claims (2026-12-26)"
+    ]
+  }
+}

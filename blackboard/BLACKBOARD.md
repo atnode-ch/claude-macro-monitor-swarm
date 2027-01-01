@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2027-01-01 14:44 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2027-01-01 17:52 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -127,22 +127,22 @@ _Rendered 2027-01-01 14:44 ET from data/. Do not edit by hand; edit data/ or rer
 
 ## Macro Synthesis
 
-**2026-W52: Hot economy, softer edges: core PCE eased to the CPI pace while capex orders, new home sales and payrolls weakened; layoffs stay low and inflation y/y stays high**
+**2026-W53: Hot inflation, cooling hiring: consumer job perceptions fell sharply while layoffs stay low and core inflation y/y stays high**
 
-November core PCE rose +0.2% m/m, matching core CPI rather than the hot core PPI, so the monthly pipeline signal softened. Core PCE y/y still rose to 3.4%, above consensus, after upward revisions. Demand data weakened in the same week: core capex orders fell 1.5%, the lowest in the 36 months logged, and new home sales dropped to 562k, also a 36-month low. Layoffs remain low, with the 4-week claims average at 184,500. Two scheduled releases did not arrive: the Q3 GDP third estimate and existing home sales, so growth and housing are not fully current. The regime is still a hot economy with high y/y inflation, but growth, housing and hiring now lean softer together. Market figures end on 22 December; the reaction to the PCE, durable goods and new home sales releases is not in them.
+A holiday week with little new data, but one print matters. The Conference Board index fell to 92.2, far below consensus, and its jobs differential dropped to 5.9, about half the November level (one source, unconfirmed). That matches November payrolls at -6k and ISM services employment at 48.9: three signals that hiring is cooling. Layoffs are not rising: the 4-week claims average is 186,250, far below our 215k warning level. Inflation has not moved off the hot reading, with core PCE at 3.4% y/y. December ISM manufacturing has not been confirmed or analysed, December payrolls have not arrived, and the Q3 GDP third estimate is still missing, so growth and labour are not fully current. Markets were calm in the week to 30 Dec; the reaction to the latest claims print is not in those figures. Pricing for the next FOMC meeting is unconfirmed in our logs.
 
-**Regime watch:** A second negative payroll print in December, with ISM services employment still below 50, would confirm that hiring is turning even while claims stay low, and would weaken the case for another Fed hike. Payrolls back above zero with the 4-week claims average below 215k would keep the hot-economy reading. On inflation, December core CPI at 0.3% m/m or more would revive the pipeline concern after the softer core PCE month; core near 0.2% across CPI and PCE for a second month would strengthen the cooling case. The house view has been wrong lately: we expected November core PCE at 0.3% or more and it came in lower, and our ECB, BoE and retail sales calls missed. Metric calls stand at 4 right of 7 scored.
-**Week ahead:** Fri 2026-12-25 UMich Consumer Sentiment; Tue 2026-12-29 Conference Board Consumer Confidence; Thu 2026-12-31 Initial Jobless Claims; Fri 2027-01-01 Non-Farm Payrolls; Fri 2027-01-01 ISM Manufacturing PMI
-**Swarm health:** HEALTH ALERT: Existing Home Sales expected 2026-12-21 10:00 (estimate) but not ingested; last seen 2026-12-09 21:49 ET | GDP (real, SAAR) expected 2026-12-23 08:30 (official) but not ingested; last seen 2026-12-06 03:04 ET. The macro picture is blind here until these collectors recover.
+**Regime watch:** A second negative payroll print for December, with ISM services employment still below 50, would confirm that hiring is turning while layoffs stay low, and would weaken the case for another Fed hike. A 4-week claims average above 215k would move the labour read from slower hiring to a genuine turn. Payrolls back above zero with a rebound in the Conference Board jobs differential would put us back in the hot-economy reading. On inflation, December core CPI at 0.3% m/m or more would keep the hike case alive even with softer hiring: the dual-mandate dilemma. The house view has been wrong lately: metric calls stand at 5 right of 8 scored, and our November core PCE, retail sales, ECB and BoE calls missed.
+**Week ahead:** Fri 2027-01-01 UMich Consumer Sentiment; Tue 2027-01-05 ISM Services PMI; Thu 2027-01-07 Initial Jobless Claims; Thu 2027-01-07 Trade Balance; Thu 2027-01-07 JOLTS
+**Swarm health:** HEALTH ALERT: GDP (real, SAAR) expected 2026-12-23 08:30 (official) but not ingested; last seen 2026-12-06 03:04 ET. The macro picture is blind here until these collectors recover.
 
 ## Collector health
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2027-01-01 14:42 ET | 0.0 | ok |
-| Labor | 2027-01-01 14:42 ET | 0.0 | ok |
-| Growth & Activity | 2027-01-01 14:42 ET | 0.0 | ok |
-| Housing | 2027-01-01 14:42 ET | 0.0 | ok |
-| Sentiment & Surveys | 2027-01-01 14:42 ET | 0.0 | ok |
-| Central Banks & Policy | 2027-01-01 14:42 ET | 0.0 | ok |
-| Financial Conditions & Markets | 2027-01-01 14:42 ET | 0.0 | ok |
+| Inflation | 2027-01-01 14:42 ET | 3.2 | ok |
+| Labor | 2027-01-01 14:42 ET | 3.2 | ok |
+| Growth & Activity | 2027-01-01 14:42 ET | 3.2 | ok |
+| Housing | 2027-01-01 14:42 ET | 3.2 | ok |
+| Sentiment & Surveys | 2027-01-01 14:42 ET | 3.2 | ok |
+| Central Banks & Policy | 2027-01-01 14:42 ET | 3.2 | ok |
+| Financial Conditions & Markets | 2027-01-01 14:42 ET | 3.2 | ok |
