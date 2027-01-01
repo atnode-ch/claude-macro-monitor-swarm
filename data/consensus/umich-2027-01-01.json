@@ -1,12 +1,12 @@
 {
   "report": "umich",
   "release_date": "2027-01-01",
-  "ref": null,
+  "ref": "2027-01",
   "consensus": null,
   "consensus_source": null,
   "sources": [],
   "not_found": true,
-  "recorded_at": "2026-12-31 11:09 ET",
+  "recorded_at": "2027-01-01 11:09 ET",
   "history": [
     {
       "ref": "2027-01",
@@ -19,6 +19,12 @@
       "consensus": null,
       "consensus_source": null,
       "recorded_at": "2026-12-30 11:09 ET"
+    },
+    {
+      "ref": null,
+      "consensus": null,
+      "consensus_source": null,
+      "recorded_at": "2026-12-31 11:09 ET"
     }
   ]
 }

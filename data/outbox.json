@@ -1,18 +1,5 @@
 {
-  "items": [
-    {
-      "report": "nfci",
-      "ref": "2026-12-25",
-      "path": "data/releases/markets/nfci/2026-12-25.json",
-      "alert": false
-    },
-    {
-      "report": "claims",
-      "ref": "2026-12-26",
-      "path": "data/releases/labor/claims/2026-12-26.json",
-      "alert": false
-    }
-  ],
+  "items": [],
   "freshness_alerted": [
     "trade:2026-12-08",
     "fomc:2026-12-09",
