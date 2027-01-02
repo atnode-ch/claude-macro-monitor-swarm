@@ -1,6 +1,6 @@
 # Macro Monitor: Blackboard
 
-_Rendered 2027-01-01 17:52 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
+_Rendered 2027-01-01 21:03 ET from data/. Do not edit by hand; edit data/ or rerun the tools._
 
 ## Inflation
 
@@ -139,10 +139,10 @@ A holiday week with little new data, but one print matters. The Conference Board
 
 | Domain | Last success | Age (h, weekdays) | Status |
 |---|---|---|---|
-| Inflation | 2027-01-01 14:42 ET | 3.2 | ok |
-| Labor | 2027-01-01 14:42 ET | 3.2 | ok |
-| Growth & Activity | 2027-01-01 14:42 ET | 3.2 | ok |
-| Housing | 2027-01-01 14:42 ET | 3.2 | ok |
-| Sentiment & Surveys | 2027-01-01 14:42 ET | 3.2 | ok |
-| Central Banks & Policy | 2027-01-01 14:42 ET | 3.2 | ok |
-| Financial Conditions & Markets | 2027-01-01 14:42 ET | 3.2 | ok |
+| Inflation | 2027-01-01 21:01 ET | 0.0 | ok |
+| Labor | 2027-01-01 21:01 ET | 0.0 | ok |
+| Growth & Activity | 2027-01-01 21:01 ET | 0.0 | ok |
+| Housing | 2027-01-01 21:01 ET | 0.0 | ok |
+| Sentiment & Surveys | 2027-01-01 21:01 ET | 0.0 | ok |
+| Central Banks & Policy | 2027-01-01 21:01 ET | 0.0 | ok |
+| Financial Conditions & Markets | 2027-01-01 21:01 ET | 0.0 | ok |
